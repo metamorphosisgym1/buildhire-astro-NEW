@@ -1,0 +1,685 @@
+abs_sal_code_2021,suburb,council,pool_approvals_1jul2024_to_28oct2026,separate_houses_census_2021,pool_approvals_per_1000_houses,pool_cdcs_approved_1jul2021_to_28oct2026,pool_cdcs_per_1000_houses,new_dwellings_approved_since_jul2021,private_dwellings_census_2021,growth_ratio,area_type,rank_all_suburbs,rank_established_suburbs
+SAL11580,Gables,The Hills Shire Council,156.0,919,169.7,207.0,225.2,1819.0,993,1.832,growth area,1.0,
+SAL11646,Gledswood Hills,Camden Council,126.0,1768,71.3,162.0,91.6,549.0,1868,0.294,growth area,4.0,
+SAL14329,Wilton (NSW),Wollondilly Shire Council,113.0,1094,103.3,151.0,138.0,1386.0,1149,1.206,growth area,3.0,
+SAL13003,North Kellyville,The Hills Shire Council,110.0,4187,26.3,119.0,28.4,875.0,5312,0.165,established,27.0,11.0
+SAL13102,Oran Park,Camden Council,92.0,4485,20.5,131.0,29.2,3029.0,5430,0.558,growth area,48.0,
+SAL10815,Caringbah South,Sutherland Shire Council,90.0,3383,26.6,148.0,43.7,698.0,4579,0.152,established,25.0,9.0
+SAL12314,Leppington,Liverpool City Council; Camden Council,85.0,2726,31.2,142.0,52.1,2445.0,3042,0.804,growth area,15.0,
+SAL10537,Box Hill (NSW),The Hills Shire Council,80.0,1924,41.6,198.0,102.9,3766.0,2021,1.863,growth area,12.0,
+SAL10110,Austral,Liverpool City Council,77.0,1759,43.8,130.0,73.9,5255.0,2133,2.464,growth area,10.0,
+SAL13559,Silverdale (NSW),Wollondilly Shire Council,75.0,1333,56.3,115.0,86.3,279.0,1386,0.201,growth area,5.0,
+SAL11674,Glenmore Park,Penrith City Council,73.0,7067,10.3,185.0,26.2,516.0,8020,0.064,established,174.0,148.0
+SAL12096,Kellyville,The Hills Shire Council,67.0,7104,9.4,109.0,15.3,1121.0,8433,0.133,established,197.0,169.0
+SAL10846,Castle Hill (NSW),The Hills Shire Council; The Council of the Shire of Hornsby,64.0,9748,6.6,83.0,8.5,3565.0,14059,0.254,growth area,263.0,
+SAL13654,St Ives (NSW),Ku-ring-gai Council,61.0,4164,14.6,132.0,31.7,464.0,6676,0.07,established,107.0,85.0
+SAL10953,Cobbitty,Camden Council,57.0,1347,42.3,40.0,29.7,942.0,1458,0.646,growth area,11.0,
+SAL11866,Harrington Park,Camden Council,54.0,3698,14.6,101.0,27.3,102.0,3847,0.027,established,108.0,86.0
+SAL12749,Mosman,Mosman Municipal Council,54.0,4028,13.4,61.0,15.1,852.0,13019,0.065,established,127.0,105.0
+SAL13012,North Richmond,Hawkesbury City Council,51.0,1880,27.1,106.0,56.4,495.0,2467,0.201,growth area,24.0,
+SAL13690,Strathfield (NSW),City of Canada Bay Council; Burwood Council; Strathfield Municipal Council,50.0,3893,12.8,70.0,18.0,827.0,9522,0.087,established,131.0,109.0
+SAL10233,Baulkham Hills,The Hills Shire Council; City of Parramatta Council,49.0,9256,5.3,115.0,12.4,902.0,12915,0.07,established,301.0,264.0
+SAL10999,Concord,City of Canada Bay Council,48.0,3472,13.8,113.0,32.5,497.0,5232,0.095,established,119.0,97.0
+SAL13628,Spring Farm (NSW),Camden Council,48.0,3006,16.0,88.0,29.3,319.0,3285,0.097,established,86.0,65.0
+SAL12656,Miranda (NSW),Sutherland Shire Council,46.0,2790,16.5,87.0,31.2,654.0,7480,0.087,established,82.0,61.0
+SAL11571,Frenchs Forest,Northern Beaches Council,46.0,4078,11.3,79.0,19.4,629.0,4545,0.138,established,157.0,132.0
+SAL12511,Maroubra,Randwick City Council,45.0,3550,12.7,77.0,21.7,762.0,13056,0.058,established,134.0,112.0
+SAL13469,Ryde,Ryde City Council,44.0,4409,10.0,115.0,26.1,1206.0,13715,0.088,established,185.0,159.0
+SAL11787,Greystanes,Cumberland Council,44.0,6345,6.9,89.0,14.0,733.0,7806,0.094,established,257.0,225.0
+SAL13863,Thirlmere,Wollondilly Shire Council,44.0,1585,27.8,41.0,25.9,461.0,1874,0.246,growth area,22.0,
+SAL11425,Engadine,Sutherland Shire Council,44.0,4776,9.2,78.0,16.3,423.0,6258,0.068,established,205.0,176.0
+SAL13742,Tahmoor,Wollondilly Shire Council,43.0,1836,23.4,44.0,24.0,1262.0,2146,0.588,growth area,36.0,
+SAL11346,Earlwood,Canterbury-Bankstown Council,42.0,4915,8.5,82.0,16.7,399.0,6550,0.061,established,225.0,194.0
+SAL13212,Picton (NSW),Wollondilly Shire Council,42.0,1649,25.5,47.0,28.5,152.0,1959,0.078,established,29.0,13.0
+SAL14266,West Pennant Hills,The Hills Shire Council; The Council of the Shire of Hornsby,40.0,4772,8.4,65.0,13.6,1254.0,5443,0.23,growth area,230.0,
+SAL12580,Menangle Park,Campbelltown City Council,40.0,65,615.4,53.0,815.4,1272.0,79,16.101,growth area,,
+SAL14103,Wahroonga,Ku-ring-gai Council; The Council of the Shire of Hornsby,40.0,4311,9.3,60.0,13.9,738.0,6178,0.119,established,200.0,172.0
+SAL11763,Greenacre,Strathfield Municipal Council; Canterbury-Bankstown Council,40.0,4496,8.9,84.0,18.7,906.0,7641,0.119,established,215.0,184.0
+SAL12579,Menangle,Wollondilly Shire Council,37.0,356,103.9,23.0,64.6,347.0,418,0.83,growth area,2.0,
+SAL11835,Haberfield,Inner West Council,36.0,1773,20.3,42.0,23.7,220.0,2332,0.094,established,51.0,31.0
+SAL13732,Sylvania,Sutherland Shire Council,36.0,2319,15.5,64.0,27.6,326.0,4206,0.078,established,95.0,73.0
+SAL12534,Matraville,Randwick City Council,33.0,1646,20.0,66.0,40.1,356.0,3660,0.097,established,52.0,32.0
+SAL11642,Gladesville,Ryde City Council; The Council of the Municipality of Hunters Hill,33.0,2308,14.3,83.0,36.0,514.0,5709,0.09,established,112.0,90.0
+SAL13155,Panania,Canterbury-Bankstown Council,33.0,3190,10.3,71.0,22.3,634.0,4743,0.134,established,175.0,149.0
+SAL12181,Kirrawee,Sutherland Shire Council,32.0,2087,15.3,68.0,32.6,397.0,4542,0.087,established,99.0,77.0
+SAL13131,Padstow,Canterbury-Bankstown Council,31.0,3229,9.6,55.0,17.0,715.0,5022,0.142,established,193.0,165.0
+SAL11120,Cronulla,Sutherland Shire Council,31.0,1640,18.9,66.0,40.2,753.0,9045,0.083,established,55.0,35.0
+SAL10814,Caringbah,Sutherland Shire Council,31.0,1455,21.3,75.0,51.5,1722.0,5746,0.3,growth area,44.0,
+SAL13075,Oatley,Georges River Council,31.0,2640,11.7,56.0,21.2,310.0,3950,0.078,established,147.0,123.0
+SAL13238,Pitt Town,Hawkesbury City Council,30.0,1133,26.5,51.0,45.0,110.0,1215,0.091,established,26.0,10.0
+SAL12998,North Curl Curl,Northern Beaches Council,30.0,1144,26.2,39.0,34.1,134.0,1355,0.099,established,28.0,12.0
+SAL10036,Allambie Heights,Northern Beaches Council,30.0,2034,14.7,56.0,27.5,152.0,2459,0.062,established,104.0,82.0
+SAL12050,Jordan Springs,Penrith City Council,30.0,3220,9.3,40.0,12.4,321.0,3707,0.087,established,201.0,173.0
+SAL13998,Turramurra,Ku-ring-gai Council,30.0,3014,10.0,74.0,24.6,327.0,4822,0.068,established,186.0,160.0
+SAL14353,Winston Hills,City of Parramatta Council,30.0,3626,8.3,56.0,15.4,293.0,4304,0.068,established,233.0,201.0
+SAL11394,Elderslie (Camden - NSW),Camden Council,30.0,2339,12.8,48.0,20.5,231.0,2793,0.083,established,132.0,110.0
+SAL10971,Collaroy Plateau,Northern Beaches Council,29.0,1362,21.3,61.0,44.8,124.0,1495,0.083,established,45.0,26.0
+SAL10112,Avalon Beach,Northern Beaches Council,28.0,2892,9.7,43.0,14.9,385.0,3868,0.1,established,190.0,162.0
+SAL11834,Gymea Bay,Sutherland Shire Council,28.0,1979,14.1,44.0,22.2,188.0,2262,0.083,established,116.0,94.0
+SAL11572,Freshwater (NSW),Northern Beaches Council,28.0,1491,18.8,60.0,40.2,292.0,3866,0.076,established,57.0,37.0
+SAL11237,Denham Court,Liverpool City Council; Campbelltown City Council,28.0,2341,12.0,81.0,34.6,385.0,2771,0.139,established,143.0,119.0
+SAL13847,The Oaks,Wollondilly Shire Council,28.0,921,30.4,29.0,31.5,88.0,990,0.089,established,18.0,4.0
+SAL13211,Picnic Point,Canterbury-Bankstown Council,27.0,1586,17.0,47.0,29.6,304.0,2200,0.138,established,74.0,54.0
+SAL13071,Oakville,Hawkesbury City Council,27.0,583,46.3,29.0,49.7,561.0,616,0.911,growth area,7.0,
+SAL14471,Yagoona,Canterbury-Bankstown Council,27.0,3682,7.3,50.0,13.6,633.0,6079,0.104,established,252.0,220.0
+SAL11605,Georges Hall,Canterbury-Bankstown Council,26.0,2313,11.2,43.0,18.6,369.0,2804,0.132,established,159.0,134.0
+SAL10396,Blacktown,Blacktown City Council,26.0,10793,2.4,36.0,3.3,2136.0,17735,0.12,established,375.0,332.0
+SAL12166,Kingsgrove,Canterbury-Bankstown Council; Georges River Council; Bayside Council,26.0,3520,7.4,58.0,16.5,324.0,4559,0.071,established,250.0,218.0
+SAL12965,Newport (NSW),Northern Beaches Council,26.0,2271,11.4,25.0,11.0,208.0,3870,0.054,established,151.0,127.0
+SAL13647,St Clair (Penrith - NSW),Penrith City Council,26.0,6223,4.2,61.0,9.8,488.0,6505,0.075,established,335.0,294.0
+SAL11660,Glenbrook,Blue Mountains City Council,26.0,1692,15.4,3.0,1.8,126.0,1895,0.066,established,96.0,74.0
+SAL10333,Bexley,Bayside Council,26.0,3358,7.7,71.0,21.1,430.0,6799,0.063,established,245.0,213.0
+SAL12756,Mount Annan,Camden Council,25.0,3436,7.3,37.0,10.8,69.0,3663,0.019,established,253.0,221.0
+SAL11386,Edmondson Park,Liverpool City Council,25.0,2792,9.0,60.0,21.5,1969.0,3616,0.545,growth area,212.0,
+SAL13444,Rouse Hill,Blacktown City Council; The Hills Shire Council,25.0,2000,12.5,38.0,19.0,1868.0,3984,0.469,growth area,135.0,
+SAL13369,Revesby,Canterbury-Bankstown Council,25.0,3129,8.0,49.0,15.7,655.0,5290,0.124,established,236.0,204.0
+SAL14191,Warriewood,Northern Beaches Council,25.0,1418,17.6,25.0,17.6,192.0,2848,0.067,established,70.0,50.0
+SAL13524,Seaforth (NSW),Northern Beaches Council,24.0,1964,12.2,46.0,23.4,305.0,2395,0.127,established,140.0,116.0
+SAL11833,Gymea,Sutherland Shire Council,24.0,1448,16.6,41.0,28.3,269.0,3434,0.078,established,81.0,60.0
+SAL13612,South Penrith,Penrith City Council,23.0,3908,5.9,39.0,10.0,253.0,4419,0.057,established,280.0,245.0
+SAL10855,Catherine Field,Camden Council,23.0,743,31.0,57.0,76.7,628.0,798,0.787,growth area,16.0,
+SAL13504,Sans Souci,Bayside Council; Georges River Council,23.0,2015,11.4,53.0,26.3,272.0,4422,0.062,established,152.0,128.0
+SAL14089,Vaucluse,Waverley Council; Woollahra Municipal Council,23.0,1606,14.3,31.0,19.3,483.0,3655,0.132,established,113.0,91.0
+SAL11961,Hunters Hill,The Council of the Municipality of Hunters Hill,23.0,2060,11.2,42.0,20.4,287.0,3206,0.09,established,160.0,135.0
+SAL14428,Woolooware,Sutherland Shire Council,22.0,893,24.6,58.0,64.9,203.0,2195,0.092,established,32.0,16.0
+SAL12108,Kenthurst,The Hills Shire Council,22.0,1488,14.8,11.0,7.4,163.0,1644,0.099,established,103.0,81.0
+SAL10283,Belrose,Northern Beaches Council,22.0,2310,9.5,45.0,19.5,312.0,3090,0.101,established,196.0,168.0
+SAL10238,Beacon Hill,Northern Beaches Council,22.0,2132,10.3,32.0,15.0,155.0,2484,0.062,established,176.0,150.0
+SAL10064,Appin (NSW),Wollondilly Shire Council,21.0,930,22.6,42.0,45.2,313.0,998,0.314,growth area,41.0,
+SAL12599,Merrylands,Cumberland Council,21.0,4842,4.3,36.0,7.4,3667.0,10909,0.336,growth area,334.0,
+SAL11001,Condell Park,Canterbury-Bankstown Council,21.0,2318,9.1,44.0,19.0,366.0,3698,0.099,established,209.0,180.0
+SAL11105,Cranebrook,Penrith City Council,21.0,4585,4.6,46.0,10.0,186.0,5320,0.035,established,327.0,288.0
+SAL11421,Emu Plains,Penrith City Council,21.0,2453,8.6,46.0,18.8,304.0,3083,0.099,established,222.0,191.0
+SAL12991,North Balgowlah,Northern Beaches Council,21.0,1026,20.5,51.0,49.7,110.0,1180,0.093,established,49.0,29.0
+SAL11533,Five Dock,City of Canada Bay Council,21.0,1737,12.1,49.0,28.2,318.0,4118,0.077,established,142.0,118.0
+SAL11551,Forestville (NSW),Northern Beaches Council,20.0,2326,8.6,38.0,16.3,286.0,3045,0.094,established,223.0,192.0
+SAL13179,Peakhurst,Georges River Council,20.0,2348,8.5,50.0,21.3,327.0,4408,0.074,established,226.0,195.0
+SAL11136,Croydon Park (NSW),Burwood Council; Canterbury-Bankstown Council; Inner West Council,20.0,1885,10.6,36.0,19.1,223.0,4260,0.052,established,165.0,139.0
+SAL13286,Punchbowl (Canterbury-Bankstown - NSW),Canterbury-Bankstown Council,20.0,3429,5.8,36.0,10.5,470.0,6538,0.072,established,284.0,249.0
+SAL11119,Cromer (NSW),Northern Beaches Council,20.0,2057,9.7,32.0,15.6,139.0,2753,0.05,established,191.0,163.0
+SAL10194,Barden Ridge,Sutherland Shire Council,20.0,1124,17.8,32.0,28.5,109.0,1252,0.087,established,67.0,47.0
+SAL10402,Blakehurst,Georges River Council,20.0,1747,11.4,35.0,20.0,381.0,2178,0.175,established,153.0,129.0
+SAL12636,Milperra,Canterbury-Bankstown Council,20.0,1254,15.9,30.0,23.9,433.0,1371,0.316,growth area,87.0,
+SAL13851,The Ponds,Blacktown City Council,20.0,3778,5.3,63.0,16.7,109.0,4673,0.023,established,302.0,265.0
+SAL13462,Russell Lea,City of Canada Bay Council,20.0,1215,16.5,44.0,36.2,178.0,1911,0.093,established,83.0,62.0
+SAL10271,Bellevue Hill,Woollahra Municipal Council,19.0,1372,13.8,36.0,26.2,627.0,4521,0.139,established,120.0,98.0
+SAL10907,Chipping Norton,Liverpool City Council,19.0,2387,8.0,28.0,11.7,417.0,3073,0.136,established,237.0,205.0
+SAL10965,Colebee,Blacktown City Council,19.0,1290,14.7,35.0,27.1,211.0,1338,0.158,established,105.0,83.0
+SAL13123,Oyster Bay,Sutherland Shire Council,19.0,1439,13.2,38.0,26.4,119.0,1866,0.064,established,130.0,108.0
+SAL10970,Collaroy (NSW),Northern Beaches Council,19.0,1245,15.3,13.0,10.4,148.0,3217,0.046,established,100.0,78.0
+SAL12573,Melonba,Blacktown City Council,19.0,419,45.3,45.0,107.4,1976.0,435,4.543,growth area,8.0,
+SAL12164,Kingsford (NSW),Randwick City Council,19.0,1820,10.4,34.0,18.7,716.0,5614,0.128,established,171.0,145.0
+SAL10002,Abbotsbury,Fairfield City Council,19.0,1210,15.7,27.0,22.3,59.0,1258,0.047,established,92.0,70.0
+SAL12723,Moorebank,Liverpool City Council,18.0,2900,6.2,39.0,13.4,628.0,3681,0.171,established,275.0,241.0
+SAL10769,Camden,Camden Council,18.0,947,19.0,14.0,14.8,118.0,1364,0.087,established,54.0,34.0
+SAL12334,Lilyfield,Inner West Council,18.0,1449,12.4,33.0,22.8,261.0,3192,0.082,established,137.0,113.0
+SAL10308,Berowra,The Council of the Shire of Hornsby,18.0,1467,12.3,25.0,17.0,94.0,1613,0.058,established,138.0,114.0
+SAL13426,Roseville,Ku-ring-gai Council; Willoughby City Council,18.0,2376,7.6,34.0,14.3,329.0,3711,0.089,established,246.0,214.0
+SAL11780,Gregory Hills,Camden Council,18.0,2700,6.7,57.0,21.1,609.0,2901,0.21,growth area,262.0,
+SAL10898,Chester Hill,Canterbury-Bankstown Council; Cumberland Council,18.0,2947,6.1,31.0,10.5,469.0,4265,0.11,established,277.0,243.0
+SAL12137,Killara (NSW),Ku-ring-gai Council,18.0,2020,8.9,36.0,17.8,333.0,4067,0.082,established,216.0,185.0
+SAL13325,Randwick,Randwick City Council,18.0,1626,11.1,45.0,27.7,702.0,13289,0.053,established,161.0,136.0
+SAL13065,Oakdale (NSW),Wollondilly Shire Council,17.0,613,27.7,0.0,0.0,110.0,657,0.167,established,23.0,8.0
+SAL12348,Lindfield,Ku-ring-gai Council,17.0,1997,8.5,28.0,14.0,289.0,4204,0.069,established,227.0,196.0
+SAL10817,Carlingford,City of Parramatta Council,17.0,5286,3.2,30.0,5.7,1858.0,9923,0.187,established,355.0,312.0
+SAL13033,Northmead,City of Parramatta Council,17.0,2131,8.0,27.0,12.7,230.0,4775,0.048,established,238.0,206.0
+SAL11296,Drummoyne,City of Canada Bay Council,17.0,1496,11.4,19.0,12.7,296.0,5527,0.054,established,154.0,130.0
+SAL10702,Burraneer,Sutherland Shire Council,17.0,1031,16.5,20.0,19.4,139.0,1266,0.11,established,84.0,63.0
+SAL10199,Bargo,Wollondilly Shire Council,17.0,1386,12.3,25.0,18.0,99.0,1622,0.061,established,139.0,115.0
+SAL10410,Bligh Park,Hawkesbury City Council,17.0,1765,9.6,30.0,17.0,40.0,2268,0.018,established,194.0,166.0
+SAL12515,Marsden Park,Blacktown City Council,17.0,4068,4.2,43.0,10.6,898.0,4295,0.209,growth area,336.0,
+SAL11431,Epping (NSW),City of Parramatta Council,17.0,4398,3.9,29.0,6.6,811.0,11234,0.072,established,340.0,298.0
+SAL10249,Beecroft,The Council of the Shire of Hornsby; City of Parramatta Council,17.0,2736,6.2,28.0,10.2,229.0,3527,0.065,established,276.0,242.0
+SAL12739,Mortdale,Georges River Council,17.0,1689,10.1,27.0,16.0,491.0,4231,0.116,established,181.0,155.0
+SAL11671,Glenhaven,The Council of the Shire of Hornsby; The Hills Shire Council,17.0,1674,10.2,15.0,9.0,97.0,2323,0.042,established,179.0,153.0
+SAL13015,North Ryde,Ryde City Council,17.0,2906,5.8,41.0,14.1,671.0,5319,0.126,established,285.0,250.0
+SAL12380,Loftus,Sutherland Shire Council,17.0,1238,13.7,25.0,20.2,100.0,1450,0.069,established,122.0,100.0
+SAL11621,Gilead,Campbelltown City Council,16.0,15,1066.7,12.0,800.0,624.0,409,1.526,growth area,,
+SAL11229,Dee Why,Northern Beaches Council,16.0,1512,10.6,35.0,23.1,608.0,10673,0.057,established,166.0,140.0
+SAL10772,Camden South,Camden Council,16.0,1503,10.6,38.0,25.3,66.0,1694,0.039,established,167.0,141.0
+SAL13032,Northbridge (NSW),Willoughby City Council,16.0,1588,10.1,33.0,20.8,291.0,2283,0.127,established,182.0,156.0
+SAL13423,Roselands,Canterbury-Bankstown Council,16.0,2414,6.6,44.0,18.2,418.0,4318,0.097,established,264.0,230.0
+SAL13013,North Rocks,The Hills Shire Council; City of Parramatta Council,16.0,2358,6.8,26.0,11.0,134.0,3172,0.042,established,259.0,227.0
+SAL11364,East Ryde,Ryde City Council,16.0,759,21.1,25.0,32.9,115.0,850,0.135,established,46.0,27.0
+SAL10513,Bossley Park,Fairfield City Council,16.0,4058,3.9,39.0,9.6,334.0,4611,0.072,established,341.0,299.0
+SAL12514,Marrickville,Inner West Council,16.0,3404,4.7,20.0,5.9,553.0,11689,0.047,established,325.0,286.0
+SAL11971,Hurstville,Georges River Council,16.0,3164,5.1,25.0,7.9,834.0,11578,0.072,established,309.0,272.0
+SAL12226,Kurrajong,Hawkesbury City Council,16.0,1004,15.9,35.0,34.9,57.0,1099,0.052,established,88.0,66.0
+SAL10155,Balgowlah Heights,Northern Beaches Council,16.0,1007,15.9,26.0,25.8,142.0,1095,0.13,established,89.0,67.0
+SAL13294,Pymble,Ku-ring-gai Council,16.0,2829,5.7,57.0,20.1,310.0,4205,0.074,established,290.0,255.0
+SAL12157,Kings Langley,Blacktown City Council,16.0,2911,5.5,43.0,14.8,887.0,3210,0.276,growth area,295.0,
+SAL10996,Como (NSW),Sutherland Shire Council,16.0,1185,13.5,31.0,26.2,84.0,1357,0.062,established,124.0,102.0
+SAL13299,Quakers Hill,Blacktown City Council,16.0,6155,2.6,47.0,7.6,360.0,8963,0.04,established,370.0,327.0
+SAL11746,Grasmere,Camden Council,15.0,430,34.9,11.0,25.6,202.0,691,0.292,growth area,13.0,
+SAL13716,Sutherland (NSW),Sutherland Shire Council,15.0,992,15.1,21.0,21.2,286.0,5616,0.051,established,101.0,79.0
+SAL11677,Glenorie,The Hills Shire Council; The Council of the Shire of Hornsby,15.0,1111,13.5,24.0,21.6,136.0,1210,0.112,established,125.0,103.0
+SAL13450,Rozelle,Inner West Council,15.0,884,17.0,18.0,20.4,242.0,4027,0.06,established,75.0,55.0
+SAL10771,Camden Park (NSW),Wollondilly Shire Council,15.0,660,22.7,21.0,31.8,6.0,687,0.009,established,40.0,23.0
+SAL11306,Dulwich Hill,Inner West Council,15.0,1729,8.7,25.0,14.5,237.0,6622,0.036,established,220.0,189.0
+SAL14267,West Pymble,Ku-ring-gai Council,15.0,1622,9.2,41.0,25.3,154.0,1758,0.088,established,206.0,177.0
+SAL11000,Concord West,City of Canada Bay Council,15.0,1616,9.3,30.0,18.6,467.0,2184,0.214,growth area,202.0,
+SAL13009,North Narrabeen,Northern Beaches Council,15.0,1744,8.6,14.0,8.0,194.0,2019,0.096,established,224.0,193.0
+SAL12994,North Bondi,Waverley Council,15.0,654,22.9,24.0,36.7,313.0,3830,0.082,established,38.0,21.0
+SAL12919,Narraweena,Northern Beaches Council,15.0,1755,8.5,28.0,16.0,99.0,2549,0.039,established,228.0,197.0
+SAL12306,Leichhardt (NSW),Inner West Council,15.0,2177,6.9,33.0,15.2,535.0,6586,0.081,established,258.0,226.0
+SAL10243,Beaumont Hills,The Hills Shire Council,15.0,2551,5.9,39.0,15.3,21.0,2625,0.008,established,281.0,246.0
+SAL12578,Menai,Sutherland Shire Council,15.0,2583,5.8,18.0,7.0,75.0,3530,0.021,established,286.0,251.0
+SAL11485,Fairlight,Northern Beaches Council,15.0,635,23.6,14.0,22.0,173.0,2623,0.066,established,35.0,19.0
+SAL13412,Rose Bay (NSW),Woollahra Municipal Council; Waverley Council,15.0,826,18.2,25.0,30.3,514.0,4520,0.114,established,62.0,42.0
+SAL10062,Annandale (NSW),Inner West Council,15.0,864,17.4,19.0,22.0,601.0,4248,0.141,established,72.0,52.0
+SAL13644,Springwood (NSW),Blue Mountains City Council,14.0,2694,5.2,4.0,1.5,113.0,3469,0.033,established,306.0,269.0
+SAL13614,South Turramurra,Ku-ring-gai Council,14.0,1001,14.0,28.0,28.0,66.0,1051,0.063,established,118.0,96.0
+SAL12138,Killarney Heights,Northern Beaches Council,14.0,1349,10.4,17.0,12.6,65.0,1453,0.045,established,172.0,146.0
+SAL13575,Smithfield (NSW),Fairfield City Council,14.0,3117,4.5,35.0,11.2,592.0,4287,0.138,established,330.0,291.0
+SAL12908,Naremburn,Willoughby City Council,14.0,893,15.7,16.0,17.9,153.0,2577,0.059,established,93.0,71.0
+SAL14094,Vineyard,Hawkesbury City Council,14.0,270,51.9,17.0,63.0,500.0,455,1.099,growth area,6.0,
+SAL13136,Pagewood,Bayside Council,14.0,986,14.2,22.0,22.3,119.0,1366,0.087,established,115.0,93.0
+SAL13424,Rosemeadow,Campbelltown City Council,14.0,2156,6.5,24.0,11.1,271.0,2631,0.103,established,267.0,233.0
+SAL11354,East Hills,Canterbury-Bankstown Council,14.0,778,18.0,20.0,25.7,116.0,1311,0.088,established,64.0,44.0
+SAL13595,South Coogee,Randwick City Council,14.0,797,17.6,26.0,32.6,134.0,2274,0.059,established,71.0,51.0
+SAL12485,Manly (NSW),Northern Beaches Council,14.0,790,17.7,11.0,13.9,374.0,8337,0.045,established,69.0,49.0
+SAL13468,Rydalmere,City of Parramatta Council,14.0,1339,10.5,28.0,20.9,290.0,2703,0.107,established,169.0,143.0
+SAL12907,Narellan Vale,Camden Council,14.0,2158,6.5,25.0,11.6,57.0,2277,0.025,established,266.0,232.0
+SAL10851,Casula,Liverpool City Council,14.0,3538,4.0,33.0,9.3,448.0,5258,0.085,established,339.0,297.0
+SAL13533,Seven Hills (NSW),Blacktown City Council,14.0,5686,2.5,32.0,5.6,550.0,7159,0.077,established,373.0,330.0
+SAL12430,Lugarno,Georges River Council,14.0,1772,7.9,18.0,10.2,75.0,1979,0.038,established,241.0,209.0
+SAL11286,Dover Heights,Waverley Council,13.0,870,14.9,18.0,20.7,180.0,1433,0.126,established,102.0,80.0
+SAL10462,Bondi,Waverley Council,13.0,294,44.2,17.0,57.8,320.0,5068,0.063,established,9.0,1.0
+SAL10897,Cherrybrook,The Council of the Shire of Hornsby,13.0,4841,2.7,32.0,6.6,138.0,6139,0.022,established,368.0,325.0
+SAL10900,Chifley (NSW),Randwick City Council,13.0,677,19.2,26.0,38.4,154.0,1239,0.124,established,53.0,33.0
+SAL10257,Belfield,Strathfield Municipal Council; Canterbury-Bankstown Council,13.0,1460,8.9,28.0,19.2,122.0,2325,0.052,established,217.0,186.0
+SAL11135,Croydon (NSW),Inner West Council; Burwood Council,13.0,2032,6.4,20.0,9.8,231.0,3921,0.059,established,271.0,237.0
+SAL11944,Hornsby Heights,The Council of the Shire of Hornsby,13.0,2026,6.4,14.0,6.9,104.0,2122,0.049,established,270.0,236.0
+SAL12275,Lane Cove,Lane Cove Municipal Council,13.0,1501,8.7,26.0,17.3,526.0,5422,0.097,established,221.0,190.0
+SAL14285,Wheeler Heights,Northern Beaches Council,13.0,898,14.5,18.0,20.0,50.0,1014,0.049,established,111.0,89.0
+SAL12618,Middleton Grange,Liverpool City Council,13.0,1707,7.6,45.0,26.4,126.0,1933,0.065,established,247.0,215.0
+SAL10309,Berowra Heights,The Council of the Shire of Hornsby,13.0,1669,7.8,25.0,15.0,76.0,1850,0.041,established,242.0,210.0
+SAL13132,Padstow Heights,Canterbury-Bankstown Council,13.0,910,14.3,21.0,23.1,162.0,1347,0.12,established,114.0,92.0
+SAL12462,Malabar,Randwick City Council,13.0,824,15.8,24.0,29.1,136.0,1443,0.094,established,91.0,69.0
+SAL10224,Bass Hill,Canterbury-Bankstown Council,13.0,2010,6.5,30.0,14.9,298.0,2985,0.1,established,268.0,234.0
+SAL13272,Prestons,Liverpool City Council,13.0,3831,3.4,30.0,7.8,189.0,4248,0.044,established,350.0,308.0
+SAL12761,Mount Colah,The Council of the Shire of Hornsby,13.0,2236,5.8,14.0,6.3,122.0,2768,0.044,established,287.0,252.0
+SAL13023,North Turramurra,Ku-ring-gai Council,13.0,1079,12.0,32.0,29.7,161.0,1627,0.099,established,144.0,120.0
+SAL12486,Manly Vale,Northern Beaches Council,13.0,833,15.6,27.0,32.4,63.0,2651,0.024,established,94.0,72.0
+SAL13866,Thornleigh,The Council of the Shire of Hornsby,13.0,2274,5.7,27.0,11.9,2963.0,3097,0.957,growth area,291.0,
+SAL11359,East Kurrajong,Hawkesbury City Council,12.0,643,18.7,16.0,24.9,19.0,662,0.029,established,58.0,38.0
+SAL12683,Mona Vale,Northern Beaches Council,12.0,2129,5.6,18.0,8.5,573.0,4243,0.135,established,293.0,257.0
+SAL14537,Yowie Bay,Sutherland Shire Council,12.0,899,13.3,19.0,21.1,119.0,1077,0.11,established,128.0,106.0
+SAL10330,Beverly Hills,Canterbury-Bankstown Council; Georges River Council,12.0,2361,5.1,32.0,13.6,275.0,3757,0.073,established,310.0,273.0
+SAL11686,Glenwood (NSW),Blacktown City Council,12.0,4374,2.7,29.0,6.6,84.0,4585,0.018,established,369.0,326.0
+SAL10406,Blaxland (NSW),Blue Mountains City Council,12.0,2489,4.8,10.0,4.0,127.0,2832,0.045,established,321.0,282.0
+SAL13383,Riverstone,Blacktown City Council,12.0,2642,4.5,28.0,10.6,1001.0,2945,0.34,growth area,331.0,
+SAL11380,Edensor Park,Fairfield City Council,12.0,2590,4.6,20.0,7.7,166.0,2963,0.056,established,328.0,289.0
+SAL12494,Maraylya,The Hills Shire Council; Hawkesbury City Council,12.0,365,32.9,11.0,30.1,45.0,403,0.112,established,14.0,2.0
+SAL13419,Rosebery (NSW),Bayside Council; Council of the City of Sydney,12.0,1306,9.2,20.0,15.3,279.0,6337,0.044,established,207.0,178.0
+SAL10515,Botany,Bayside Council,12.0,1318,9.1,1.0,0.8,246.0,5193,0.047,established,210.0,181.0
+SAL14320,Willoughby (NSW),Willoughby City Council,11.0,1406,7.8,36.0,25.6,400.0,2688,0.149,established,243.0,211.0
+SAL13819,Terrey Hills,Northern Beaches Council,11.0,857,12.8,15.0,17.5,56.0,1035,0.054,established,133.0,111.0
+SAL10263,Bella Vista,The Hills Shire Council,11.0,1997,5.5,13.0,6.5,114.0,2605,0.044,established,296.0,259.0
+SAL13180,Peakhurst Heights,Georges River Council,11.0,752,14.6,20.0,26.6,47.0,882,0.053,established,109.0,87.0
+SAL10591,Bronte,Waverley Council,11.0,814,13.5,16.0,19.7,228.0,2903,0.079,established,126.0,104.0
+SAL13385,Riverview (NSW),Lane Cove Municipal Council,11.0,915,12.0,26.0,28.4,69.0,984,0.07,established,145.0,121.0
+SAL11360,East Lindfield,Ku-ring-gai Council,11.0,1027,10.7,33.0,32.1,85.0,1280,0.066,established,163.0,137.0
+SAL10154,Balgowlah,Northern Beaches Council,11.0,1091,10.1,25.0,22.9,215.0,3369,0.064,established,183.0,157.0
+SAL12010,Jannali,Sutherland Shire Council,11.0,1238,8.9,33.0,26.7,169.0,2568,0.066,established,218.0,187.0
+SAL10178,Bangor (NSW),Sutherland Shire Council,11.0,1617,6.8,14.0,8.7,43.0,1867,0.023,established,260.0,228.0
+SAL11015,Coogee (NSW),Randwick City Council,11.0,655,16.8,17.0,26.0,408.0,7082,0.058,established,79.0,59.0
+SAL10003,Abbotsford (NSW),City of Canada Bay Council,11.0,651,16.9,16.0,24.6,140.0,2478,0.056,established,76.0,56.0
+SAL13290,Putney,Ryde City Council,11.0,1113,9.9,26.0,23.4,340.0,1411,0.241,growth area,188.0,
+SAL11743,Grantham Farm,Blacktown City Council,11.0,1112,9.9,18.0,16.2,480.0,1155,0.416,growth area,187.0,
+SAL12825,Mulgoa,Penrith City Council,11.0,583,18.9,8.0,13.7,49.0,615,0.08,established,56.0,36.0
+SAL11982,Illawong,Sutherland Shire Council,11.0,2172,5.1,16.0,7.4,76.0,2428,0.031,established,311.0,274.0
+SAL13000,North Epping,The Council of the Shire of Hornsby,11.0,1383,8.0,22.0,15.9,115.0,1566,0.073,established,239.0,207.0
+SAL11372,Eastwood (NSW),Ryde City Council; City of Parramatta Council,11.0,3437,3.2,27.0,7.9,899.0,7041,0.128,established,356.0,313.0
+SAL13615,South Wentworthville,Cumberland Council,11.0,1209,9.1,13.0,10.8,209.0,2329,0.09,established,211.0,182.0
+SAL11649,Glen Alpine,Campbelltown City Council,10.0,1317,7.6,17.0,12.9,31.0,1369,0.023,established,248.0,216.0
+SAL13194,Pennant Hills,The Council of the Shire of Hornsby,10.0,1919,5.2,17.0,8.9,165.0,2806,0.059,established,307.0,270.0
+SAL10937,Clovelly,Randwick City Council,10.0,456,21.9,22.0,48.2,170.0,2007,0.085,established,42.0,24.0
+SAL11987,Ingleburn,Campbelltown City Council,10.0,3422,2.9,15.0,4.4,724.0,5389,0.134,established,362.0,319.0
+SAL10181,Bankstown,Canterbury-Bankstown Council,10.0,3292,3.0,16.0,4.9,904.0,12177,0.074,established,358.0,315.0
+SAL11438,Ermington,City of Parramatta Council,10.0,2579,3.9,42.0,16.3,860.0,4590,0.187,established,342.0,300.0
+SAL12653,Minto,Campbelltown City Council,10.0,3348,3.0,11.0,3.3,300.0,4398,0.068,established,359.0,316.0
+SAL13341,Razorback,Wollondilly Shire Council,10.0,329,30.4,6.0,18.2,37.0,346,0.107,established,19.0,5.0
+SAL12270,Lalor Park,Blacktown City Council,10.0,2596,3.9,15.0,5.8,217.0,3069,0.071,established,343.0,301.0
+SAL13316,Raby,Campbelltown City Council,10.0,1794,5.6,19.0,10.6,56.0,2001,0.028,established,294.0,258.0
+SAL10566,Brighton-Le-Sands,Bayside Council,10.0,1041,9.6,15.0,14.4,125.0,3906,0.032,established,195.0,167.0
+SAL10934,Clontarf (NSW),Northern Beaches Council,10.0,544,18.4,7.0,12.9,69.0,597,0.116,established,60.0,40.0
+SAL11168,Curl Curl,Northern Beaches Council,10.0,560,17.9,10.0,17.9,81.0,801,0.101,established,66.0,46.0
+SAL13007,North Manly,Northern Beaches Council,10.0,872,11.5,27.0,31.0,133.0,1106,0.12,established,149.0,125.0
+SAL11176,Currans Hill,Camden Council,10.0,1700,5.9,13.0,7.6,64.0,1854,0.035,established,282.0,247.0
+SAL11331,Dural (Hornsby - NSW),The Council of the Shire of Hornsby,10.0,2006,5.0,11.0,5.5,148.0,2654,0.056,established,313.0,276.0
+SAL10741,Caddens,Penrith City Council,10.0,878,11.4,22.0,25.1,877.0,1025,0.856,growth area,155.0,
+SAL11113,Cremorne (NSW),North Sydney Council,10.0,876,11.4,17.0,19.4,315.0,5738,0.055,established,156.0,131.0
+SAL13143,Palm Beach (NSW),Northern Beaches Council,10.0,591,16.9,2.0,3.4,181.0,1077,0.168,established,77.0,57.0
+SAL10987,Colyton,Penrith City Council,10.0,2755,3.6,13.0,4.7,214.0,3023,0.071,established,346.0,304.0
+SAL11285,Douglas Park,Wollondilly Shire Council,10.0,411,24.3,7.0,17.0,36.0,443,0.081,established,33.0,17.0
+SAL11688,Glossodia,Hawkesbury City Council,10.0,910,11.0,15.0,16.5,607.0,953,0.637,growth area,162.0,
+SAL11776,Greenwich,Lane Cove Municipal Council,10.0,1076,9.3,12.0,11.2,228.0,2314,0.099,established,203.0,174.0
+SAL12529,Mascot,Bayside Council,9.0,1704,5.3,18.0,10.6,1106.0,9146,0.121,established,303.0,266.0
+SAL11483,Fairfield West,Fairfield City Council,9.0,3146,2.9,19.0,6.0,351.0,3719,0.094,established,363.0,320.0
+SAL12277,Lane Cove West,Lane Cove Municipal Council,9.0,616,14.6,20.0,32.5,97.0,1191,0.081,established,110.0,88.0
+SAL13517,Schofields,Blacktown City Council,9.0,3820,2.4,23.0,6.0,972.0,4812,0.202,growth area,376.0,
+SAL10858,Cattai,Hawkesbury City Council; The Hills Shire Council,9.0,294,30.6,11.0,37.4,47.0,328,0.143,established,17.0,3.0
+SAL10350,Bilgola Plateau,Northern Beaches Council,9.0,1202,7.5,3.0,2.5,82.0,1274,0.064,established,249.0,217.0
+SAL12807,Mount Vernon,Penrith City Council,9.0,309,29.1,0.0,0.0,31.0,322,0.096,established,21.0,7.0
+SAL10165,Balmain,Inner West Council,9.0,974,9.2,7.0,7.2,313.0,5037,0.062,established,208.0,179.0
+SAL13406,Rodd Point,City of Canada Bay Council,9.0,440,20.5,18.0,40.9,67.0,505,0.133,established,50.0,30.0
+SAL12097,Kellyville Ridge,Blacktown City Council,9.0,2660,3.4,26.0,9.8,704.0,3227,0.218,growth area,351.0,
+SAL14254,Werrington Downs,Penrith City Council,9.0,1082,8.3,19.0,17.6,41.0,1128,0.036,established,234.0,202.0
+SAL12313,Leonay,Penrith City Council,9.0,862,10.4,16.0,18.6,59.0,889,0.066,established,173.0,147.0
+SAL11358,East Killara,Ku-ring-gai Council,9.0,878,10.3,14.0,15.9,73.0,962,0.076,established,177.0,151.0
+SAL13026,North Willoughby,Willoughby City Council,9.0,781,11.5,27.0,34.6,215.0,1607,0.134,established,150.0,126.0
+SAL11400,Elizabeth Hills,Liverpool City Council,9.0,735,12.2,21.0,28.6,11.0,844,0.013,established,141.0,117.0
+SAL11441,Erskine Park,Penrith City Council,9.0,1939,4.6,24.0,12.4,90.0,2029,0.044,established,329.0,290.0
+SAL13202,Petersham,Inner West Council,9.0,770,11.7,9.0,11.7,259.0,3876,0.067,established,148.0,124.0
+SAL12358,Little Bay,Randwick City Council,9.0,537,16.8,17.0,31.7,486.0,2041,0.238,growth area,80.0,
+SAL14422,Woollahra,Woollahra Municipal Council,9.0,532,16.9,8.0,15.0,490.0,3523,0.139,established,78.0,58.0
+SAL11013,Connells Point,Georges River Council,9.0,839,10.7,17.0,20.3,77.0,978,0.079,established,164.0,138.0
+SAL14119,Wallacia,Liverpool City Council; Wollondilly Shire Council; Penrith City Council,9.0,481,18.7,8.0,16.6,24.0,588,0.041,established,59.0,39.0
+SAL14503,Yarrawarrah,Sutherland Shire Council,9.0,876,10.3,7.0,8.0,28.0,943,0.03,established,178.0,152.0
+SAL14352,Winmalee,Blue Mountains City Council,9.0,2199,4.1,5.0,2.3,64.0,2331,0.027,established,338.0,296.0
+SAL10094,Ashbury,Canterbury-Bankstown Council; Inner West Council,9.0,998,9.0,16.0,16.0,353.0,1149,0.307,growth area,213.0,
+SAL13074,Oatlands (NSW),City of Parramatta Council,9.0,1130,8.0,21.0,18.6,315.0,1973,0.16,established,240.0,208.0
+SAL11392,Elanora Heights,Northern Beaches Council,9.0,1322,6.8,13.0,9.8,98.0,1461,0.067,established,261.0,229.0
+SAL12107,Kensington (NSW),Randwick City Council,9.0,915,9.8,7.0,7.7,528.0,5284,0.1,established,189.0,161.0
+SAL14263,West Hoxton,Liverpool City Council,9.0,2488,3.6,25.0,10.0,36.0,2692,0.013,established,347.0,305.0
+SAL11724,Gordon (NSW),Ku-ring-gai Council,8.0,1448,5.5,17.0,11.7,208.0,3539,0.059,established,297.0,260.0
+SAL10917,Claremont Meadows,Penrith City Council,8.0,1485,5.4,21.0,14.1,106.0,1624,0.065,established,299.0,262.0
+SAL14210,Wattle Grove (NSW),Liverpool City Council,8.0,2747,2.9,23.0,8.4,77.0,2895,0.027,established,364.0,321.0
+SAL14321,Willoughby East,Willoughby City Council,8.0,543,14.7,19.0,35.0,49.0,592,0.083,established,106.0,84.0
+SAL11221,Davidson,Northern Beaches Council,8.0,853,9.4,13.0,15.2,33.0,886,0.037,established,198.0,170.0
+SAL12644,Minchinbury,Blacktown City Council,8.0,1596,5.0,12.0,7.5,155.0,1724,0.09,established,314.0,277.0
+SAL12428,Luddenham,Penrith City Council; Liverpool City Council,8.0,519,15.4,1.0,1.9,49.0,563,0.087,established,97.0,75.0
+SAL10197,Bardwell Valley,Bayside Council,8.0,520,15.4,17.0,32.7,72.0,823,0.087,established,98.0,76.0
+SAL13411,Ropes Crossing,Blacktown City Council,8.0,1664,4.8,11.0,6.6,6.0,2211,0.003,established,322.0,283.0
+SAL10087,Arncliffe,Bayside Council,8.0,1626,4.9,19.0,11.7,915.0,4567,0.2,growth area,318.0,
+SAL11890,Heathcote (NSW),Sutherland Shire Council,8.0,1600,5.0,11.0,6.9,308.0,2237,0.138,established,315.0,278.0
+SAL13747,Tallawong,Blacktown City Council,8.0,1666,4.8,21.0,12.6,317.0,2112,0.15,established,323.0,284.0
+SAL10864,Cecil Hills,Liverpool City Council,8.0,1767,4.5,16.0,9.1,37.0,1913,0.019,established,332.0,292.0
+SAL13691,Strathfield South,Strathfield Municipal Council,8.0,707,11.3,14.0,19.8,228.0,1373,0.166,established,158.0,133.0
+SAL11950,Horsley Park,Fairfield City Council,8.0,502,15.9,10.0,19.9,44.0,572,0.077,established,90.0,68.0
+SAL12224,Kurnell,Sutherland Shire Council,8.0,756,10.6,2.0,2.6,43.0,831,0.052,established,168.0,142.0
+SAL10777,Cammeray,North Sydney Council,8.0,759,10.5,13.0,17.1,151.0,3429,0.044,established,170.0,144.0
+SAL12697,Monterey,Bayside Council,8.0,789,10.1,13.0,16.5,72.0,1952,0.037,established,184.0,158.0
+SAL10195,Bardia,Campbelltown City Council,8.0,1333,6.0,20.0,15.0,234.0,1701,0.138,established,278.0,244.0
+SAL13733,Sylvania Waters,Sutherland Shire Council,8.0,852,9.4,8.0,9.4,92.0,1136,0.081,established,199.0,171.0
+SAL13652,St Helens Park,Campbelltown City Council,8.0,1914,4.2,21.0,11.0,37.0,2209,0.017,established,337.0,295.0
+SAL13192,Pemulwuy,Cumberland Council,8.0,1250,6.4,12.0,9.6,56.0,1760,0.032,established,272.0,238.0
+SAL11014,Constitution Hill,City of Parramatta Council,8.0,864,9.3,18.0,20.8,116.0,1473,0.079,established,204.0,175.0
+SAL14268,West Ryde,Ryde City Council,8.0,2062,3.9,26.0,12.6,498.0,5385,0.092,established,344.0,302.0
+SAL10279,Belmore,Canterbury-Bankstown Council,8.0,2085,3.8,18.0,8.6,352.0,5217,0.067,established,345.0,303.0
+SAL14166,Wareemba,City of Canada Bay Council,8.0,320,25.0,13.0,40.6,58.0,622,0.093,established,30.0,14.0
+SAL11586,Galston,The Council of the Shire of Hornsby,8.0,896,8.9,12.0,13.4,60.0,1126,0.053,established,219.0,188.0
+SAL11408,Ellis Lane,Camden Council,8.0,265,30.2,5.0,18.9,38.0,277,0.137,established,20.0,6.0
+SAL12906,Narellan,Camden Council,8.0,1087,7.4,12.0,11.0,237.0,1248,0.19,established,251.0,219.0
+SAL12276,Lane Cove North,Willoughby City Council; Lane Cove Municipal Council,8.0,1128,7.1,19.0,16.8,248.0,5360,0.046,established,255.0,223.0
+SAL12158,Kings Park (NSW),Blacktown City Council,8.0,1115,7.2,12.0,10.8,78.0,1255,0.062,established,254.0,222.0
+SAL14192,Warrimoo,Blue Mountains City Council,7.0,832,8.4,1.0,1.2,37.0,877,0.042,established,231.0,199.0
+SAL10819,Carnes Hill,Liverpool City Council,7.0,826,8.5,25.0,30.3,41.0,868,0.047,established,229.0,198.0
+SAL10526,Bowen Mountain,Hawkesbury City Council,7.0,528,13.3,6.0,11.4,8.0,552,0.014,established,129.0,107.0
+SAL10196,Bardwell Park,Bayside Council,7.0,689,10.2,5.0,7.3,56.0,850,0.066,established,180.0,154.0
+SAL12009,Jamisontown,Penrith City Council,7.0,1391,5.0,13.0,9.3,72.0,2358,0.031,established,316.0,279.0
+SAL14253,Werrington County,Penrith City Council,7.0,1231,5.7,18.0,14.6,51.0,1281,0.04,established,292.0,256.0
+SAL11420,Emu Heights (NSW),Penrith City Council,7.0,1063,6.6,20.0,18.8,48.0,1121,0.043,established,265.0,231.0
+SAL13394,Rockdale,Bayside Council,7.0,1360,5.1,21.0,15.4,576.0,6240,0.092,established,312.0,275.0
+SAL13427,Roseville Chase,Ku-ring-gai Council,7.0,497,14.1,16.0,32.2,47.0,540,0.087,established,117.0,95.0
+SAL10021,Agnes Banks,Hawkesbury City Council; Penrith City Council,7.0,304,23.0,5.0,16.4,22.0,323,0.068,established,37.0,20.0
+SAL12767,Mount Druitt,Blacktown City Council,7.0,2370,3.0,8.0,3.4,368.0,5619,0.065,established,360.0,317.0
+SAL10891,Chatswood,Willoughby City Council,7.0,2660,2.6,21.0,7.9,1358.0,10768,0.126,established,371.0,328.0
+SAL10849,Castlereagh,Penrith City Council,7.0,339,20.6,4.0,11.8,32.0,373,0.086,established,47.0,28.0
+SAL13105,Orangeville,Wollondilly Shire Council,7.0,382,18.3,7.0,18.3,29.0,404,0.072,established,61.0,41.0
+SAL10716,Burwood (NSW),Burwood Council,7.0,1427,4.9,11.0,7.7,933.0,7487,0.125,established,319.0,280.0
+SAL12223,Kurmond,Hawkesbury City Council,7.0,280,25.0,6.0,21.4,44.0,300,0.147,established,31.0,15.0
+SAL13011,North Parramatta,City of Parramatta Council,6.0,1130,5.3,16.0,14.2,216.0,5167,0.042,established,304.0,267.0
+SAL11933,Holsworthy,Liverpool City Council,6.0,1203,5.0,14.0,11.6,490.0,1573,0.312,growth area,317.0,
+SAL11796,Guildford (NSW),Cumberland Council,6.0,3841,1.6,22.0,5.7,731.0,7741,0.094,established,388.0,342.0
+SAL10329,Beverley Park,Georges River Council,6.0,621,9.7,11.0,17.7,87.0,923,0.094,established,192.0,164.0
+SAL12574,Melrose Park (NSW),Ryde City Council,6.0,480,12.5,16.0,33.3,767.0,808,0.949,growth area,136.0,
+SAL10073,Arcadia (NSW),The Council of the Shire of Hornsby,6.0,442,13.6,7.0,15.8,43.0,464,0.093,established,123.0,101.0
+SAL12384,Londonderry (NSW),Penrith City Council,6.0,1098,5.5,9.0,8.2,53.0,1195,0.044,established,298.0,261.0
+SAL11371,Eastlakes,Bayside Council,6.0,712,8.4,11.0,15.4,53.0,2789,0.019,established,232.0,200.0
+SAL10031,Alfords Point,Sutherland Shire Council,6.0,930,6.5,5.0,5.4,19.0,965,0.02,established,269.0,235.0
+SAL13925,Toongabbie (NSW),City of Parramatta Council; Blacktown City Council,6.0,3082,1.9,9.0,2.9,479.0,5579,0.086,established,385.0,339.0
+SAL10540,Bradbury (NSW),Campbelltown City Council,6.0,2844,2.1,12.0,4.2,389.0,3355,0.116,established,381.0,336.0
+SAL13531,Sefton,Canterbury-Bankstown Council,6.0,1246,4.8,8.0,6.4,269.0,1926,0.14,established,324.0,285.0
+SAL11770,Greenhills Beach,Sutherland Shire Council,6.0,368,16.3,0.0,0.0,17.0,370,0.046,established,85.0,64.0
+SAL11888,Hazelbrook,Blue Mountains City Council,6.0,1830,3.3,0.0,0.0,75.0,2022,0.037,established,353.0,310.0
+SAL12325,Lidcombe,Cumberland Council,6.0,3021,2.0,16.0,5.3,1520.0,8664,0.175,established,382.0,337.0
+SAL13781,Taren Point,Sutherland Shire Council,6.0,348,17.2,8.0,23.0,62.0,773,0.08,established,73.0,53.0
+SAL11970,Hurlstone Park,Canterbury-Bankstown Council; Inner West Council,6.0,1043,5.8,10.0,9.6,87.0,2114,0.041,established,288.0,253.0
+SAL10724,Buxton (NSW),Wollondilly Shire Council,6.0,669,9.0,11.0,16.4,37.0,701,0.053,established,214.0,183.0
+SAL13410,Rooty Hill,Blacktown City Council,6.0,3518,1.7,11.0,3.1,221.0,4836,0.046,established,387.0,341.0
+SAL11942,Horningsea Park,Liverpool City Council,6.0,996,6.0,12.0,12.0,223.0,1035,0.215,growth area,279.0,
+SAL13655,St Ives Chase,Ku-ring-gai Council,6.0,956,6.3,15.0,15.7,78.0,1028,0.076,established,274.0,240.0
+SAL10107,Auburn (NSW),Cumberland Council,6.0,4615,1.3,13.0,2.8,886.0,12132,0.073,established,389.0,343.0
+SAL10669,Bundeena,Sutherland Shire Council,6.0,765,7.8,2.0,2.6,61.0,936,0.065,established,244.0,212.0
+SAL14305,Wilberforce (NSW),Hawkesbury City Council,6.0,939,6.4,21.0,22.4,69.0,1004,0.069,established,273.0,239.0
+SAL11851,Hammondville,Liverpool City Council,6.0,733,8.2,11.0,15.0,73.0,1206,0.061,established,235.0,203.0
+SAL10469,Bonnyrigg,Fairfield City Council,6.0,2123,2.8,10.0,4.7,190.0,3039,0.063,established,367.0,324.0
+SAL13658,St Marys (NSW),Penrith City Council,6.0,2442,2.5,6.0,2.5,391.0,5161,0.076,established,374.0,331.0
+SAL13757,Tamarama,Waverley Council,6.0,127,47.2,7.0,55.1,123.0,646,0.19,established,,
+SAL13861,Theresa Park,Wollondilly Shire Council,6.0,170,35.3,0.0,0.0,23.0,181,0.127,established,,
+SAL10099,Ashfield (NSW),Inner West Council,6.0,2047,2.9,16.0,7.8,337.0,10368,0.033,established,365.0,322.0
+SAL14249,Werombi,Wollondilly Shire Council,6.0,263,22.8,2.0,7.6,27.0,283,0.095,established,39.0,22.0
+SAL10779,Campbelltown (NSW),Campbelltown City Council,6.0,3218,1.9,25.0,7.8,2321.0,6925,0.335,growth area,384.0,
+SAL13256,Port Hacking,Sutherland Shire Council,6.0,337,17.8,4.0,11.9,36.0,374,0.096,established,68.0,48.0
+SAL13195,Penrith,Penrith City Council,6.0,2824,2.1,14.0,5.0,1995.0,8790,0.227,growth area,380.0,
+SAL13197,Penshurst (NSW),Georges River Council,6.0,1873,3.2,12.0,6.4,161.0,4885,0.033,established,357.0,314.0
+SAL12796,Mount Pritchard,Liverpool City Council; Fairfield City Council,6.0,2679,2.2,16.0,6.0,273.0,3234,0.084,established,377.0,333.0
+SAL10738,Cabramatta,Fairfield City Council,5.0,2528,2.0,7.0,2.8,766.0,7120,0.108,established,383.0,338.0
+SAL13359,Regentville,Penrith City Council,5.0,278,18.0,11.0,39.6,10.0,288,0.035,established,65.0,45.0
+SAL12799,Mount Riverview,Blue Mountains City Council,5.0,1074,4.7,2.0,1.9,45.0,1114,0.04,established,326.0,287.0
+SAL14217,Waverley (NSW),Waverley Council,5.0,274,18.2,10.0,36.5,96.0,1740,0.055,established,63.0,43.0
+SAL12081,Kareela,Sutherland Shire Council,5.0,1021,4.9,12.0,11.8,31.0,1184,0.026,established,320.0,281.0
+SAL10470,Bonnyrigg Heights,Fairfield City Council,5.0,1901,2.6,6.0,3.2,85.0,2033,0.042,established,372.0,329.0
+SAL13203,Pheasants Nest,Wollondilly Shire Council,5.0,206,24.3,2.0,9.7,23.0,227,0.101,established,34.0,18.0
+SAL13617,South Windsor,Hawkesbury City Council,5.0,1687,3.0,6.0,3.6,69.0,2333,0.03,established,361.0,318.0
+SAL14281,Wetherill Park,Penrith City Council; Fairfield City Council,5.0,1744,2.9,12.0,6.9,154.0,2039,0.076,established,366.0,323.0
+SAL14205,Watsons Bay,Woollahra Municipal Council,5.0,122,41.0,2.0,16.4,38.0,312,0.122,established,,
+SAL13474,Sackville North,The Hills Shire Council,5.0,112,44.6,4.0,35.7,16.0,122,0.131,established,,
+SAL13241,Pleasure Point,Liverpool City Council,5.0,164,30.5,5.0,30.5,13.0,171,0.076,established,,
+SAL12510,Maroota,The Hills Shire Council,5.0,178,28.1,4.0,22.5,23.0,198,0.116,established,,
+SAL11668,Glenfield (NSW),Campbelltown City Council,5.0,2233,2.2,9.0,4.0,189.0,3378,0.056,established,378.0,334.0
+SAL14495,Yarramundi,Hawkesbury City Council,5.0,232,21.6,5.0,21.6,7.0,245,0.029,established,43.0,25.0
+SAL14277,Westleigh,The Council of the Shire of Hornsby,5.0,1455,3.4,6.0,4.1,47.0,1533,0.031,established,352.0,309.0
+SAL12516,Marsfield,Ryde City Council,5.0,1503,3.3,7.0,4.7,333.0,5119,0.065,established,354.0,311.0
+SAL10334,Bexley North,Bayside Council,5.0,1116,4.5,13.0,11.6,104.0,1602,0.065,established,333.0,293.0
+SAL12495,Marayong,Blacktown City Council,5.0,2299,2.2,7.0,3.0,225.0,2796,0.08,established,379.0,335.0
+SAL11767,Greenfield Park,Fairfield City Council,5.0,1395,3.6,7.0,5.0,97.0,1516,0.064,established,349.0,307.0
+SAL12986,Normanhurst,The Council of the Shire of Hornsby,5.0,1392,3.6,18.0,12.9,127.0,1864,0.068,established,348.0,306.0
+SAL11972,Hurstville Grove,Georges River Council,5.0,716,7.0,13.0,18.2,101.0,853,0.118,established,256.0,224.0
+SAL14520,Yellow Rock (Blue Mountains - NSW),Blue Mountains City Council,5.0,362,13.8,0.0,0.0,15.0,377,0.04,established,121.0,99.0
+SAL10848,Castlecrag,Willoughby City Council,5.0,930,5.4,8.0,8.6,137.0,1030,0.133,established,300.0,263.0
+SAL10104,Asquith,The Council of the Shire of Hornsby,5.0,935,5.3,9.0,9.6,168.0,2387,0.07,established,305.0,268.0
+SAL13603,South Hurstville,Georges River Council,5.0,868,5.8,13.0,15.0,111.0,1864,0.06,established,289.0,254.0
+SAL11750,Grays Point,Sutherland Shire Council,5.0,955,5.2,0.0,0.0,49.0,1024,0.048,established,308.0,271.0
+SAL13307,Queens Park (NSW),Waverley Council,5.0,415,12.0,4.0,9.6,113.0,1255,0.09,established,146.0,122.0
+SAL11922,Hinchinbrook (NSW),Liverpool City Council,5.0,2759,1.8,11.0,4.0,124.0,3213,0.039,established,386.0,340.0
+SAL11315,Dundas (NSW),City of Parramatta Council,5.0,851,5.9,8.0,9.4,199.0,1729,0.115,established,283.0,248.0
+SAL13665,Stanmore (NSW),Inner West Council,4.0,587,6.8,2.0,3.4,179.0,3487,0.051,established,,
+SAL10373,Birchgrove,Inner West Council,4.0,363,11.0,3.0,8.3,97.0,1452,0.067,established,,
+SAL12943,Neutral Bay,North Sydney Council,4.0,390,10.3,2.0,5.1,262.0,5452,0.048,established,,
+SAL13702,Summer Hill (Inner West - NSW),Inner West Council,4.0,609,6.6,5.0,8.2,162.0,3491,0.046,established,,
+SAL11567,Freemans Reach,Hawkesbury City Council,4.0,659,6.1,9.0,13.7,20.0,677,0.03,established,,
+SAL14245,Wentworthville,Cumberland Council; City of Parramatta Council,4.0,1820,2.2,8.0,4.4,450.0,5354,0.084,established,,
+SAL12087,Kearns,Campbelltown City Council,4.0,822,4.9,6.0,7.3,17.0,877,0.019,established,,
+SAL10734,Cabarita (NSW),City of Canada Bay Council,4.0,307,13.0,10.0,32.6,38.0,775,0.049,established,,
+SAL10378,Birrong,Canterbury-Bankstown Council,4.0,805,5.0,3.0,3.7,146.0,1005,0.145,established,,
+SAL12785,Mount Lewis,Canterbury-Bankstown Council,4.0,306,13.1,6.0,19.6,25.0,380,0.066,established,,
+SAL12614,Middle Dural,The Hills Shire Council; The Council of the Shire of Hornsby,4.0,294,13.6,3.0,10.2,34.0,316,0.108,established,,
+SAL11283,Double Bay,Woollahra Municipal Council,4.0,286,14.0,2.0,7.0,274.0,2525,0.109,established,,
+SAL14183,Warrawee,The Hills Shire Council; Ku-ring-gai Council,4.0,675,5.9,14.0,20.7,97.0,1124,0.086,established,,
+SAL10927,Clemton Park,Canterbury-Bankstown Council,4.0,406,9.9,7.0,17.2,22.0,557,0.039,established,,
+SAL13797,Telopea,City of Parramatta Council,4.0,720,5.6,5.0,6.9,233.0,2373,0.098,established,,
+SAL12317,Leumeah,Campbelltown City Council,4.0,2710,1.5,5.0,1.8,150.0,3728,0.04,established,,
+SAL11277,Doonside,Blacktown City Council,4.0,3858,1.0,9.0,2.3,236.0,4539,0.052,established,,
+SAL14097,Voyager Point,Liverpool City Council,4.0,477,8.4,10.0,21.0,5.0,519,0.01,established,,
+SAL13370,Revesby Heights,Canterbury-Bankstown Council,4.0,441,9.1,15.0,34.0,95.0,628,0.151,established,,
+SAL11241,Denistone East,Ryde City Council,4.0,546,7.3,8.0,14.7,146.0,761,0.192,established,,
+SAL11936,Homebush (NSW),Strathfield Municipal Council,4.0,539,7.4,11.0,20.4,358.0,5054,0.071,established,,
+SAL13036,Norwest,The Hills Shire Council,4.0,670,6.0,9.0,13.4,1959.0,1979,0.99,growth area,,
+SAL14438,Woronora,Sutherland Shire Council,4.0,652,6.1,0.0,0.0,25.0,716,0.035,established,,
+SAL10606,Brownlow Hill,Wollondilly Shire Council,4.0,91,44.0,3.0,33.0,12.0,105,0.114,established,,
+SAL12267,Lakesland,Wollondilly Shire Council,4.0,143,28.0,2.0,14.0,17.0,149,0.114,established,,
+SAL11499,Faulconbridge,Blue Mountains City Council,4.0,1449,2.8,3.0,2.1,60.0,1550,0.039,established,,
+SAL13278,Prospect (NSW),Blacktown City Council,4.0,1437,2.8,9.0,6.3,81.0,1772,0.046,established,,
+SAL10818,Carlton (NSW),Georges River Council; Bayside Council,4.0,1754,2.3,17.0,9.7,390.0,4074,0.096,established,,
+SAL12171,Kingswood (Penrith - NSW),Penrith City Council,4.0,1788,2.2,7.0,3.9,732.0,4426,0.165,established,,
+SAL12921,Narwee,Canterbury-Bankstown Council; Georges River Council,4.0,983,4.1,8.0,8.1,168.0,2104,0.08,established,,
+SAL12180,Kirkham,Camden Council,4.0,197,20.3,4.0,20.3,16.0,199,0.08,established,,
+SAL13322,Ramsgate,Bayside Council,4.0,243,16.5,8.0,32.9,76.0,454,0.167,established,,
+SAL14440,Woronora Heights,Sutherland Shire Council,4.0,838,4.8,4.0,4.8,8.0,875,0.009,established,,
+SAL10014,Acacia Gardens,Blacktown City Council,4.0,956,4.2,7.0,7.3,40.0,1137,0.035,established,,
+SAL12228,Kurrajong Hills,Hawkesbury City Council,4.0,227,17.6,2.0,8.8,8.0,240,0.033,established,,
+SAL11226,Dean Park,Blacktown City Council,4.0,935,4.3,3.0,3.2,67.0,1023,0.065,established,,
+SAL10049,Ambarvale,Campbelltown City Council,4.0,2019,2.0,11.0,5.4,82.0,2425,0.034,established,,
+SAL12552,McGraths Hill,Hawkesbury City Council,4.0,783,5.1,4.0,5.1,7.0,876,0.008,established,,
+SAL11428,Enmore (Inner West - NSW),Inner West Council,4.0,277,14.4,4.0,14.4,89.0,1779,0.05,established,,
+SAL14107,Wakeley,Fairfield City Council,4.0,1251,3.2,7.0,5.6,61.0,1500,0.041,established,,
+SAL10261,Belimbla Park,Wollondilly Shire Council,4.0,164,24.4,0.0,0.0,13.0,178,0.073,established,,
+SAL10739,Cabramatta West,Fairfield City Council,4.0,1772,2.3,3.0,1.7,256.0,2146,0.119,established,,
+SAL11316,Dundas Valley,City of Parramatta Council,4.0,1288,3.1,7.0,5.4,280.0,2128,0.132,established,,
+SAL14200,Waterfall,Sutherland Shire Council,3.0,162,18.5,3.0,18.5,4.0,177,0.023,established,,
+SAL14396,Woodbine (NSW),Campbelltown City Council,3.0,815,3.7,5.0,6.1,50.0,909,0.055,established,,
+SAL11898,Henley,The Council of the Municipality of Hunters Hill,3.0,118,25.4,0.0,0.0,17.0,177,0.096,established,,
+SAL11797,Guildford West,Cumberland Council,3.0,1201,2.5,10.0,8.3,232.0,1663,0.14,established,,
+SAL12190,Kogarah,Bayside Council; Georges River Council,3.0,1286,2.3,12.0,9.3,973.0,6910,0.141,established,,
+SAL13800,Tempe,Inner West Council,3.0,853,3.5,4.0,4.7,88.0,1370,0.064,established,,
+SAL10091,Artarmon,Willoughby City Council,3.0,820,3.7,8.0,9.8,92.0,3948,0.023,established,,
+SAL10179,Banksia,Bayside Council,3.0,857,3.5,9.0,10.5,50.0,1162,0.043,established,,
+SAL10796,Canterbury (NSW),Canterbury-Bankstown Council,3.0,1058,2.8,11.0,10.4,148.0,4029,0.037,established,,
+SAL11958,Hoxton Park,Liverpool City Council,3.0,1109,2.7,6.0,5.4,87.0,1283,0.068,established,,
+SAL13323,Ramsgate Beach,Bayside Council,3.0,114,26.3,4.0,35.1,20.0,848,0.024,established,,
+SAL13117,Oxford Falls,Northern Beaches Council,3.0,34,88.2,0.0,0.0,67.0,130,0.515,growth area,,
+SAL14087,Valley Heights,Blue Mountains City Council,3.0,429,7.0,0.0,0.0,14.0,451,0.031,established,,
+SAL13126,Paddington (NSW),Council of the City of Sydney; Woollahra Municipal Council,3.0,361,8.3,0.0,0.0,441.0,6435,0.069,established,,
+SAL13386,Riverwood,Georges River Council; Canterbury-Bankstown Council,3.0,1814,1.7,8.0,4.4,220.0,5171,0.043,established,,
+SAL13656,St Johns Park,Fairfield City Council,3.0,1677,1.8,6.0,3.6,71.0,1841,0.039,established,,
+SAL13493,Sandringham (NSW),Bayside Council,3.0,304,9.9,7.0,23.0,36.0,511,0.07,established,,
+SAL13805,Tennyson Point,Ryde City Council,3.0,314,9.6,8.0,25.5,81.0,427,0.19,established,,
+SAL11424,Enfield (NSW),Burwood Council,3.0,441,6.8,7.0,15.9,145.0,1145,0.127,established,,
+SAL10063,Annangrove,The Hills Shire Council,3.0,402,7.5,3.0,7.5,38.0,428,0.089,established,,
+SAL13664,Stanhope Gardens,Blacktown City Council,3.0,2599,1.2,6.0,2.3,24.0,3030,0.008,established,,
+SAL12969,Newtown (NSW),Inner West Council; Council of the City of Sydney,3.0,330,9.1,0.0,0.0,333.0,7372,0.045,established,,
+SAL14408,Woodpark,Cumberland Council,3.0,415,7.2,4.0,9.6,51.0,490,0.104,established,,
+SAL12331,Lilli Pilli (Sutherland Shire - NSW),Sutherland Shire Council,3.0,416,7.2,0.0,0.0,36.0,449,0.08,established,,
+SAL13242,Plumpton (NSW),Blacktown City Council,3.0,2277,1.3,5.0,2.2,164.0,2843,0.058,established,,
+SAL12431,Lurnea,Liverpool City Council,3.0,2175,1.4,9.0,4.1,308.0,3060,0.101,established,,
+SAL12370,Liverpool,Liverpool City Council,3.0,2650,1.1,10.0,3.8,2028.0,12455,0.163,established,,
+SAL11762,Green Valley (NSW),Liverpool City Council,3.0,2912,1.0,6.0,2.1,150.0,3651,0.041,established,,
+SAL13069,Oakhurst (NSW),Blacktown City Council,3.0,1893,1.6,8.0,4.2,99.0,2034,0.049,established,,
+SAL10357,Bilpin,Hawkesbury City Council,3.0,239,12.6,2.0,8.4,4.0,277,0.014,established,,
+SAL10895,Cheltenham (NSW),The Council of the Shire of Hornsby,3.0,666,4.5,3.0,4.5,47.0,725,0.065,established,,
+SAL12394,Longueville,Lane Cove Municipal Council,3.0,639,4.7,5.0,7.8,58.0,698,0.083,established,,
+SAL11344,Eagle Vale,Campbelltown City Council,3.0,1613,1.9,7.0,4.3,91.0,1871,0.049,established,,
+SAL11792,Grose Wold,Hawkesbury City Council,3.0,210,14.3,5.0,23.8,17.0,221,0.077,established,,
+SAL13434,Rossmore (NSW),Camden Council; Liverpool City Council,3.0,594,5.1,5.0,8.4,18.0,670,0.027,established,,
+SAL11893,Hebersham,Blacktown City Council,3.0,1545,1.9,5.0,3.2,154.0,1751,0.088,established,,
+SAL11268,Dolans Bay,Sutherland Shire Council,3.0,191,15.7,1.0,5.2,26.0,220,0.118,established,,
+SAL12962,Newington (NSW),City of Parramatta Council,3.0,748,4.0,5.0,6.7,8.0,2032,0.004,established,,
+SAL13270,Prairiewood,Fairfield City Council,3.0,801,3.7,5.0,6.2,64.0,1125,0.057,established,,
+SAL10237,Bayview (NSW),Northern Beaches Council,3.0,878,3.4,4.0,4.6,81.0,1707,0.047,established,,
+SAL11370,Eastgardens,Bayside Council,3.0,240,12.5,4.0,16.7,1408.0,1849,0.761,growth area,,
+SAL13309,Queenscliff (NSW),Northern Beaches Council,3.0,254,11.8,2.0,7.9,58.0,1663,0.035,established,,
+SAL12776,Mount Hunter,Wollondilly Shire Council,3.0,222,13.5,4.0,18.0,20.0,244,0.082,established,,
+SAL14343,Windsor (NSW),Hawkesbury City Council,3.0,557,5.4,2.0,3.6,29.0,801,0.036,established,,
+SAL11304,Duffys Forest,Northern Beaches Council,3.0,151,19.9,2.0,13.2,16.0,161,0.099,established,,
+SAL10679,Bungarribee,Blacktown City Council,3.0,787,3.8,7.0,8.9,11.0,807,0.014,established,,
+SAL10467,Bonnet Bay,Sutherland Shire Council,3.0,730,4.1,0.0,0.0,23.0,766,0.03,established,,
+SAL13092,Old Toongabbie,City of Parramatta Council,3.0,933,3.2,12.0,12.9,116.0,1173,0.099,established,,
+SAL12931,Nelson (The Hills Shire - NSW),The Hills Shire Council,2.0,143,14.0,3.0,21.0,21.0,158,0.133,established,,
+SAL10836,Carss Park,Georges River Council,2.0,353,5.7,6.0,17.0,49.0,469,0.104,established,,
+SAL10408,Blaxlands Ridge,Hawkesbury City Council,2.0,166,12.0,8.0,48.2,8.0,167,0.048,established,,
+SAL11791,Grose Vale,Hawkesbury City Council,2.0,388,5.2,6.0,15.5,34.0,409,0.083,established,,
+SAL13193,Pendle Hill,Cumberland Council; City of Parramatta Council,2.0,1155,1.7,5.0,4.3,209.0,2762,0.076,established,,
+SAL13375,Richmond (NSW),Hawkesbury City Council,2.0,1198,1.7,6.0,5.0,96.0,2369,0.041,established,,
+SAL13017,North St Marys,Penrith City Council,2.0,1288,1.6,3.0,2.3,116.0,1403,0.083,established,,
+SAL11873,Hassall Grove,Blacktown City Council,2.0,1207,1.7,6.0,5.0,78.0,1303,0.06,established,,
+SAL10914,Church Point,Northern Beaches Council,2.0,354,5.6,0.0,0.0,40.0,407,0.098,established,,
+SAL11369,Eastern Creek,Blacktown City Council,2.0,228,8.8,3.0,13.2,30.0,258,0.116,established,,
+SAL13267,Potts Hill,Canterbury-Bankstown Council,2.0,199,10.1,2.0,10.1,12.0,464,0.026,established,,
+SAL12316,Lethbridge Park,Blacktown City Council,2.0,1379,1.5,3.0,2.2,94.0,1667,0.056,established,,
+SAL10299,Berala,Cumberland Council,2.0,1669,1.2,4.0,2.4,165.0,2962,0.056,established,,
+SAL13458,Ruse,Campbelltown City Council,2.0,1863,1.1,11.0,5.9,39.0,1985,0.02,established,,
+SAL12234,Kyeemagh,Bayside Council,2.0,268,7.5,6.0,22.4,25.0,333,0.075,established,,
+SAL10781,Campsie,Canterbury-Bankstown Council,2.0,1970,1.0,4.0,2.0,302.0,9974,0.03,established,,
+SAL12442,Macquarie Fields,Campbelltown City Council,2.0,3201,0.6,6.0,1.9,251.0,4780,0.053,established,,
+SAL11943,Hornsby,The Council of the Shire of Hornsby,2.0,3056,0.7,9.0,2.9,454.0,9343,0.049,established,,
+SAL10767,Cambridge Park,Penrith City Council,2.0,2092,1.0,6.0,2.9,216.0,2562,0.084,established,,
+SAL13646,St Andrews (NSW),Campbelltown City Council,2.0,1744,1.1,7.0,4.0,66.0,1879,0.035,established,,
+SAL10784,Canada Bay,City of Canada Bay Council,2.0,279,7.2,4.0,14.3,15.0,504,0.03,established,,
+SAL12285,Lapstone,Blue Mountains City Council,2.0,319,6.3,0.0,0.0,9.0,341,0.026,established,,
+SAL12318,Leura,Blue Mountains City Council,2.0,1692,1.2,0.0,0.0,149.0,2505,0.059,established,,
+SAL14283,Whalan,Blacktown City Council,2.0,1663,1.2,5.0,3.0,127.0,2030,0.063,established,,
+SAL11374,Ebenezer (NSW),Hawkesbury City Council,2.0,300,6.7,2.0,6.7,9.0,324,0.028,established,,
+SAL10463,Bondi Beach,Waverley Council,2.0,213,9.4,8.0,37.6,839.0,6166,0.136,established,,
+SAL10865,Cecil Park,Fairfield City Council,2.0,214,9.3,5.0,23.4,13.0,230,0.057,established,,
+SAL10909,Chiswick,City of Canada Bay Council,2.0,212,9.4,5.0,23.6,71.0,1388,0.051,established,,
+SAL10892,Chatswood West,Ryde City Council; Willoughby City Council,2.0,474,4.2,7.0,14.8,21.0,538,0.039,established,,
+SAL13106,Orchard Hills,Penrith City Council,2.0,540,3.7,2.0,3.7,102.0,591,0.173,established,,
+SAL12654,Minto Heights,Campbelltown City Council,2.0,106,18.9,0.0,0.0,18.0,116,0.155,established,,
+SAL10825,Carramar (NSW),Fairfield City Council,2.0,467,4.3,2.0,4.3,111.0,1290,0.086,established,,
+SAL14284,Whale Beach,Northern Beaches Council,2.0,118,16.9,0.0,0.0,40.0,212,0.189,established,,
+SAL11212,Darling Point,Woollahra Municipal Council,2.0,119,16.8,0.0,0.0,153.0,2326,0.066,established,,
+SAL13858,The Slopes,Hawkesbury City Council,2.0,108,18.5,5.0,46.3,5.0,108,0.046,established,,
+SAL11269,Dolls Point,Bayside Council,2.0,114,17.5,1.0,8.8,13.0,815,0.016,established,,
+SAL12227,Kurrajong Heights,Hawkesbury City Council,2.0,465,4.3,2.0,4.3,19.0,489,0.039,established,,
+SAL13358,Regents Park (NSW),Cumberland Council,2.0,1010,2.0,3.0,3.0,181.0,1724,0.105,established,,
+SAL13599,South Granville,Cumberland Council,2.0,1076,1.9,5.0,4.6,130.0,1694,0.077,established,,
+SAL12600,Merrylands West,Cumberland Council,2.0,1135,1.8,11.0,9.7,366.0,2457,0.149,established,,
+SAL11240,Denistone,Ryde City Council,2.0,987,2.0,3.0,3.0,211.0,1299,0.162,established,,
+SAL11924,Hobartville,Hawkesbury City Council,2.0,993,2.0,3.0,3.0,85.0,1081,0.079,established,,
+SAL13164,Parklea,Blacktown City Council,2.0,453,4.4,3.0,6.6,9.0,681,0.013,established,,
+SAL12613,Middle Cove,Willoughby City Council,2.0,413,4.8,2.0,4.8,40.0,465,0.086,established,,
+SAL10098,Ashcroft,Liverpool City Council,2.0,817,2.4,2.0,2.4,123.0,1166,0.105,established,,
+SAL14278,Westmead,Cumberland Council,2.0,875,2.3,2.0,2.3,264.0,6872,0.038,established,,
+SAL11640,Girraween (NSW),Cumberland Council,2.0,871,2.3,2.0,2.3,849.0,2015,0.421,growth area,,
+SAL12191,Kogarah Bay,Georges River Council,2.0,641,3.1,10.0,15.6,247.0,698,0.354,growth area,,
+SAL13538,Shalvey,Blacktown City Council,2.0,920,2.2,3.0,3.3,50.0,1040,0.048,established,,
+SAL12102,Kemps Creek,Liverpool City Council,2.0,547,3.7,1.0,1.8,10.0,635,0.016,established,,
+SAL14310,Wiley Park,Canterbury-Bankstown Council,2.0,884,2.3,3.0,3.4,140.0,3400,0.041,established,,
+SAL13025,North Wahroonga,Ku-ring-gai Council,2.0,624,3.2,3.0,4.8,28.0,691,0.041,established,,
+SAL10766,Cambridge Gardens,Penrith City Council,2.0,692,2.9,7.0,10.1,26.0,711,0.037,established,,
+SAL12284,Lansvale,Fairfield City Council,2.0,730,2.7,1.0,1.4,53.0,815,0.065,established,,
+SAL10844,Castle Cove,Willoughby City Council,2.0,792,2.5,8.0,10.1,105.0,942,0.111,established,,
+SAL14252,Werrington,Penrith City Council,2.0,812,2.5,5.0,6.2,538.0,2037,0.264,growth area,,
+SAL10399,Blair Athol (NSW),Campbelltown City Council,2.0,771,2.6,4.0,5.2,16.0,800,0.02,established,,
+SAL11444,Eschol Park,Campbelltown City Council,2.0,831,2.4,8.0,9.6,32.0,903,0.035,established,,
+SAL12567,Megalong Valley,Blue Mountains City Council,2.0,51,39.2,0.0,0.0,12.0,72,0.167,established,,
+SAL11884,Haymarket,Council of the City of Sydney,2.0,6,333.3,0.0,0.0,314.0,3611,0.087,established,,
+SAL11224,Dawes Point,Council of the City of Sydney,1.0,4,250.0,0.0,0.0,11.0,257,0.043,established,,
+SAL11398,Elizabeth Bay,Council of the City of Sydney,1.0,10,100.0,0.0,0.0,241.0,3648,0.066,established,,
+SAL14104,Waitara,The Council of the Shire of Hornsby,1.0,272,3.7,2.0,7.4,119.0,3319,0.036,established,,
+SAL11988,Ingleside,Northern Beaches Council,1.0,273,3.7,0.0,0.0,30.0,315,0.095,established,,
+SAL10923,Claymore,Campbelltown City Council,1.0,326,3.1,1.0,3.1,372.0,801,0.464,growth area,,
+SAL12977,Nirimba Fields,Blacktown City Council,1.0,325,3.1,2.0,6.2,434.0,587,0.739,growth area,,
+SAL14344,Windsor Downs,Hawkesbury City Council,1.0,351,2.8,2.0,5.7,10.0,370,0.027,established,,
+SAL10038,Allawah,Georges River Council,1.0,362,2.8,3.0,8.3,145.0,2210,0.066,established,,
+SAL10790,Canley Heights,Fairfield City Council,1.0,2575,0.4,4.0,1.6,309.0,3474,0.089,established,,
+SAL12085,Katoomba,Blue Mountains City Council,1.0,3076,0.3,0.0,0.0,305.0,4520,0.067,established,,
+SAL10718,Busby,Liverpool City Council,1.0,1118,0.9,3.0,2.7,145.0,1378,0.105,established,,
+SAL11482,Fairfield Heights,Fairfield City Council,1.0,1287,0.8,7.0,5.4,261.0,2431,0.107,established,,
+SAL11480,Fairfield (NSW),Fairfield City Council,1.0,2390,0.4,10.0,4.2,542.0,6510,0.083,established,,
+SAL14243,Wentworth Falls,Blue Mountains City Council,1.0,2463,0.4,0.0,0.0,121.0,2947,0.041,established,,
+SAL12322,Lewisham (NSW),Inner West Council,1.0,480,2.1,2.0,4.2,42.0,1851,0.023,established,,
+SAL14176,Warragamba,Wollondilly Shire Council,1.0,454,2.2,3.0,6.6,19.0,503,0.038,established,,
+SAL12444,Macquarie Links,Campbelltown City Council,1.0,392,2.6,2.0,5.1,5.0,432,0.012,established,,
+SAL11545,Forest Glen (NSW),The Council of the Shire of Hornsby,1.0,25,40.0,1.0,40.0,2.0,21,0.095,established,,
+SAL12817,Mountain Lagoon,Hawkesbury City Council,1.0,30,33.3,0.0,0.0,2.0,52,0.038,established,,
+SAL14000,Turrella,Bayside Council,1.0,402,2.5,3.0,7.5,37.0,923,0.04,established,,
+SAL12344,Linden (NSW),Blue Mountains City Council,1.0,189,5.3,0.0,0.0,8.0,200,0.04,established,,
+SAL12109,Kentlyn,Campbelltown City Council,1.0,177,5.6,0.0,0.0,7.0,228,0.031,established,,
+SAL12421,Lower Portland,Hawkesbury City Council; The Hills Shire Council,1.0,201,5.0,1.0,5.0,16.0,265,0.06,established,,
+SAL11516,Fiddletown,The Council of the Shire of Hornsby,1.0,67,14.9,1.0,14.9,4.0,73,0.055,established,,
+SAL11932,Holroyd,Cumberland Council,1.0,73,13.7,0.0,0.0,12.0,454,0.026,established,,
+SAL13502,Sandy Point (NSW),Sutherland Shire Council,1.0,195,5.1,0.0,0.0,11.0,205,0.054,established,,
+SAL12783,Mount Kuring-Gai,The Council of the Shire of Hornsby,1.0,555,1.8,4.0,7.2,29.0,613,0.047,established,,
+SAL13019,North Strathfield,City of Canada Bay Council,1.0,555,1.8,3.0,5.4,101.0,1796,0.056,established,,
+SAL10524,Bow Bowing,Campbelltown City Council,1.0,496,2.0,0.0,0.0,13.0,513,0.025,established,,
+SAL14479,Yanderra,Wollondilly Shire Council,1.0,214,4.7,2.0,9.3,10.0,227,0.044,established,,
+SAL10465,Bondi Junction,Waverley Council,1.0,230,4.3,3.0,13.0,509.0,5081,0.1,established,,
+SAL14219,Waverton,North Sydney Council,1.0,235,4.3,2.0,8.5,77.0,1509,0.051,established,,
+SAL10318,Berrilee,The Council of the Shire of Hornsby,1.0,60,16.7,1.0,16.7,3.0,79,0.038,established,,
+SAL13034,Northwood (NSW),Lane Cove Municipal Council,1.0,268,3.7,3.0,11.2,23.0,311,0.074,established,,
+SAL13422,Rosehill (NSW),City of Parramatta Council,1.0,263,3.8,2.0,7.6,61.0,1796,0.034,established,,
+SAL11213,Darlinghurst,Council of the City of Sydney,1.0,48,20.8,0.0,0.0,195.0,6508,0.03,established,,
+SAL10922,Clareville,Northern Beaches Council,1.0,310,3.2,0.0,0.0,41.0,360,0.114,established,,
+SAL10305,Berkshire Park,Penrith City Council,1.0,290,3.4,2.0,6.9,9.0,321,0.028,established,,
+SAL11242,Denistone West,Ryde City Council,1.0,289,3.5,5.0,17.3,51.0,307,0.166,established,,
+SAL14377,Wollstonecraft,North Sydney Council,1.0,280,3.6,1.0,3.6,124.0,4292,0.029,established,,
+SAL14362,Wisemans Ferry,The Hills Shire Council,1.0,93,10.8,0.0,0.0,3.0,134,0.022,established,,
+SAL10554,Breakfast Point,City of Canada Bay Council,1.0,94,10.6,1.0,10.6,4.0,2407,0.002,established,,
+SAL13121,Oxley Park,Penrith City Council,1.0,590,1.7,2.0,3.4,140.0,1439,0.097,established,,
+SAL13088,Old Guildford,Fairfield City Council,1.0,594,1.7,2.0,3.4,81.0,720,0.112,established,,
+SAL13205,Phillip Bay,Randwick City Council,1.0,187,5.3,1.0,5.3,26.0,240,0.108,established,,
+SAL11186,Daceyville,Bayside Council,1.0,80,12.5,2.0,25.0,8.0,580,0.014,established,,
+SAL13706,Sun Valley (NSW),Blue Mountains City Council,1.0,83,12.0,0.0,0.0,6.0,79,0.076,established,,
+SAL13608,South Maroota,The Hills Shire Council,1.0,178,5.6,2.0,11.2,27.0,194,0.139,established,,
+SAL12911,Narrabeen,Northern Beaches Council,1.0,582,1.7,1.0,1.7,118.0,4011,0.029,established,,
+SAL10572,Bringelly,Liverpool City Council; Camden Council,1.0,675,1.5,2.0,3.0,105.0,740,0.142,established,,
+SAL13539,Shanes Park,Blacktown City Council,1.0,113,8.8,1.0,8.8,1.0,124,0.008,established,,
+SAL11867,Harris Park,City of Parramatta Council,1.0,155,6.5,0.0,0.0,599.0,2166,0.277,growth area,,
+SAL10392,Blackheath,Blue Mountains City Council,1.0,2031,0.5,0.0,0.0,304.0,2759,0.11,established,,
+SAL14399,Woodcroft (NSW),Blacktown City Council,1.0,1519,0.7,2.0,1.3,17.0,1979,0.009,established,,
+SAL11663,Glendenning,Blacktown City Council,1.0,1437,0.7,3.0,2.1,59.0,1515,0.039,established,,
+SAL12266,Lakemba,Canterbury-Bankstown Council,1.0,1264,0.8,5.0,4.0,196.0,5447,0.036,established,,
+SAL10780,Camperdown (NSW),Inner West Council,1.0,126,7.9,0.0,0.0,295.0,4672,0.063,established,,
+SAL10862,Cawdor (NSW),Camden Council; Wollondilly Shire Council,1.0,127,7.9,0.0,0.0,10.0,136,0.074,established,,
+SAL13804,Tennyson (NSW),Hawkesbury City Council,1.0,132,7.6,1.0,7.6,5.0,137,0.036,established,,
+SAL13245,Point Piper,Woollahra Municipal Council,1.0,136,7.4,3.0,22.1,75.0,678,0.111,established,,
+SAL11481,Fairfield East,Fairfield City Council,1.0,1036,1.0,3.0,2.9,191.0,1544,0.124,established,,
+SAL12298,Lawson (NSW),Blue Mountains City Council,1.0,1019,1.0,0.0,0.0,54.0,1170,0.046,established,,
+SAL10166,Balmain East,Inner West Council,1.0,125,8.0,1.0,8.0,86.0,931,0.092,established,,
+SAL13167,Parramatta,City of Parramatta Council,1.0,903,1.1,3.0,3.3,2194.0,13470,0.163,established,,
+SAL10339,Bidwill (NSW),Blacktown City Council,1.0,841,1.2,2.0,2.4,32.0,1337,0.024,established,,
+SAL14401,Woodford (NSW),Blue Mountains City Council,1.0,744,1.3,0.0,0.0,32.0,812,0.039,established,,
+SAL12628,Miller,Liverpool City Council,1.0,750,1.3,2.0,2.7,84.0,1221,0.069,established,,
+SAL14319,Willmot,Blacktown City Council,1.0,648,1.5,1.0,1.5,41.0,804,0.051,established,,
+SAL11442,Erskineville,Council of the City of Sydney,1.0,146,6.8,0.0,0.0,272.0,5031,0.054,established,,
+SAL13729,Sydenham (NSW),Inner West Council,1.0,142,7.0,1.0,7.0,39.0,469,0.083,established,,
+SAL12350,Linley Point,Lane Cove Municipal Council,1.0,122,8.2,4.0,32.8,9.0,126,0.071,established,,
+SAL12417,Lower Macdonald,Hawkesbury City Council,1.0,116,8.6,0.0,0.0,2.0,186,0.011,established,,
+SAL12294,Lavender Bay,North Sydney Council,0.0,43,0.0,0.0,0.0,19.0,549,0.035,established,,
+SAL12238,La Perouse,Randwick City Council,0.0,96,0.0,0.0,0.0,5.0,137,0.036,established,,
+SAL12235,Kyle Bay,Georges River Council,0.0,321,0.0,2.0,6.2,41.0,342,0.12,established,,
+SAL12225,Kurraba Point,North Sydney Council,0.0,97,0.0,1.0,10.3,76.0,802,0.095,established,,
+SAL12182,Kirribilli,North Sydney Council,0.0,105,0.0,2.0,19.0,128.0,2402,0.053,established,,
+SAL12068,Kangaroo Point (NSW),Sutherland Shire Council,0.0,186,0.0,0.0,0.0,17.0,202,0.084,established,,
+SAL13372,Rhodes,City of Canada Bay Council,0.0,161,0.0,0.0,0.0,1336.0,5657,0.236,growth area,,
+SAL13352,Redfern,Council of the City of Sydney,0.0,82,0.0,0.0,0.0,182.0,6776,0.027,established,,
+SAL14052,Upper Macdonald,Hawkesbury City Council,0.0,13,0.0,0.0,0.0,3.0,29,0.103,established,,
+SAL14024,Ultimo,Council of the City of Sydney,0.0,5,0.0,0.0,0.0,318.0,3536,0.09,established,,
+SAL11879,Hawkesbury Heights,Blue Mountains City Council,0.0,156,0.0,0.0,0.0,1.0,160,0.006,established,,
+SAL13659,St Peters (NSW),Inner West Council,0.0,335,0.0,3.0,9.0,112.0,1649,0.068,established,,
+SAL13730,Sydney,Council of the City of Sydney,0.0,9,0.0,0.0,0.0,1919.0,9622,0.199,established,,
+SAL12372,Llandilo,Penrith City Council,0.0,445,0.0,3.0,6.7,29.0,477,0.061,established,,
+SAL12390,Long Point (Campbelltown - NSW),Campbelltown City Council,0.0,59,0.0,0.0,0.0,4.0,61,0.066,established,,
+SAL12452,Maianbar,Sutherland Shire Council,0.0,195,0.0,0.0,0.0,13.0,250,0.052,established,,
+SAL13473,Sackville,Hawkesbury City Council,0.0,79,0.0,2.0,25.3,2.0,85,0.024,established,,
+SAL13476,Sadleir,Liverpool City Council,0.0,838,0.0,2.0,2.4,111.0,1060,0.105,established,,
+SAL13520,Scotland Island,Northern Beaches Council,0.0,257,0.0,0.0,0.0,12.0,336,0.036,established,,
+SAL14524,Yennora,Fairfield City Council,0.0,292,0.0,1.0,3.4,34.0,553,0.061,established,,
+SAL14430,Woolwich,The Council of the Municipality of Hunters Hill,0.0,193,0.0,0.0,0.0,24.0,325,0.074,established,,
+SAL13952,Tregear,Blacktown City Council,0.0,1064,0.0,2.0,1.9,63.0,1300,0.048,established,,
+SAL14424,Woolloomooloo,Council of the City of Sydney,0.0,10,0.0,0.0,0.0,256.0,2454,0.104,established,,
+SAL11968,Huntleys Point,The Council of the Municipality of Hunters Hill,0.0,49,0.0,0.0,0.0,8.0,55,0.145,established,,
+SAL11918,Hillsdale,Bayside Council,0.0,96,0.0,1.0,10.4,18.0,2525,0.007,established,,
+SAL11894,Heckenberg,Liverpool City Council,0.0,789,0.0,2.0,2.5,82.0,983,0.083,established,,
+SAL13020,North Sydney,North Sydney Council,0.0,258,0.0,0.0,0.0,678.0,5023,0.135,established,,
+SAL12821,Mowbray Park,Wollondilly Shire Council,0.0,25,0.0,2.0,80.0,2.0,28,0.071,established,,
+SAL12557,McMahons Point,North Sydney Council,0.0,152,0.0,1.0,6.6,56.0,1465,0.038,established,,
+SAL12740,Mortlake (NSW),City of Canada Bay Council,0.0,49,0.0,1.0,20.4,147.0,982,0.15,established,,
+SAL14542,Zetland,Council of the City of Sydney,0.0,21,0.0,0.0,0.0,1274.0,7161,0.178,established,,
+SAL12808,Mount Victoria,Blue Mountains City Council,0.0,430,0.0,0.0,0.0,39.0,580,0.067,established,,
+SAL10022,Airds,Campbelltown City Council,0.0,812,0.0,1.0,1.2,365.0,1097,0.333,growth area,,
+SAL12815,Mount Wilson,Blue Mountains City Council,0.0,34,0.0,0.0,0.0,14.0,86,0.163,established,,
+SAL10030,Alexandria,Council of the City of Sydney,0.0,214,0.0,0.0,0.0,6336.0,5034,1.259,growth area,,
+SAL10060,Angus,Blacktown City Council,0.0,116,0.0,1.0,8.6,1.0,129,0.008,established,,
+SAL10239,Beaconsfield (NSW),Council of the City of Sydney,0.0,77,0.0,0.0,0.0,27.0,536,0.05,established,,
+SAL10300,Berambing,Hawkesbury City Council,0.0,38,0.0,0.0,0.0,4.0,47,0.085,established,,
+SAL13562,Silverwater (Parramatta - NSW),City of Parramatta Council,0.0,241,0.0,1.0,4.1,93.0,886,0.105,established,,
+SAL10349,Bilgola Beach,Northern Beaches Council,0.0,93,0.0,0.0,0.0,9.0,118,0.076,established,,
+SAL10391,Blackett,Blacktown City Council,0.0,946,0.0,2.0,2.1,66.0,1126,0.059,established,,
+SAL10596,Brooklyn (NSW),The Council of the Shire of Hornsby,0.0,249,0.0,0.0,0.0,19.0,331,0.057,established,,
+SAL10598,Brookvale,Northern Beaches Council,0.0,257,0.0,1.0,3.9,194.0,1489,0.13,established,,
+SAL10653,Bullaburra,Blue Mountains City Council,0.0,491,0.0,0.0,0.0,22.0,560,0.039,established,,
+SAL10717,Burwood Heights,Burwood Council,0.0,179,0.0,1.0,5.6,32.0,393,0.081,established,,
+SAL10791,Canley Vale,Fairfield City Council,0.0,1633,0.0,0.0,0.0,206.0,3283,0.063,established,,
+SAL14201,Waterloo (NSW),Council of the City of Sydney,0.0,40,0.0,0.0,0.0,139.0,9391,0.015,established,,
+SAL10793,Canoelands,The Council of the Shire of Hornsby,0.0,55,0.0,1.0,18.2,3.0,63,0.048,established,,
+SAL14092,Villawood,Canterbury-Bankstown Council; Fairfield City Council,0.0,1457,0.0,4.0,2.7,678.0,2188,0.31,growth area,,
+SAL10872,Centennial Park (NSW),Council of the City of Sydney,0.0,98,0.0,0.0,0.0,44.0,1244,0.035,established,,
+SAL11093,Couridjah,Wollondilly Shire Council,0.0,91,0.0,2.0,22.0,10.0,95,0.105,established,,
+SAL11097,Cowan,The Council of the Shire of Hornsby,0.0,204,0.0,1.0,4.9,9.0,218,0.041,established,,
+SAL11114,Cremorne Point,North Sydney Council,0.0,142,0.0,1.0,7.0,47.0,1258,0.037,established,,
+SAL11132,Crows Nest (NSW),North Sydney Council,0.0,264,0.0,2.0,7.6,302.0,2663,0.113,established,,
+SAL11210,Darkes Forest,Wollondilly Shire Council,0.0,24,0.0,0.0,0.0,1.0,33,0.03,established,,
+SAL11215,Darlington (Sydney - NSW),Council of the City of Sydney,0.0,31,0.0,0.0,0.0,58.0,1026,0.057,established,,
+SAL11382,Edgecliff,Woollahra Municipal Council,0.0,71,0.0,0.0,0.0,69.0,1458,0.047,established,,
+SAL13645,St Albans (NSW),Hawkesbury City Council,0.0,66,0.0,0.0,0.0,6.0,110,0.055,established,,
+SAL11549,Forest Lodge,Council of the City of Sydney,0.0,80,0.0,0.0,0.0,230.0,2622,0.088,established,,
+SAL11645,Glebe (NSW),Council of the City of Sydney,0.0,260,0.0,0.0,0.0,555.0,6098,0.091,established,,
+SAL11673,Glenmore (NSW),Wollondilly Shire Council,0.0,33,0.0,0.0,0.0,4.0,39,0.103,established,,
+SAL11731,Goulburn,Burwood Council,0.0,7804,0.0,1.0,0.1,0.0,10148,0.0,established,,
+SAL11745,Granville (NSW),Cumberland Council,0.0,1898,0.0,4.0,2.1,374.0,6331,0.059,established,,
+SAL10837,Cartwright,Liverpool City Council,0.0,521,0.0,0.0,0.0,163.0,1026,0.159,established,,

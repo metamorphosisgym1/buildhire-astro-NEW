@@ -1,0 +1,503 @@
+{
+ "cutoff": "2026-10-28",
+ "windowFrom": "2024-07-01",
+ "periodFrom": "2021-07-01",
+ "totals": {
+  "cdcSinceJul21": 13227,
+  "cleanSinceJul24": 7710,
+  "cdcSinceJul24": 5343,
+  "daSinceJul24": 2367,
+  "cdcSharePct": 69.3
+ },
+ "fy": {
+  "FY2022": 3160,
+  "FY2023": 2779,
+  "FY2024": 1945,
+  "FY2025": 2047,
+  "FY2026": 2448,
+  "FY2027": 848
+ },
+ "derived": {
+  "cdc_fy22_to_fy24_pct": -38.4,
+  "cdc_fy24_to_fy26_pct": 25.9,
+  "cdc_fy25_to_fy26_pct": 19.6,
+  "cdc_same_period_pct": 0.5,
+  "da_pool_same_period_pct": 9.3,
+  "clean_same_period_this": 1211,
+  "clean_same_period_last": 1176,
+  "clean_same_period_pct": 3.0
+ },
+ "wait": {
+  "cdcFromSubmission": {
+   "median_days": 13.0,
+   "n": 2962
+  },
+  "daFromSubmission": {
+   "median_days": 42.0,
+   "n": 788
+  },
+  "daLodgementToDecision": {
+   "median_days": 35.0,
+   "n": 788
+  }
+ },
+ "byCount": [
+  {
+   "suburb": "Gables",
+   "council": "The Hills Shire Council",
+   "areaType": "growth area",
+   "approvals": 156,
+   "per1000": 169.7
+  },
+  {
+   "suburb": "Gledswood Hills",
+   "council": "Camden Council",
+   "areaType": "growth area",
+   "approvals": 126,
+   "per1000": 71.3
+  },
+  {
+   "suburb": "Wilton",
+   "council": "Wollondilly Shire Council",
+   "areaType": "growth area",
+   "approvals": 113,
+   "per1000": 103.3
+  },
+  {
+   "suburb": "North Kellyville",
+   "council": "The Hills Shire Council",
+   "areaType": "established",
+   "approvals": 110,
+   "per1000": 26.3
+  },
+  {
+   "suburb": "Oran Park",
+   "council": "Camden Council",
+   "areaType": "growth area",
+   "approvals": 92,
+   "per1000": 20.5
+  },
+  {
+   "suburb": "Caringbah South",
+   "council": "Sutherland Shire Council",
+   "areaType": "established",
+   "approvals": 90,
+   "per1000": 26.6
+  },
+  {
+   "suburb": "Leppington",
+   "council": "Liverpool City Council; Camden Council",
+   "areaType": "growth area",
+   "approvals": 85,
+   "per1000": 31.2
+  },
+  {
+   "suburb": "Box Hill",
+   "council": "The Hills Shire Council",
+   "areaType": "growth area",
+   "approvals": 80,
+   "per1000": 41.6
+  },
+  {
+   "suburb": "Austral",
+   "council": "Liverpool City Council",
+   "areaType": "growth area",
+   "approvals": 77,
+   "per1000": 43.8
+  },
+  {
+   "suburb": "Silverdale",
+   "council": "Wollondilly Shire Council",
+   "areaType": "growth area",
+   "approvals": 75,
+   "per1000": 56.3
+  }
+ ],
+ "established1000": [
+  {
+   "suburb": "Caringbah South",
+   "council": "Sutherland Shire Council",
+   "approvals": 90,
+   "houses": 3383,
+   "per1000": 26.6
+  },
+  {
+   "suburb": "Pitt Town",
+   "council": "Hawkesbury City Council",
+   "approvals": 30,
+   "houses": 1133,
+   "per1000": 26.5
+  },
+  {
+   "suburb": "North Kellyville",
+   "council": "The Hills Shire Council",
+   "approvals": 110,
+   "houses": 4187,
+   "per1000": 26.3
+  },
+  {
+   "suburb": "North Curl Curl",
+   "council": "Northern Beaches Council",
+   "approvals": 30,
+   "houses": 1144,
+   "per1000": 26.2
+  },
+  {
+   "suburb": "Picton",
+   "council": "Wollondilly Shire Council",
+   "approvals": 42,
+   "houses": 1649,
+   "per1000": 25.5
+  },
+  {
+   "suburb": "Collaroy Plateau",
+   "council": "Northern Beaches Council",
+   "approvals": 29,
+   "houses": 1362,
+   "per1000": 21.3
+  },
+  {
+   "suburb": "North Balgowlah",
+   "council": "Northern Beaches Council",
+   "approvals": 21,
+   "houses": 1026,
+   "per1000": 20.5
+  },
+  {
+   "suburb": "Haberfield",
+   "council": "Inner West Council",
+   "approvals": 36,
+   "houses": 1773,
+   "per1000": 20.3
+  },
+  {
+   "suburb": "Matraville",
+   "council": "Randwick City Council",
+   "approvals": 33,
+   "houses": 1646,
+   "per1000": 20.0
+  },
+  {
+   "suburb": "Cronulla",
+   "council": "Sutherland Shire Council",
+   "approvals": 31,
+   "houses": 1640,
+   "per1000": 18.9
+  }
+ ],
+ "councils": [
+  {
+   "council": "Wollondilly",
+   "approvals": 522,
+   "houses": 16388,
+   "per1000": 31.9,
+   "cdcSharePct": 52.0,
+   "daDays": 15.0,
+   "daN": 110
+  },
+  {
+   "council": "Camden",
+   "approvals": 666,
+   "houses": 34397,
+   "per1000": 19.4,
+   "cdcSharePct": 64.0,
+   "daDays": 12.0,
+   "daN": 127
+  },
+  {
+   "council": "Waverley",
+   "approvals": 81,
+   "houses": 4405,
+   "per1000": 18.4,
+   "cdcSharePct": 62.0,
+   "daDays": null,
+   "daN": 3
+  },
+  {
+   "council": "Woollahra",
+   "approvals": 72,
+   "houses": 4894,
+   "per1000": 14.7,
+   "cdcSharePct": 54.0,
+   "daDays": null,
+   "daN": 4
+  },
+  {
+   "council": "Randwick",
+   "approvals": 195,
+   "houses": 13790,
+   "per1000": 14.1,
+   "cdcSharePct": 73.0,
+   "daDays": 40.0,
+   "daN": 15
+  },
+  {
+   "council": "The Hills Shire",
+   "approvals": 680,
+   "houses": 48537,
+   "per1000": 14.0,
+   "cdcSharePct": 56.0,
+   "daDays": 55.0,
+   "daN": 67
+  },
+  {
+   "council": "Mosman",
+   "approvals": 55,
+   "houses": 4028,
+   "per1000": 13.7,
+   "cdcSharePct": 49.0,
+   "daDays": 37.0,
+   "daN": 5
+  },
+  {
+   "council": "Hawkesbury",
+   "approvals": 259,
+   "houses": 20015,
+   "per1000": 12.9,
+   "cdcSharePct": 71.0,
+   "daDays": 29.0,
+   "daN": 41
+  },
+  {
+   "council": "Sutherland Shire",
+   "approvals": 653,
+   "houses": 50676,
+   "per1000": 12.9,
+   "cdcSharePct": 68.0,
+   "daDays": 73.5,
+   "daN": 76
+  },
+  {
+   "council": "Canada Bay",
+   "approvals": 163,
+   "houses": 12769,
+   "per1000": 12.8,
+   "cdcSharePct": 84.0,
+   "daDays": 39.0,
+   "daN": 8
+  },
+  {
+   "council": "Hunters Hill",
+   "approvals": 35,
+   "houses": 2891,
+   "per1000": 12.1,
+   "cdcSharePct": 69.0,
+   "daDays": null,
+   "daN": 3
+  },
+  {
+   "council": "Northern Beaches",
+   "approvals": 641,
+   "houses": 54040,
+   "per1000": 11.9,
+   "cdcSharePct": 62.0,
+   "daDays": 48.0,
+   "daN": 45
+  },
+  {
+   "council": "Strathfield",
+   "approvals": 59,
+   "houses": 5388,
+   "per1000": 11.0,
+   "cdcSharePct": 78.0,
+   "daDays": null,
+   "daN": 2
+  },
+  {
+   "council": "Ku-ring-gai",
+   "approvals": 278,
+   "houses": 28718,
+   "per1000": 9.7,
+   "cdcSharePct": 76.0,
+   "daDays": 70.0,
+   "daN": 9
+  },
+  {
+   "council": "Lane Cove",
+   "approvals": 52,
+   "houses": 5832,
+   "per1000": 8.9,
+   "cdcSharePct": 77.0,
+   "daDays": null,
+   "daN": 1
+  },
+  {
+   "council": "Inner West",
+   "approvals": 188,
+   "houses": 21357,
+   "per1000": 8.8,
+   "cdcSharePct": 59.0,
+   "daDays": 66.0,
+   "daN": 20
+  },
+  {
+   "council": "Canterbury-Bankstown",
+   "approvals": 494,
+   "houses": 64393,
+   "per1000": 7.7,
+   "cdcSharePct": 87.0,
+   "daDays": 38.5,
+   "daN": 20
+  },
+  {
+   "council": "Bayside",
+   "approvals": 171,
+   "houses": 22373,
+   "per1000": 7.6,
+   "cdcSharePct": 71.0,
+   "daDays": 54.0,
+   "daN": 23
+  },
+  {
+   "council": "Ryde",
+   "approvals": 150,
+   "houses": 20016,
+   "per1000": 7.5,
+   "cdcSharePct": 87.0,
+   "daDays": 43.0,
+   "daN": 5
+  },
+  {
+   "council": "Burwood",
+   "approvals": 36,
+   "houses": 4871,
+   "per1000": 7.4,
+   "cdcSharePct": 86.0,
+   "daDays": null,
+   "daN": 1
+  },
+  {
+   "council": "Sydney",
+   "approvals": 15,
+   "houses": 2081,
+   "per1000": 7.2,
+   "cdcSharePct": 53.0,
+   "daDays": null,
+   "daN": 0
+  },
+  {
+   "council": "Georges River",
+   "approvals": 195,
+   "houses": 27051,
+   "per1000": 7.2,
+   "cdcSharePct": 79.0,
+   "daDays": 78.5,
+   "daN": 8
+  },
+  {
+   "council": "Willoughby",
+   "approvals": 87,
+   "houses": 12337,
+   "per1000": 7.1,
+   "cdcSharePct": 74.0,
+   "daDays": null,
+   "daN": 4
+  },
+  {
+   "council": "North Sydney",
+   "approvals": 24,
+   "houses": 3593,
+   "per1000": 6.7,
+   "cdcSharePct": 67.0,
+   "daDays": null,
+   "daN": 3
+  },
+  {
+   "council": "Penrith",
+   "approvals": 354,
+   "houses": 57474,
+   "per1000": 6.2,
+   "cdcSharePct": 77.0,
+   "daDays": 27.0,
+   "daN": 43
+  },
+  {
+   "council": "Liverpool",
+   "approvals": 301,
+   "houses": 50658,
+   "per1000": 5.9,
+   "cdcSharePct": 82.0,
+   "daDays": 40.0,
+   "daN": 18
+  },
+  {
+   "council": "Hornsby",
+   "approvals": 205,
+   "houses": 35868,
+   "per1000": 5.7,
+   "cdcSharePct": 68.0,
+   "daDays": 63.0,
+   "daN": 20
+  },
+  {
+   "council": "Parramatta",
+   "approvals": 179,
+   "houses": 35872,
+   "per1000": 5.0,
+   "cdcSharePct": 84.0,
+   "daDays": 57.0,
+   "daN": 7
+  },
+  {
+   "council": "Campbelltown",
+   "approvals": 202,
+   "houses": 44903,
+   "per1000": 4.5,
+   "cdcSharePct": 83.0,
+   "daDays": 24.0,
+   "daN": 12
+  },
+  {
+   "council": "Blue Mountains",
+   "approvals": 104,
+   "houses": 28125,
+   "per1000": 3.7,
+   "cdcSharePct": 12.0,
+   "daDays": 47.0,
+   "daN": 57
+  },
+  {
+   "council": "Blacktown",
+   "approvals": 333,
+   "houses": 98390,
+   "per1000": 3.4,
+   "cdcSharePct": 79.0,
+   "daDays": 18.0,
+   "daN": 25
+  },
+  {
+   "council": "Cumberland",
+   "approvals": 126,
+   "houses": 37257,
+   "per1000": 3.4,
+   "cdcSharePct": 71.0,
+   "daDays": null,
+   "daN": 4
+  },
+  {
+   "council": "Fairfield",
+   "approvals": 135,
+   "houses": 43987,
+   "per1000": 3.1,
+   "cdcSharePct": 84.0,
+   "daDays": null,
+   "daN": 2
+  }
+ ],
+ "estSmall": [
+  {
+   "suburb": "Maraylya",
+   "houses": 365,
+   "per1000": 32.9,
+   "approvals": 12
+  },
+  {
+   "suburb": "Cattai",
+   "houses": 294,
+   "per1000": 30.6,
+   "approvals": 9
+  }
+ ],
+ "growthAreasRanked": 46,
+ "establishedRanked": 343
+}

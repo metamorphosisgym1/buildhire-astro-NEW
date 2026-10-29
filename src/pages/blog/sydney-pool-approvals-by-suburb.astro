@@ -1,0 +1,209 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header';
+import Footer from '../../components/Footer';
+import ChatWidget from '../../components/ChatWidget';
+import StickyBottomBar from '../../components/StickyBottomBar';
+import d from '../../data/research/sydney-pool-approvals.json';
+
+// Every number on this page comes from the study's findings.json (exported to the JSON above).
+const fmt = (n: number) => n.toLocaleString('en-AU');
+const day = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
+const cutoff = day(d.cutoff);
+const from = day(d.windowFrom);
+const timed = d.councils.filter((c) => c.daDays !== null).sort((a, b) => (b.daDays as number) - (a.daDays as number));
+const slowest = timed[0];
+const second = timed[1];
+const fastest = timed[timed.length - 1];
+const topCouncil = d.councils[0];
+const lowCouncil = d.councils[d.councils.length - 1];
+const lowShare = [...d.councils].sort((a, b) => a.cdcSharePct - b.cdcSharePct)[0];
+const top = d.byCount[0];
+const est = d.established1000[0];
+const growthInTop = d.byCount.filter((r) => r.areaType === 'growth area').length;
+const fy22 = d.fy.FY2022, fy24 = d.fy.FY2024, fy25 = d.fy.FY2025, fy26 = d.fy.FY2026;
+const pageUrl = 'https://buildhire.com.au/blog/sydney-pool-approvals-by-suburb/';
+const dataPath = '/research/sydney-pool-approvals/';
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Revealed: Sydney's backyard pool boom suburbs, and the council where a pool takes longest to approve",
+  "description": `New pool approvals across 33 Greater Sydney council areas from NSW Planning Portal records, ranked by suburb and council, with approval times. Data to ${cutoff}.`,
+  "author": { "@type": "Organization", "@id": "https://buildhire.com.au/#organization", "name": "BuildHire" },
+  "publisher": { "@type": "Organization", "name": "BuildHire", "logo": { "@type": "ImageObject", "url": "https://buildhire.com.au/og-image.png" } },
+  "datePublished": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
+  "image": `https://buildhire.com.au${dataPath}top10-suburbs-by-count.png`
+};
+const datasetSchema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Sydney pool approvals by suburb and council, July 2021 to October 2026",
+  "description": `Swimming pool approvals (complying development certificates approved and development applications determined) in 33 Greater Sydney council areas, by suburb and council, with approvals per 1,000 houses and median approval times. Built from NSW Planning Portal Online DA and CDC data and ABS Census 2021 dwelling counts. Data to ${cutoff}.`,
+  "url": pageUrl,
+  "creator": { "@type": "Organization", "name": "BuildHire", "url": "https://buildhire.com.au/" },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isBasedOn": [
+    "https://data.nsw.gov.au/data/dataset/online-da-data-api",
+    "https://data.nsw.gov.au/data/dataset/online-cdc-data-api",
+    "https://www.abs.gov.au/census/find-census-data/datapacks"
+  ],
+  "temporalCoverage": `${d.periodFrom}/${d.cutoff}`,
+  "spatialCoverage": { "@type": "Place", "name": "Greater Sydney, New South Wales, Australia" },
+  "distribution": [
+    { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": `https://buildhire.com.au${dataPath}sydney-pool-approvals-by-suburb.csv` },
+    { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": `https://buildhire.com.au${dataPath}sydney-pool-approvals-by-council.csv` }
+  ]
+};
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Which Sydney suburb has the most new pool approvals?",
+      "acceptedAnswer": { "@type": "Answer", "text": `${top.suburb} in ${top.council.replace(' Council', '')} had the most, with ${top.approvals} pool approvals from ${from} to ${cutoff}.` } },
+    { "@type": "Question", "name": "How long does a pool DA take in Sydney?",
+      "acceptedAnswer": { "@type": "Answer", "text": `Half of pool-only development applications across Greater Sydney were decided within ${d.wait.daLodgementToDecision.median_days} days of lodgement (${fmt(d.wait.daLodgementToDecision.n)} DAs, ${from} to ${cutoff}). It ranged from a median of ${fastest.daDays} days in ${fastest.council} to ${slowest.daDays} days in ${slowest.council}.` } },
+    { "@type": "Question", "name": "Is a CDC faster than a DA for a pool?",
+      "acceptedAnswer": { "@type": "Answer", "text": `Yes, on these records. From submission to decision, the median pool CDC took ${d.wait.cdcFromSubmission.median_days} days and the median pool DA took ${d.wait.daFromSubmission.median_days} days. ${d.totals.cdcSharePct}% of Sydney pool approvals went the CDC route.` } }
+  ]
+};
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildhire.com.au" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buildhire.com.au/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Sydney Pool Approvals by Suburb", "item": pageUrl }
+  ]
+};
+const citeHtml = `<a href="${pageUrl}">Sydney pool approvals by suburb and council, BuildHire (${cutoff})</a>`;
+---
+<Layout
+  title="Sydney Pool Approvals by Suburb and Council (2026 Data) | BuildHire"
+  description={`Revealed: Sydney's pool boom suburbs and the councils slowest to approve a pool. ${fmt(d.totals.cleanSinceJul24)} pool approvals ranked by suburb and council, data to ${cutoff}.`}
+  canonicalPath="/blog/sydney-pool-approvals-by-suburb/"
+  ogImage={`${dataPath}top10-suburbs-by-count.png`}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(datasetSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <div class="min-h-screen pb-20">
+    <Header client:load />
+    <section class="bg-[var(--color-bg)] pt-28 pb-10">
+      <div class="max-w-3xl mx-auto px-6">
+        <nav class="text-sm text-[var(--color-text-muted)] mb-6">
+          <a href="/" class="hover:text-[var(--color-primary)]">Home</a>
+          <span class="mx-2">/</span>
+          <a href="/blog/" class="hover:text-[var(--color-primary)]">Blog</a>
+          <span class="mx-2">/</span>
+          <span class="text-[var(--color-text)]">Sydney Pool Approvals</span>
+        </nav>
+        <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Revealed: Sydney's backyard pool boom suburbs, and the council where a pool takes longest to approve</h1>
+        <p class="text-sm text-[var(--color-text-muted)]">By BuildHire · Data to {cutoff} · Source: NSW Planning Portal and ABS Census 2021</p>
+        <p class="not-prose mt-4 rounded-lg border-2 border-dashed border-amber-500 bg-amber-50 p-3 text-sm text-amber-900">[Draft gap: named byline to confirm with the owner before publishing.]</p>
+      </div>
+    </section>
+    <article class="max-w-3xl mx-auto px-6 py-10 prose prose-lg">
+      <p><strong>{top.suburb}, in {top.council.replace(' Council', '')}, is Sydney's pool boom suburb, with {top.approvals} new pool approvals from {from} to {cutoff}. {slowest.council} is the slowest council to decide a pool DA, at a median {slowest.daDays} days ({slowest.daN} DAs), and {second.council} is next at {second.daDays} days ({second.daN} DAs). {fastest.council} is the fastest at {fastest.daDays} days.</strong></p>
+      <p>We counted every swimming pool approval in 33 Greater Sydney council areas on the NSW Planning Portal and set each suburb against its number of houses in the 2021 Census.</p>
+
+      <h2>Key findings</h2>
+      <ul>
+        <li><strong>{fmt(d.totals.cleanSinceJul24)}</strong> new pools were approved across Greater Sydney from {from} to {cutoff}: {fmt(d.totals.cdcSinceJul24)} complying development certificates (CDCs) and {fmt(d.totals.daSinceJul24)} development applications (DAs).</li>
+        <li>The busiest suburbs are new estates on the city's edge: {d.byCount.slice(0, 4).map((r) => `${r.suburb} (${r.approvals})`).join(', ')}.</li>
+        <li>Among established suburbs with 1,000 or more houses, {est.suburb} has the highest rate: {est.per1000} pool approvals per 1,000 houses.</li>
+        <li>{topCouncil.council} approves the most pools for its size: {topCouncil.per1000} per 1,000 houses, against {lowCouncil.per1000} in {lowCouncil.council}.</li>
+        <li>A pool CDC took a median {d.wait.cdcFromSubmission.median_days} days from submission to approval; a pool DA took {d.wait.daFromSubmission.median_days} days. {d.totals.cdcSharePct}% of pool approvals went the CDC route.</li>
+        <li>Approved pool CDCs fell from {fmt(fy22)} in 2021-22 to {fmt(fy24)} in 2023-24, then rose {d.derived.cdc_fy25_to_fy26_pct}% in 2025-26 to {fmt(fy26)}. From 1 July to {day(d.cutoff).replace(/ \d{4}$/, '')} this year, pool approvals are up {d.derived.clean_same_period_pct}% on the same weeks last year ({fmt(d.derived.clean_same_period_this)} against {fmt(d.derived.clean_same_period_last)}).</li>
+      </ul>
+
+      <h2>Which Sydney suburbs are approving the most new pools?</h2>
+      <p>{top.suburb} leads with {top.approvals} pool approvals since {from}. {growthInTop} of the top 10 are growth areas, new estates where houses are still going up.</p>
+      <img src={`${dataPath}top10-suburbs-by-count.png`} alt="Bar chart: Greater Sydney suburbs with the most pool approvals, 1 July 2024 to 28 October 2026" width="1350" height="804" loading="lazy" />
+      <div class="not-prose overflow-x-auto mb-6">
+        <table class="w-full text-sm border border-gray-200">
+          <thead class="bg-[var(--color-primary)] text-white"><tr><th class="p-3 text-left">#</th><th class="p-3 text-left">Suburb</th><th class="p-3 text-left">Council</th><th class="p-3 text-right">Pool approvals</th><th class="p-3 text-left">Area type</th></tr></thead>
+          <tbody>
+            {d.byCount.map((r, i) => (
+              <tr class={i % 2 ? 'bg-gray-50 border-b border-gray-100' : 'border-b border-gray-100'}><td class="p-3">{i + 1}</td><td class="p-3 font-semibold">{r.suburb}</td><td class="p-3">{r.council.replace(/ City Council| Shire Council| Council/g, '')}</td><td class="p-3 text-right">{r.approvals}</td><td class="p-3">{r.areaType === 'growth area' ? 'Growth area' : 'Established'}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Which established suburbs have the most new pools per house?</h2>
+      <p>{est.suburb} tops the suburbs with 1,000 or more houses, at {est.per1000} pool approvals per 1,000 houses since {from}.</p>
+      <div class="not-prose overflow-x-auto mb-6">
+        <table class="w-full text-sm border border-gray-200">
+          <thead class="bg-[var(--color-primary)] text-white"><tr><th class="p-3 text-left">#</th><th class="p-3 text-left">Suburb</th><th class="p-3 text-left">Council</th><th class="p-3 text-right">Pool approvals</th><th class="p-3 text-right">Houses (2021)</th><th class="p-3 text-right">Per 1,000 houses</th></tr></thead>
+          <tbody>
+            {d.established1000.map((r, i) => (
+              <tr class={i % 2 ? 'bg-gray-50 border-b border-gray-100' : 'border-b border-gray-100'}><td class="p-3">{i + 1}</td><td class="p-3 font-semibold">{r.suburb}</td><td class="p-3">{r.council.replace(/ City Council| Shire Council| Council/g, '')}</td><td class="p-3 text-right">{r.approvals}</td><td class="p-3 text-right">{fmt(r.houses)}</td><td class="p-3 text-right">{r.per1000}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>Smaller places post higher rates on far fewer houses, for example {d.estSmall.map((r) => `${r.suburb} (${r.per1000} per 1,000 on ${fmt(r.houses)} houses)`).join(' and ')}; every suburb is in the <a href={`${dataPath}sydney-pool-approvals-by-suburb.csv`}>full suburb dataset</a>.</p>
+
+      <h2>Which council takes longest to decide a pool DA?</h2>
+      <p>{slowest.council} has the slowest median, {slowest.daDays} days from lodgement to decision, but on only {slowest.daN} pool DAs; {second.council}, with {second.daN}, took a median {second.daDays} days. {fastest.council} decided its pool DAs in a median {fastest.daDays} days.</p>
+      <img src={`${dataPath}slowest-councils.png`} alt="Bar chart: median days to decide a pool DA, slowest Greater Sydney councils" width="1350" height="864" loading="lazy" />
+      <p>Most pool owners skip the council queue: {d.totals.cdcSharePct}% of approvals were CDCs, issued by a private or council certifier, and the median CDC took {d.wait.cdcFromSubmission.median_days} days from submission. {lowShare.council} is the exception, where only {lowShare.cdcSharePct}% of pool approvals were CDCs.</p>
+
+      <h2>How do the councils compare?</h2>
+      <div class="not-prose overflow-x-auto mb-6">
+        <table class="w-full text-sm border border-gray-200">
+          <thead class="bg-[var(--color-primary)] text-white"><tr><th class="p-3 text-left">Council</th><th class="p-3 text-right">Pool approvals</th><th class="p-3 text-right">Per 1,000 houses</th><th class="p-3 text-right">CDC share</th><th class="p-3 text-right">Median days, pool DA</th></tr></thead>
+          <tbody>
+            {d.councils.map((c, i) => (
+              <tr class={i % 2 ? 'bg-gray-50 border-b border-gray-100' : 'border-b border-gray-100'}><td class="p-3 font-semibold">{c.council}</td><td class="p-3 text-right">{fmt(c.approvals)}</td><td class="p-3 text-right">{c.per1000}</td><td class="p-3 text-right">{c.cdcSharePct}%</td><td class="p-3 text-right">{c.daDays === null ? `fewer than 5 DAs (${c.daN})` : `${c.daDays} (${c.daN} DAs)`}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Is Sydney's pool boom back?</h2>
+      <p>Pool approvals are recovering but have not returned to the 2021-22 peak: {fmt(fy26)} pool CDCs in 2025-26 against {fmt(fy22)} in 2021-22.</p>
+      <img src={`${dataPath}pools-by-financial-year.png`} alt="Bar chart: approved pool CDCs per financial year in Greater Sydney, 2021-22 to 2026-27 so far" width="1350" height="675" loading="lazy" />
+
+      <h2>What this means if you are digging a pool</h2>
+      <p class="not-prose rounded-lg border-2 border-dashed border-amber-500 bg-amber-50 p-3 text-sm text-amber-900">[Draft gap: owner quote. Question for Will: "When a pool approval comes through, what is the usual dig: which machine, how many days, and what slows it down?"]</p>
+      <p>Approval sets the start date for the dig. We hire <a href="/industries/pool-builders/">excavators for pool builders</a> across Sydney, from the 1.7T for tight side access to the 5.5T, and our guide to <a href="/blog/excavator-hire-pool-builders-sydney/#pool-dig-cost">what a pool dig costs in machine hire</a> sets out the day rates.</p>
+
+      <h2>How we did it</h2>
+      <p>We pulled every DA and CDC on the NSW Planning Portal on 29 October 2026 ({fmt(443751)} DAs and {fmt(250031)} CDCs statewide) and kept records in 33 Greater Sydney council areas (Central Coast excluded) that list a swimming pool as a development type. A CDC counts when its status is approved; a DA counts when it is determined (the feed does not say whether a DA was approved or refused). Modifications, reviews and cancelled, withdrawn, rejected or refused records are left out.</p>
+      <p>The suburb and council rankings use {from} to {cutoff}, the period in which the portal records pools on DAs as their own type; before that, DA pools were grouped with decks and fences. The year-by-year trend uses CDCs only, which were recorded the same way from July 2021. Rates are per 1,000 occupied separate houses in the 2021 Census. Suburbs where approved new homes since July 2021 equal 20% or more of their 2021 dwellings are marked as growth areas, because the Census undercounts their houses today. Suburbs and councils with fewer than 5 records are not ranked. Approval times are medians for pool-only applications; CDC times run from submission, because a CDC is often lodged on the day it is approved.</p>
+      <p>Limits: some councils may handle some applications outside the portal, exempt pools (such as some spas) need no approval and are not counted, and an approval is not a pool built.</p>
+      <p>Sources: NSW Department of Planning, Housing and Infrastructure, NSW Planning Portal Online DA and Online CDC Data APIs (<a href="https://data.nsw.gov.au/data/dataset/online-cdc-data-api" rel="noopener">data.nsw.gov.au</a>, Creative Commons Attribution). Based on ABS data: Census of Population and Housing 2021, General Community Profile DataPacks, table G36 (<a href="https://www.abs.gov.au/census/find-census-data/datapacks" rel="noopener">abs.gov.au</a>, CC BY 4.0).</p>
+
+      <h2>Download the data</h2>
+      <ul>
+        <li><a href={`${dataPath}sydney-pool-approvals-by-suburb.csv`} download>Pool approvals by suburb (CSV)</a></li>
+        <li><a href={`${dataPath}sydney-pool-approvals-by-council.csv`} download>Pool approvals by council (CSV)</a></li>
+      </ul>
+
+      <div class="not-prose rounded-xl border border-gray-200 bg-gray-50 p-6 my-8">
+        <h2 class="text-xl font-bold text-[var(--color-text)] mb-2">Cite this study</h2>
+        <p class="text-sm text-[var(--color-text-muted)] mb-3">You are welcome to use these figures and charts. Please credit BuildHire and link to this page.</p>
+        <p class="text-sm mb-2">BuildHire, "Sydney pool approvals by suburb and council", data to {cutoff}, {pageUrl}</p>
+        <pre class="text-xs bg-white border border-gray-200 rounded p-3 whitespace-pre-wrap break-all">{citeHtml}</pre>
+      </div>
+    </article>
+    <section class="bg-[var(--color-bg)] py-10">
+      <div class="max-w-3xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-[var(--color-text)] mb-6">Related</h2>
+        <div class="grid md:grid-cols-3 gap-4">
+          <a href="/industries/pool-builders/" class="p-4 border border-gray-200 rounded-lg hover:border-[var(--color-primary)] transition"><p class="font-semibold text-[var(--color-text)] text-sm">Excavator hire for pool builders</p></a>
+          <a href="/blog/excavator-hire-pool-builders-sydney/" class="p-4 border border-gray-200 rounded-lg hover:border-[var(--color-primary)] transition"><p class="font-semibold text-[var(--color-text)] text-sm">What a pool dig costs in machine hire</p></a>
+          <a href="/equipment/mini-excavator-hire-sydney/" class="p-4 border border-gray-200 rounded-lg hover:border-[var(--color-primary)] transition"><p class="font-semibold text-[var(--color-text)] text-sm">Mini excavator hire Sydney</p></a>
+        </div>
+      </div>
+    </section>
+    <Footer client:load />
+    <ChatWidget client:load />
+    <StickyBottomBar client:load />
+  </div>
+</Layout>
