@@ -16,4 +16,8 @@ export const googleReviews = [
   { file: 8, name: 'Zander Elmowy', w: 720, h: 560 },
 ];
 
+// Total reviews on the Google listing (not the number of screenshots above).
+// Read 30 Nov 2026 by Local Falcon API: 14 reviews, average 5.0. Update when Google's count changes.
+export const googleReviewCount = 14;
+
 export const reviewSrc = (file: number) => `/assets/hire-now/reviews/review-${String(file).padStart(2, '0')}.webp`;
