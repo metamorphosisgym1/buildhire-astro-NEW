@@ -46,6 +46,46 @@ async function postToGhl(payload) {
   }
 }
 
+// Which channel a lead came from, for the GHL contact source (Q-2026-11-30-39). Before this every
+// lead was labelled "Meta ads /hire-now/", so Google and Meta leads could not be told apart.
+// Google click IDs win first, because Google Ads conversions are matched on them. Meta ads carry
+// fbclid, and our Meta UTM string puts the placement (fb, ig, an, msg) in utm_medium and the
+// campaign ID in utm_source (murphy-ads ads-tracking 09-utms-and-crm-attribution.md).
+// The Meta label for /hire-now/ is unchanged, so anything in GHL that reads it keeps working.
+const GOOGLE_SOURCES = new Set(["google", "googleads", "google_ads", "adwords"]);
+const META_SOURCES = new Set(["facebook", "fb", "instagram", "ig", "meta", "messenger", "audience_network"]);
+const META_MEDIUMS = new Set(["fb", "ig", "an", "msg", "facebook", "instagram", "meta", "paid_social"]);
+
+function pagePath(pageUrl) {
+  try {
+    return new URL(pageUrl).pathname || "/";
+  } catch {
+    return "/hire-now/";
+  }
+}
+
+function leadChannel(input) {
+  const has = (key) => clean(input[key], 200) !== "";
+  const source = clean(input.utm_source, 100).toLowerCase();
+  const medium = clean(input.utm_medium, 100).toLowerCase();
+  if (has("gclid") || has("gbraid") || has("wbraid") || GOOGLE_SOURCES.has(source)) return "google_ads";
+  if (has("fbclid") || META_SOURCES.has(source) || META_MEDIUMS.has(medium)) return "meta_ads";
+  return "organic_or_direct";
+}
+
+const CHANNEL_LABEL = {
+  google_ads: "Google Ads",
+  meta_ads: "Meta ads",
+  organic_or_direct: "Organic or direct",
+};
+
+function leadSource(input) {
+  const channel = leadChannel(input);
+  return { channel, label: `${CHANNEL_LABEL[channel]} ${pagePath(clean(input.page_url, 500))}` };
+}
+
+exports.leadSource = leadSource;
+
 exports.handler = async function (event) {
   if (event.httpMethod !== "POST") {
     return { statusCode: 405, body: "Method not allowed" };
@@ -69,10 +109,13 @@ exports.handler = async function (event) {
   // GHL matches and texts contacts by E.164, so 0412 345 678 becomes +61412345678.
   const phone = "+61" + digits.slice(-9);
 
-  // source stays the same for every form so HN-01 treats all website bookings alike;
-  // form says which one it came from (hire_now or booking_calculator).
+  // source is the channel plus the page, for example "Google Ads /book/1-7t-excavator/";
+  // lead_channel is the same without the page (google_ads, meta_ads, organic_or_direct);
+  // form says which form it came from (hire_now or booking_calculator).
+  const { channel, label } = leadSource(input);
   const payload = {
-    source: "Meta ads /hire-now/",
+    source: label,
+    lead_channel: channel,
     form: clean(input.form, 30) || "hire_now",
     start_date: clean(input.start_date, 20),
     end_date: clean(input.end_date, 20),
@@ -82,6 +125,9 @@ exports.handler = async function (event) {
     found_us: clean(input.found_us, 200),
     estimate: clean(input.estimate, 100),
     gclid: clean(input.gclid, 200),
+    gbraid: clean(input.gbraid, 200),
+    wbraid: clean(input.wbraid, 200),
+    fbclid: clean(input.fbclid, 300),
     name: clean(input.name, 100),
     phone,
     email: clean(input.email, 150),
@@ -97,7 +143,7 @@ exports.handler = async function (event) {
   };
 
   // Logged so each lead can be found by time in Netlify, Functions, hire-now-lead.
-  console.log("Lead received", payload.name, payload.phone, payload.machine, payload.event_id);
+  console.log("Lead received", payload.source, payload.name, payload.phone, payload.machine, payload.event_id);
 
   let failure = await postToGhl(payload);
   if (failure) {
