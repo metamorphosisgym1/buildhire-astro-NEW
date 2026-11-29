@@ -3,12 +3,12 @@ import Layout from '../layouts/Layout.astro';
 import HireNowForm from '../components/HireNowForm';
 import { equipmentData } from '../components/BookingCalculator';
 
-import { googleReviews as reviews, reviewSrc } from '../data/googleReviews';
+import { googleReviews as reviews, googleReviewCount, reviewSrc } from '../data/googleReviews';
 
 const reasons = [
   'All 7 days on a weekly hire, weekend included',
   'Mud bucket, GP bucket and ripper included',
-  'Clean, well kept machines: 7 of our 13 Google reviews praise their condition',
+  'Clean, well kept machines: 8 of our 14 Google reviews praise their condition',
   'Bookings go straight to Build Hire',
 ];
 
@@ -81,7 +81,7 @@ const faqs = [
               ))}
             </ul>
             <p class="text-xs md:text-sm mt-2 text-white/80">GST included. A hire week is 7 days. Delivery quoted when you book.</p>
-            <p class="text-sm md:text-base mt-2 font-semibold"><a href="#reviews" class="underline underline-offset-4">Rated 5.0 on Google from {reviews.length} reviews</a></p>
+            <p class="text-sm md:text-base mt-2 font-semibold"><a href="#reviews" class="underline underline-offset-4">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
           </div>
           <div id="form" class="mt-4 lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-2 scroll-mt-16">
             <HireNowForm client:load />
@@ -103,7 +103,7 @@ const faqs = [
     <section id="reviews" class="pb-10 md:pb-16 px-4 md:px-6 scroll-mt-16">
       <div class="max-w-5xl mx-auto">
         <h2 class="text-2xl md:text-4xl font-bold mb-2">Your trusted partner</h2>
-        <p class="mb-5 text-muted-foreground">Rated 5.0 from {reviews.length} Google reviews.</p>
+        <p class="mb-5 text-muted-foreground">Rated 5.0 from {googleReviewCount} Google reviews.</p>
         <div class="columns-1 md:columns-2 gap-4">
           {reviews.map((r) => (
             <img src={reviewSrc(r.file)} alt={`Screenshot of a five star Google review from ${r.name}`} width={r.w} height={r.h} loading="lazy" class="w-full h-auto rounded-xl border border-secondary bg-white mb-4 break-inside-avoid" />

@@ -45,7 +45,7 @@ export const bookPages: BookPage[] = [
     rateName: '1.7T Mini Excavator (ViO17 Yanmar)',
     title: '1.7T Excavator Hire Sydney | Build Hire',
     description: '1.7T Yanmar mini excavator hire in Sydney. $205 a day, buckets and ripper included. Book before 12pm and it can be on site tomorrow.',
-    h1: 'Get the backyard dug this week. 1.7T mini excavator, on site tomorrow.',
+    h1: 'Get the backyard dug this week. 1.7T mini excavator, can be on site tomorrow.',
     intro: 'Yanmar ViO17 from our Arncliffe yard. The tracks pull in to about 950 mm, so it gets through most standard side gates.',
     image: { src: '/assets/hire-now/yanmar-17t-clean.webp', alt: 'A clean 1.7T Yanmar mini excavator from Build Hire parked outside a brick house', w: 1080, h: 750 },
     included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Plant trailer for yard pick up, $50 a day extra'],
