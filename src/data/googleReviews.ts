@@ -16,6 +16,12 @@ export const googleReviews = [
   { file: 8, name: 'Zander Elmowy', w: 720, h: 560 },
 ];
 
+// Newer Google reviews with no screenshot yet, shown as text cards at the top of the review wall.
+// Text copied exactly from the Google listing (Local Falcon API read, 30 Nov 2026).
+export const googleTextReviews = [
+  { name: 'France Millo', date: '23 Nov 2026', text: 'Excellent service. Simple process, transparent and good pricing, clean and perfect machine, no hassles. Would hire again no question.' },
+];
+
 // Total reviews on the Google listing (not the number of screenshots above).
 // Read 30 Nov 2026 by Local Falcon API: 14 reviews, average 5.0. Update when Google's count changes.
 export const googleReviewCount = 14;

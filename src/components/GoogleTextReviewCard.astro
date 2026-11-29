@@ -1,0 +1,10 @@
+---
+// A Google review shown as text, for reviews that have no screenshot yet.
+interface Props { name: string; date: string; text: string }
+const { name, date, text } = Astro.props;
+---
+<figure class="rounded-xl border border-secondary bg-white text-black p-5 mb-4 break-inside-avoid">
+  <p class="text-[#fbbc04] text-lg leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+  <blockquote class="mt-3 text-base leading-relaxed">{text}</blockquote>
+  <figcaption class="mt-3 text-sm text-gray-600"><span class="font-semibold text-black">{name}</span>, Google review, {date}</figcaption>
+</figure>
