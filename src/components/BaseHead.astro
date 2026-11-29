@@ -168,9 +168,9 @@ const webPageSchema = {
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <!-- Performance: Preload critical assets -->
-<!-- Google Ads click ID: kept for the visit so any booking form can send it to GHL (src/lib/sendLead.ts). -->
+<!-- Ad click IDs and UTMs: kept for the visit so any booking form can send them to GHL (src/lib/sendLead.ts). -->
 <script is:inline>
-  try { var g = new URLSearchParams(location.search).get('gclid'); if (g) sessionStorage.setItem('bh_gclid', g); } catch (e) {}
+  try { var q = new URLSearchParams(location.search); ['gclid','gbraid','wbraid','fbclid','utm_source','utm_medium','utm_campaign','utm_content'].forEach(function (k) { var v = q.get(k); if (v) sessionStorage.setItem('bh_' + k, v); }); } catch (e) {}
 </script>
 <title>{title}</title>
 <meta name="description" content={description} />
