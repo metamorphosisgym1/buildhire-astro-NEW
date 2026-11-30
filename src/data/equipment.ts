@@ -41,7 +41,7 @@ const equipmentCatalog: Equipment[] = [
     ],
     faqs: [
       { q: "What is the minimum access width for the 0.8T mini excavator?", a: "The Yanmar SV08 tracks can retract to approximately 680mm, allowing it to pass through most standard residential gates and narrow side passages." },
-      { q: "Do I need a licence to operate a 0.8T mini excavator in NSW?", a: "No licence is required to operate a mini excavator under 10 tonnes on private property in NSW. On a registered worksite, a High Risk Work Licence (HRWL) may be required." },
+      { q: "Do I need a licence to operate a 0.8T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
       { q: "How much does it cost to hire a 0.8T mini excavator?", a: "BuildHire's 0.8T Yanmar SV08 starts from $200/day (incl GST). Weekly rate is $1,000/week (incl GST). Delivery and collection are quoted for your site and hire dates." }
     ]
   },
@@ -72,7 +72,7 @@ const equipmentCatalog: Equipment[] = [
     faqs: [
       { q: "How much does it cost to hire a 1T mini excavator?", a: "BuildHire's 1T Kubota U10-5 starts from $200/day (incl GST). Weekly rate is $1,000/week (incl GST). Delivery and collection are quoted for your site and hire dates." },
       { q: "What is zero tail swing?", a: "Zero tail swing means the rear counterweight of the excavator does not extend beyond the track width when rotating. This allows you to work safely right up against walls, fences, and other obstacles." },
-      { q: "Do I need a licence to operate a 1T mini excavator in NSW?", a: "No licence is required to operate a mini excavator under 10 tonnes on private property in NSW." }
+      { q: "Do I need a licence to operate a 1T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." }
     ]
   },
   {
@@ -102,7 +102,7 @@ const equipmentCatalog: Equipment[] = [
     faqs: [
       { q: "How much does it cost to hire a 1.7T mini excavator?", a: "BuildHire's 1.7T Yanmar ViO17 starts from $205/day (incl GST). Weekly rate is $1,100/week (incl GST). Delivery and collection are quoted for your site and hire dates." },
       { q: "What is the difference between a 0.8T and 1.7T mini excavator?", a: "The 1.7T excavator is larger and more powerful, offering greater digging depth (up to 2,210mm) and bucket capacity. It handles heavier earthworks and deeper trenches while still fitting through most residential access points." },
-      { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No licence is required to operate a mini excavator under 10 tonnes on private property in NSW. On a registered worksite, a High Risk Work Licence (HRWL) may be required." },
+      { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
       { q: "Can the 1.7T excavator fit through a standard gate?", a: "Yes. The Yanmar ViO17 has retractable tracks that narrow to approximately 950mm, allowing it to pass through most standard residential gates and access points." }
     ]
   },
@@ -133,7 +133,7 @@ const equipmentCatalog: Equipment[] = [
     faqs: [
       { q: "How much does it cost to hire a 3.5T excavator?", a: "BuildHire's 3.5T Yanmar ViO35-7 starts from $340/day (incl GST). Weekly rate is $1,550/week (incl GST). Delivery and collection are quoted for your site and hire dates." },
       { q: "What size jobs is the 3.5T excavator suited for?", a: "The 3.5T is ideal for mid-to-large residential projects including pool excavations, large landscaping jobs, and commercial site preparation. It offers significantly more power and reach than a mini excavator." },
-      { q: "Do I need a licence to operate a 3.5T excavator in NSW?", a: "On a registered worksite, a High Risk Work Licence (HRWL) for earthmoving equipment is required. On private property, no licence is needed." }
+      { q: "Do I need a licence to operate a 3.5T excavator in NSW?", a: "No. There is no NSW licence for operating an excavator, including the 3.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]
   },
   {
@@ -163,7 +163,7 @@ const equipmentCatalog: Equipment[] = [
     faqs: [
       { q: "How much does it cost to hire a 5.5T excavator?", a: "BuildHire's 5.5T Yanmar ViO55 starts from $370/day (incl GST). Weekly rate is $1,650/week (incl GST). Delivery is via third party transport — call 1300 157 882 for a quote." },
       { q: "What is the maximum digging depth of the 5.5T excavator?", a: "The Yanmar ViO55 has a maximum digging depth of about 3,900mm (3.9 metres), making it suitable for deep utility trenches and civil construction." },
-      { q: "Do I need a licence to operate a 5.5T excavator in NSW?", a: "Yes. A High Risk Work Licence (HRWL) for earthmoving equipment is required to operate a 5.5T excavator on any registered worksite in NSW." }
+      { q: "Do I need a licence to operate a 5.5T excavator in NSW?", a: "No. There is no NSW licence for operating an excavator, including the 5.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]
   },
   {
@@ -193,7 +193,7 @@ const equipmentCatalog: Equipment[] = [
     faqs: [
       { q: "How much does it cost to hire a 14.5T excavator?", a: "BuildHire's 14.5T Case CX145C starts from $490/day. Weekly rate is $2,000/week (incl GST). Delivery and collection are quoted for your site. Call 1300 157 882 for a quote." },
       { q: "What is the maximum digging depth of the 14.5T excavator?", a: "The Case CX145C has a maximum digging depth of 5,510mm, making it suitable for deep civil trenches and major earthworks." },
-      { q: "Do I need a licence to operate a 14.5T excavator in NSW?", a: "Yes. A High Risk Work Licence (HRWL) for earthmoving equipment is required to operate a 14.5T excavator on any registered worksite in NSW." }
+      { q: "Do I need a licence to operate a 14.5T excavator in NSW?", a: "No. There is no NSW licence for operating an excavator, including the 14.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]
   },
   {
