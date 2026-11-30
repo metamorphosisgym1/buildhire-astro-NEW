@@ -27,6 +27,7 @@ export type BookPage = {
   nextDay: boolean;
   deliveryNote: string;
   deliveryFrom: string | null;
+  ctaName?: string; // name in the closing "Ready to book" heading, defaults to the short size
 };
 
 const rate = (name: string) => {
@@ -47,14 +48,15 @@ export const bookPages: BookPage[] = [
     machine: '1.7T Mini Excavator (ViO17 Yanmar)',
     rateName: '1.7T Mini Excavator (ViO17 Yanmar)',
     title: '1.7T Excavator Hire Sydney | Build Hire',
-    description: '1.7T Yanmar mini excavator hire in Sydney. $205 a day, buckets and ripper included. Book before 12pm and it can be on site tomorrow.',
+    description: '1.7T Yanmar mini excavator (mini digger) hire in Sydney. $205 a day, buckets and ripper included. Book before 12pm and it can be on site tomorrow.',
     h1: 'Get the backyard dug this week. 1.7T mini excavator, can be on site tomorrow.',
-    intro: 'Yanmar ViO17 from our Arncliffe yard. The tracks pull in to about 950 mm, so it gets through most standard side gates.',
+    intro: '1.7T mini digger hire: the Yanmar ViO17 from our Arncliffe yard. The tracks pull in to about 950 mm, so it gets through most standard side gates.',
     image: { src: '/assets/hire-now/yanmar-17t-clean.webp', alt: 'A clean 1.7T Yanmar mini excavator from Build Hire parked outside a brick house', w: 1080, h: 750 },
     included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Plant trailer for yard pick up, $50 a day extra'],
     nextDay: true,
-    deliveryNote: 'Or collect it from our Arncliffe yard on our plant trailer.',
+    deliveryNote: 'Or collect the mini digger from our Arncliffe yard on our plant trailer.',
     deliveryFrom: null,
+    ctaName: '1.7T mini digger',
   },
   {
     slug: '3-5t-excavator',
@@ -64,7 +66,7 @@ export const bookPages: BookPage[] = [
     title: '3.5T Excavator Hire Sydney | Build Hire',
     description: '3.5T Yanmar excavator hire in Sydney. $340 a day, buckets and ripper included. Book before 12pm for guaranteed next-day delivery.',
     h1: 'Get the trenches dug and the site ready. 3.5T excavator, on site tomorrow.',
-    intro: 'Yanmar ViO35 from our Arncliffe yard, about 1,740 mm wide.',
+    intro: 'Yanmar ViO35 digger from our Arncliffe yard, about 1,740 mm wide.',
     image: { src: '/assets/book/vio35.webp', alt: '3.5T Yanmar ViO35 excavator', w: 1080, h: 604 },
     included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Rock grab, auger and hammer on request', FULL_TANK, MECHANICS],
     nextDay: true,
@@ -79,7 +81,7 @@ export const bookPages: BookPage[] = [
     title: '5.5T Excavator Hire Sydney | Build Hire',
     description: '5.5T Yanmar excavator hire in Sydney. $370 a day, buckets and ripper included. Book before 12pm for guaranteed next-day delivery.',
     h1: 'Clear the site and get the bulk digging done. 5.5T excavator, on site tomorrow.',
-    intro: '5 tonne excavator hire: the 5.5T Yanmar ViO55 from our Arncliffe yard, about 1,990 mm wide.',
+    intro: '5 tonne excavator hire: the 5.5T Yanmar ViO55 digger from our Arncliffe yard, about 1,990 mm wide.',
     image: { src: '/assets/book/vio55.webp', alt: '5.5T Yanmar ViO55 excavator', w: 1080, h: 604 },
     included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Rock grab, auger and hammer on request', FULL_TANK, MECHANICS],
     nextDay: true,
