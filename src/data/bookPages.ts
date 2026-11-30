@@ -36,6 +36,9 @@ const rate = (name: string) => {
 };
 
 const BUCKETS = 'Mud bucket, GP bucket and ripper included';
+// Approved lines, worded as on /hire-now/ (PR 21).
+const FULL_TANK = 'Every machine goes out with a full tank';
+const MECHANICS = 'Diesel mechanics on call if a machine breaks down';
 
 export const bookPages: BookPage[] = [
   {
@@ -59,11 +62,11 @@ export const bookPages: BookPage[] = [
     machine: '3.5T Excavator (ViO35-7 Yanmar)',
     rateName: '3.5T Excavator (ViO35-7 Yanmar)',
     title: '3.5T Excavator Hire Sydney | Build Hire',
-    description: '3.5T Yanmar excavator hire in Sydney. $340 a day, buckets and ripper included. Book before 12pm and it can be on site tomorrow.',
+    description: '3.5T Yanmar excavator hire in Sydney. $340 a day, buckets and ripper included. Book before 12pm for guaranteed next-day delivery.',
     h1: 'Get the trenches dug and the site ready. 3.5T excavator, can be on site tomorrow.',
     intro: 'Yanmar ViO35 from our Arncliffe yard, about 1,740 mm wide.',
     image: { src: '/assets/book/vio35.webp', alt: '3.5T Yanmar ViO35 excavator', w: 1080, h: 604 },
-    included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Rock grab, auger and hammer on request'],
+    included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Rock grab, auger and hammer on request', FULL_TANK, MECHANICS],
     nextDay: true,
     deliveryNote: '',
     deliveryFrom: null,
@@ -74,11 +77,11 @@ export const bookPages: BookPage[] = [
     machine: '5.5T Excavator (ViO55 Yanmar)',
     rateName: '5.5T Excavator (ViO55 Yanmar)',
     title: '5.5T Excavator Hire Sydney | Build Hire',
-    description: '5.5T Yanmar excavator hire in Sydney. $370 a day, buckets and ripper included. Book before 12pm and it can be on site tomorrow.',
+    description: '5.5T Yanmar excavator hire in Sydney. $370 a day, buckets and ripper included. Book before 12pm for guaranteed next-day delivery.',
     h1: 'Clear the site and get the bulk digging done. 5.5T excavator, can be on site tomorrow.',
-    intro: 'Yanmar ViO55 from our Arncliffe yard, about 1,990 mm wide.',
+    intro: '5 tonne excavator hire: the 5.5T Yanmar ViO55 from our Arncliffe yard, about 1,990 mm wide.',
     image: { src: '/assets/book/vio55.webp', alt: '5.5T Yanmar ViO55 excavator', w: 1080, h: 604 },
-    included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Rock grab, auger and hammer on request'],
+    included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Rock grab, auger and hammer on request', FULL_TANK, MECHANICS],
     nextDay: true,
     deliveryNote: '',
     deliveryFrom: null,
@@ -93,7 +96,7 @@ export const bookPages: BookPage[] = [
     h1: 'Get through the side gate and start digging. 0.8T and 1T tight access excavators.',
     intro: 'The 0.8T Yanmar SV08 tracks pull in to about 680 mm. The 1T Kubota U10-5 pulls in to about 750 mm. Not sure which? We help you pick on the call.',
     image: { src: '/assets/book/sv08.webp', alt: '0.8T Yanmar SV08 mini excavator', w: 1080, h: 603 },
-    included: ['Same price for the 0.8T and the 1T', 'All 7 days on a weekly hire, weekend included', 'Hammer for the 1T on request'],
+    included: ['Same price for the 0.8T and the 1T', 'All 7 days on a weekly hire, weekend included', 'Hammer for the 1T on request', FULL_TANK, MECHANICS],
     nextDay: false,
     deliveryNote: '',
     deliveryFrom: null,

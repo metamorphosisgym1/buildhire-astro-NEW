@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: "Do I need a licence to operate a mini excavator?",
-    a: "In NSW, no licence is required to operate a mini excavator under 10 tonnes on private property. For public roads or worksites, a High Risk Work Licence (HRWL) may be required. Our team can advise you on the specific requirements for your project.",
+    a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency. Our team can advise you on what your project needs.",
   },
   {
     q: "What is included in the hire price?",

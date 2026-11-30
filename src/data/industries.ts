@@ -17,7 +17,7 @@ export const industries: Industry[] = [
     equipmentRecommendations: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg", "0-8t-mini-excavator"],
     faqs: [
       { q: "What size excavator do pool builders typically use?", a: "Most residential pool excavations use a 1.7T or 3.5T excavator depending on pool size and access. A 1.7T fits through standard residential gates and is ideal for pools up to 8m. Larger pools or commercial projects typically require a 3.5T." },
-      { q: "Do I need a licence to operate an excavator for pool work?", a: "In NSW, excavators under 3 tonnes do not require a formal licence. For machines 3 tonnes and above, a High Risk Work Licence (HRWL) for earthmoving plant is required." },
+      { q: "Do I need a licence to operate an excavator for pool work?", a: "No. No licence is needed to operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "Can BuildHire deliver to pool construction sites across Sydney?", a: "Yes. BuildHire delivers to all major Sydney suburbs. Book before 12pm for next-day delivery." }
     ]
   },
@@ -92,7 +92,7 @@ export const industries: Industry[] = [
     equipmentRecommendations: ["3-5t-excavator", "5-5t-excavator"],
     faqs: [
       { q: "What size excavator is best for residential demolition?", a: "For residential demolition, a 3.5T or 5.5T excavator is most effective. The 5.5T provides more reach and bucket force for breaking up concrete slabs and masonry." },
-      { q: "Do I need a licence to operate an excavator for demolition?", a: "For excavators 3 tonnes and above, a High Risk Work Licence (HRWL) for earthmoving plant is required in NSW." }
+      { q: "Do I need a licence to operate an excavator for demolition?", a: "No licence is needed to operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]
   },
   {

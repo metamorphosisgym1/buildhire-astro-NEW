@@ -42,7 +42,7 @@ const faqSchema = {
       "name": "What is the difference between dry hire and wet hire?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry hire means you hire the machine only — you operate it yourself. Wet hire means you hire the machine with an operator included. Dry hire is cheaper; wet hire is better if you don't have the skills or licence to operate the machine."
+        "text": "Dry hire means you hire the machine only and operate it yourself. Wet hire means you hire the machine with an operator included. Dry hire is cheaper; wet hire is better if you don't have the skills to run the machine yourself."
       }
     },
     {
@@ -146,7 +146,7 @@ const faqSchema = {
                 { label: "1.7T Mini Excavator (daily)", dry: "$205/day", wet: "$600–$900/day" },
                 { label: "3.5T Excavator (daily)", dry: "$340/day", wet: "$900–$1,400/day" },
                 { label: "Operator included", dry: "No — you operate", wet: "Yes — operator supplied" },
-                { label: "Licence required", dry: "No (private property)", wet: "No — operator is licensed" },
+                { label: "Licence required", dry: "No (White Card on a construction site)", wet: "No, the operator is supplied" },
                 { label: "Flexibility", dry: "High — work at your own pace", wet: "Lower — operator sets pace" },
               ].map(row => (
                 <tr class="hover:bg-gray-50">
@@ -163,7 +163,7 @@ const faqSchema = {
         <p class="text-[var(--color-text-muted)] mb-4">Dry hire is the right choice when:</p>
         <ul class="space-y-2 mb-8 text-[var(--color-text-muted)]">
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You have some experience operating plant equipment (or are willing to learn)</li>
-          <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You're working on private property (no HRWL required)</li>
+          <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You can run the machine safely yourself (no licence needed in NSW)</li>
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You want to work at your own pace, on your own schedule</li>
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You want to keep costs as low as possible</li>
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> Your project runs for multiple days and you want flexibility</li>
@@ -173,7 +173,7 @@ const faqSchema = {
         <p class="text-[var(--color-text-muted)] mb-4">Wet hire is the better option when:</p>
         <ul class="space-y-2 mb-8 text-[var(--color-text-muted)]">
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You have no experience with plant equipment</li>
-          <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You're working on a registered worksite and don't hold a HRWL</li>
+          <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> Your site wants an operator with an excavator ticket or verification of competency</li>
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> The job requires a high level of precision (e.g. working near existing structures)</li>
           <li class="flex items-start gap-2"><span class="text-[var(--color-primary)] font-bold mt-0.5">✓</span> You need the work completed as quickly as possible by an experienced operator</li>
         </ul>
@@ -186,7 +186,7 @@ const faqSchema = {
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Frequently Asked Questions</h2>
 
         <h3 class="text-lg font-bold text-[var(--color-text)] mt-6 mb-2">What is the difference between dry hire and wet hire?</h3>
-        <p class="text-[var(--color-text-muted)] mb-4">Dry hire means you hire the machine only and operate it yourself. Wet hire means you hire the machine with an operator included. Dry hire is cheaper; wet hire is better if you don't have the skills or licence to operate the machine.</p>
+        <p class="text-[var(--color-text-muted)] mb-4">Dry hire means you hire the machine only and operate it yourself. Wet hire means you hire the machine with an operator included. Dry hire is cheaper; wet hire is better if you don't have the skills to run the machine yourself.</p>
 
         <h3 class="text-lg font-bold text-[var(--color-text)] mt-6 mb-2">Is dry hire cheaper than wet hire?</h3>
         <p class="text-[var(--color-text-muted)] mb-4">Yes — significantly. A 1.7T mini excavator dry hire costs from $205/day, whereas wet hire with an operator typically costs $600–$900/day or more.</p>

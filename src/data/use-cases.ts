@@ -80,7 +80,7 @@ export const useCases: UseCase[] = [
     equipmentRecommendations: ["3-5t-excavator", "5-5t-excavator"],
     faqs: [
       { q: "What is the largest excavator you hire?", a: "Our largest machine for hire now is the 14.5T Case CX145C, built for bulk earthworks and commercial sites." },
-      { q: "Do I need a licence for civil construction equipment?", a: "Yes, operating earthmoving equipment on a registered commercial or civil worksite requires a High Risk Work Licence (HRWL)." }
+      { q: "Do I need a licence for civil construction equipment?", a: "No NSW licence is needed to operate an excavator. On a commercial or civil site you need a White Card, and the head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]
   },
   {

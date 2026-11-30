@@ -11,21 +11,21 @@ export const faqs: FAQ[] = [
   {
     slug: "do-i-need-a-licence-to-operate-a-mini-excavator-in-nsw",
     question: "Do I need a licence to operate a mini excavator in NSW?",
-    answer: "In NSW, you do not need a licence to operate a mini excavator (under 3 tonnes) on private property. However, if you are operating on a registered commercial worksite, a High Risk Work Licence (HRWL) for earthmoving equipment is required. Always check with your site supervisor before operating any machinery.",
+    answer: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency. Always check with your site supervisor before operating any machinery.",
     category: "Licensing & Legal",
     relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"]
   },
   {
     slug: "do-i-need-a-licence-to-hire-an-excavator-in-nsw",
     question: "Do I need a licence to hire an excavator in NSW?",
-    answer: "You do not need a licence to hire an excavator in NSW — BuildHire rents to anyone. However, you do need a High Risk Work Licence (HRWL) to operate an excavator on a registered commercial worksite. On private property, no licence is required for machines under 3 tonnes.",
+    answer: "No. You do not need a licence to hire or operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book.",
     category: "Licensing & Legal",
     relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
   },
   {
     slug: "what-licence-do-i-need-to-operate-a-3-5t-excavator",
     question: "What licence do I need to operate a 3.5T excavator?",
-    answer: "To operate a 3.5T excavator on a registered worksite in NSW, you need a High Risk Work Licence (HRWL) for earthmoving equipment, specifically the 'Excavator' or 'Backhoe' class. On private residential property, no licence is required, but experience is strongly recommended for safe operation.",
+    answer: "None. There is no NSW licence for operating an excavator, including the 3.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency, and experience is strongly recommended for safe operation. If you are unsure, call us on 1300 157 882 before you book.",
     category: "Licensing & Legal",
     relatedEquipment: ["3-5t-excavator"]
   },
@@ -145,7 +145,7 @@ export const faqs: FAQ[] = [
   {
     slug: "is-it-safe-to-operate-an-excavator-without-experience",
     question: "Is it safe to operate an excavator without experience?",
-    answer: "Operating an excavator without prior experience carries significant safety risks. While no licence is required on private property for machines under 3 tonnes, BuildHire strongly recommends that operators have prior experience or undertake a brief familiarisation session before operating. Improper operation can result in serious injury, property damage, or underground service strikes.",
+    answer: "Operating an excavator without prior experience carries significant safety risks. While no licence is needed to operate an excavator in NSW, BuildHire strongly recommends that operators have prior experience or undertake a brief familiarisation session before operating. Improper operation can result in serious injury, property damage, or underground service strikes.",
     category: "Safety"
   },
   {
@@ -232,7 +232,7 @@ export const faqs: FAQ[] = [
   { slug: "what-size-excavator-for-a-fibreglass-pool", question: "What size excavator do I need for a fibreglass pool?", answer: "A 1.7T mini excavator is ideal for most fibreglass pool excavations. Fibreglass pools are typically 3–4m wide, which fits within the reach of a 1.7T machine. For larger fibreglass pools or harder ground conditions, a 3.5T excavator provides more power and bucket capacity.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "what-size-excavator-for-a-concrete-pool", question: "What size excavator do I need for a concrete pool?", answer: "Concrete pools require more precise excavation and are typically larger than fibreglass pools. A 3.5T excavator is the most common choice for concrete pool excavation, offering the reach, bucket capacity, and precision needed for larger pool shapes.", category: "Pool Excavation", relatedEquipment: ["3-5t-excavator", "1-7t-mini-excavator"] },
   { slug: "how-many-tonnes-of-soil-does-a-pool-excavation-produce", question: "How many tonnes of soil does a pool excavation produce?", answer: "A standard 8m x 4m x 1.5m pool excavation produces approximately 48 cubic metres of spoil, which equates to roughly 70 to 80 tonnes of soil depending on soil density. This typically requires 12 to 15 tipper truck loads to remove from site.", category: "Pool Excavation", relatedEquipment: ["mini-dumper-700kg"] },
-  { slug: "can-i-excavate-a-pool-myself", question: "Can I excavate a pool myself with a hired excavator?", answer: "Yes, many owner-builders and pool builders excavate pools themselves using a hired mini excavator. You do not need a licence to operate a mini excavator on private residential property in NSW. However, experience with excavator operation is strongly recommended. Always dial 1100 (Dial Before You Dig) before any excavation.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
+  { slug: "can-i-excavate-a-pool-myself", question: "Can I excavate a pool myself with a hired excavator?", answer: "Yes, many owner-builders and pool builders excavate pools themselves using a hired mini excavator. You do not need a licence to operate a mini excavator in NSW. However, experience with excavator operation is strongly recommended. Always dial 1100 (Dial Before You Dig) before any excavation.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "what-is-the-best-excavator-for-tight-access-pool-excavation", question: "What is the best excavator for tight access pool excavation?", answer: "The 1.7T mini excavator is the best choice for tight access pool excavation. Its tracks pull in to about 950mm, so it fits through most standard residential side gates, and has a zero-tail-swing design that allows it to work within 200mm of walls and fences. For extremely tight access (gates under about 950mm), the 0.8T or 1T mini excavator is the only option.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "0-8t-mini-excavator"] },
 
   // Landscaping

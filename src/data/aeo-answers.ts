@@ -15,49 +15,45 @@ export const aeoAnswers: AeoAnswer[] = [
   {
     slug: "do-i-need-a-licence-to-hire-an-excavator-in-nsw",
     question: "Do I need a licence to hire an excavator in NSW?",
-    shortAnswer: "In NSW, excavators under 3 tonnes do not require a licence to operate. For excavators 3 tonnes and above, a High Risk Work Licence (HRWL) for earthmoving plant (EE licence) is required under the Work Health and Safety Regulation 2017.",
+    shortAnswer: "No. In NSW you do not need a licence to hire or operate any excavator BuildHire hires out, from the 0.8T mini to the 5.5T. None of the SafeWork NSW high risk work licence classes is for operating an excavator. You must be able to run the machine safely, and on a construction site you need a White Card.",
     fullAnswer: `## Do You Need a Licence to Hire an Excavator in NSW?
 
-In New South Wales, the licence requirement for operating an excavator is determined entirely by the machine's operating weight — not by the task you're performing or the type of site you're working on.
+No. There is no NSW licence for operating an excavator, whatever its size. That covers every machine BuildHire hires out: the 0.8T, 1T and 1.7T minis, and the 3.5T and 5.5T excavators.
 
-### Excavators Under 3 Tonnes — No Licence Required
+### What SafeWork NSW Actually Licenses
 
-Excavators with an operating weight under 3 tonnes do not require a formal High Risk Work Licence (HRWL) to operate in NSW. This includes most mini excavators used on residential projects. BuildHire's 0.8T, 1T, and 1.7T mini excavators all fall under this threshold, meaning owner builders, landscapers, tradespeople, and contractors can hire and operate these machines without any formal licence.
+SafeWork NSW issues high risk work licences in 29 classes. They cover forklifts, hoists and elevating work platforms, dogging and rigging, cranes and concrete placing booms, scaffolding, and pressure equipment. None of them is for operating an excavator, and there is no 3 tonne excavator cut-off. The crane class itself says it does not include excavators and other earthmoving equipment set up for crane work.
 
-This is one of the most misunderstood aspects of equipment hire in NSW. Many people assume all excavators require a licence — they don't. The 3-tonne threshold is the dividing line, and it's set by the Work Health and Safety Regulation 2017 (NSW), Schedule 3, which defines high-risk work involving plant.
+This is one of the most misunderstood parts of equipment hire in NSW. Plenty of people think bigger excavators need a licence. They don't.
 
-### Excavators 3 Tonnes and Above — HRWL Required
+### What You Do Need
 
-For excavators with an operating weight of 3 tonnes or above, a High Risk Work Licence (HRWL) for earthmoving plant is required. This is commonly referred to as the EE licence (Earthmoving Equipment). The licence is issued by SafeWork NSW and requires:
+1. **The skill to run it safely.** Whoever runs the machine must be able to operate it safely for the job.
+2. **A White Card on a construction site.** Anyone doing construction work in NSW needs a White Card (general construction induction).
+3. **Whatever the site asks for.** Many commercial sites and head contractors ask for an excavator ticket (a statement of attainment from a training provider) or a verification of competency as their own site rule. Check with the site before the machine arrives.
 
-1. Completion of an approved training course with a registered training organisation (RTO)
-2. A practical assessment conducted by a licensed assessor
-3. Application to SafeWork NSW for the HRWL
-
-The training typically takes 1–3 days depending on prior experience. The licence is valid for 5 years and is recognised across all Australian states and territories under the national mutual recognition framework.
-
-BuildHire's 3.5T and 5.5T excavators require a valid HRWL. When hiring these machines, BuildHire may ask for evidence of your HRWL. If you're unsure whether your licence covers the machine you want to hire, contact BuildHire before booking.
+**Lifting loads:** if you plan to lift and move loads with an excavator (crane mode), that is a different matter. Check with SafeWork NSW first.
 
 ### Dry Hire and Your Responsibility
 
-Because BuildHire operates on a dry hire model — machines are delivered to your site and you operate them yourself — the responsibility for ensuring you hold the correct licence rests entirely with you as the hirer. BuildHire provides full operating instructions with every hire, but we are not responsible for verifying your licence status.
+Because BuildHire operates on a dry hire model (machines are delivered to your site and you operate them yourself), safe operation and meeting your site's rules rest with you as the hirer. BuildHire provides full operating instructions with every hire.
 
-If you're unsure about your licence requirements, contact SafeWork NSW on 13 10 50 or visit safework.nsw.gov.au. For machines under 3 tonnes, no licence is needed — just common sense and a safety-first approach.
+If you are unsure, call us on 1300 157 882 before you book. For questions about the law, contact SafeWork NSW on 13 10 50 or visit safework.nsw.gov.au.
 
 ### Practical Guidance for Common Users
 
-**Owner builders:** The 1.7T mini excavator is the most popular choice for owner builders in NSW. It requires no licence, fits through standard residential gates, and handles pool excavation, footing work, and service trenching efficiently.
+**Owner builders:** The 1.7T mini excavator is the most popular choice for owner builders in NSW. It needs no licence, fits through standard residential gates, and handles pool excavation, footing work, and service trenching efficiently.
 
-**Landscapers:** The 0.8T and 1T mini excavators are ideal for landscaping work. Both are under 3 tonnes and require no licence. They're compact enough for residential backyards and gentle enough for finished gardens.
+**Landscapers:** The 0.8T and 1T mini excavators are ideal for landscaping work. Neither needs a licence. They're compact enough for residential backyards and gentle enough for finished gardens.
 
-**Contractors:** If you hold an HRWL, you have access to BuildHire's full fleet including the 3.5T and 5.5T excavators — significantly more productive for larger commercial and civil projects.
+**Contractors:** The 3.5T and 5.5T excavators also need no licence in NSW, and they are much more productive for larger commercial and civil projects. Your head contractor may ask for an excavator ticket or verification of competency.
 
-For any questions about licence requirements or machine selection, call BuildHire on 1300 157 882.`,
+For any questions about what you need or machine selection, call BuildHire on 1300 157 882.`,
     relatedQuestions: [
-      { q: "What is a High Risk Work Licence for excavators in NSW?", a: "A High Risk Work Licence (HRWL) for earthmoving plant is a NSW licence required to operate excavators 3 tonnes and above. It is issued by SafeWork NSW after completion of an approved training course with a registered training organisation (RTO)." },
-      { q: "Can I operate a 1.7T mini excavator without a licence in NSW?", a: "Yes. The 1.7T mini excavator has an operating weight under 3 tonnes and does not require a licence in NSW under the Work Health and Safety Regulation 2017." },
-      { q: "How do I get a High Risk Work Licence for an excavator in NSW?", a: "Complete an approved training course with a registered training organisation (RTO) in NSW, pass a practical assessment, then apply to SafeWork NSW for your HRWL. Training typically takes 1–3 days." },
-      { q: "Does BuildHire check my licence before hiring an excavator?", a: "For machines under 3 tonnes, no licence is required and BuildHire does not request one. For the 3.5T and 5.5T excavators, BuildHire may request evidence of your HRWL." }
+      { q: "What is a High Risk Work Licence for excavators in NSW?", a: "There isn't one. SafeWork NSW issues high risk work licences in 29 classes (forklifts, hoists and elevating work platforms, dogging and rigging, cranes and concrete placing booms, scaffolding and pressure equipment). None of them is for operating an excavator. If you plan to lift loads with an excavator, check with SafeWork NSW." },
+      { q: "Can I operate a 1.7T mini excavator without a licence in NSW?", a: "Yes. No licence is needed to operate a 1.7T mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card." },
+      { q: "How do I show I can run an excavator in NSW?", a: "There is no NSW licence for excavators. Many commercial sites ask for an excavator ticket (a statement of attainment from a training provider) or a verification of competency as their own site rule. Anyone doing construction work also needs a White Card." },
+      { q: "Do I need a licence to hire an excavator from BuildHire?", a: "No licence is needed in NSW to operate any excavator BuildHire hires out. If you are unsure whether you can run a machine safely, or what your site needs, call us on 1300 157 882 before you book." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
@@ -77,7 +73,7 @@ For standard residential pools in Sydney — typically 6–8 metres in length, 3
 
 **Digging depth:** The 1.7T has a maximum dig depth of 2,210mm — sufficient for most residential pool depths of 1,500–1,800mm.
 
-**No licence required:** The 1.7T weighs under 3 tonnes, so no High Risk Work Licence is required in NSW. Owner builders and pool builders without an HRWL can operate it legally.
+**No licence needed:** No licence is needed to operate an excavator in NSW, so owner builders and pool builders can run the 1.7T themselves. You must be able to run it safely, and on a construction site you need a White Card.
 
 **Efficiency:** The 1.7T can excavate a standard residential pool in 1–2 days, depending on soil conditions.
 
@@ -90,7 +86,7 @@ The 3.5T excavator is the better choice when:
 - **Timeline is tight** — the 3.5T can excavate a standard pool in half the time of the 1.7T
 - **Site access allows it** — the 3.5T is about 1,740mm wide and needs a gate or driveway wider than that
 
-Note: The 3.5T requires a High Risk Work Licence (HRWL) in NSW. Ensure you or your operator holds the appropriate licence before hiring.
+Note: The 3.5T needs no licence in NSW either. Whoever runs it must be able to operate it safely. If you are unsure, call us on 1300 157 882 before you book.
 
 ### When to Choose Smaller Machines
 
@@ -114,14 +110,14 @@ Before booking your excavator for pool work, confirm:
 1. Gate width (measure the narrowest point of access)
 2. Pool dimensions (length, width, depth)
 3. Soil type (ask a neighbour or check council records)
-4. Your licence status (under 3T = no licence; 3T+ = HRWL required)
+4. Who will run the machine (no licence is needed in NSW, but they must be able to run it safely)
 5. Spoil removal plan (where will the excavated soil go? You'll need a tipper truck or skip bins)
 
 BuildHire can deliver an excavator and a mini dumper for pool excavation projects. Call 1300 157 882 to discuss your project.`,
     relatedQuestions: [
       { q: "Can a mini excavator fit through a standard residential gate for pool work?", a: "Yes. The 1.7T mini excavator pulls its tracks in to about 950mm and fits through most standard residential gates. The 1T (about 750mm) and 0.8T (about 680mm) fit through narrower gates." },
       { q: "How deep can a 1.7T excavator dig for a pool?", a: "The 1.7T mini excavator has a maximum dig depth of 2,210mm, which is sufficient for most residential pool depths of 1,500–1,800mm." },
-      { q: "Do I need a licence to operate an excavator for pool work in NSW?", a: "In NSW, excavators under 3 tonnes do not require a licence. The 1.7T mini excavator is under 3 tonnes and can be operated without a licence." },
+      { q: "Do I need a licence to operate an excavator for pool work in NSW?", a: "No. No licence is needed to operate an excavator in NSW, including the 1.7T mini excavator. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "How long does it take to excavate a pool with a 1.7T mini excavator?", a: "A standard residential pool (6–8m) in average soil conditions takes 1–2 days with a 1.7T mini excavator. Difficult soil (clay, rock) or larger pools may take longer." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -138,7 +134,7 @@ BuildHire is a dry hire only service. We do not provide operators. We deliver th
 
 ### Dry Hire vs Wet Hire: What's the Difference?
 
-**Dry hire:** Machine only. You operate it. You are responsible for safe operation, compliance with licence requirements, and any damage caused by operator error.
+**Dry hire:** Machine only. You operate it. You are responsible for safe operation, meeting your site's safety rules, and any damage caused by operator error.
 
 **Wet hire:** Machine plus a licensed operator provided by the hire company. The operator drives the machine; you direct the work. The hire company retains responsibility for the operator's conduct.
 
@@ -152,7 +148,7 @@ BuildHire does not offer wet hire. If you need an operator, you'll need to sourc
 
 **Autonomy:** For experienced operators, dry hire is simply more efficient. You know your site, your project, and your requirements better than any operator who's never been there before.
 
-**Licence-free for small machines:** In NSW, excavators under 3 tonnes do not require a High Risk Work Licence. BuildHire's 0.8T, 1T, and 1.7T mini excavators can be operated by anyone — no licence, no training course, no paperwork.
+**No licence needed:** In NSW, no licence is needed to operate an excavator. That covers BuildHire's 0.8T, 1T, and 1.7T mini excavators and every larger machine we hire out. You must be able to run the machine safely, and on a construction site you need a White Card.
 
 ### Who Uses Dry Hire Excavators?
 
@@ -160,7 +156,7 @@ BuildHire does not offer wet hire. If you need an operator, you'll need to sourc
 
 **Landscapers:** Professional landscapers hire mini excavators for retaining walls, drainage, turf preparation, and garden reshaping. Dry hire gives them the machine when they need it, for as long as they need it.
 
-**Builders and contractors:** Licensed operators hire BuildHire's 3.5T and 5.5T excavators for commercial projects, site preparation, and civil works.
+**Builders and contractors:** Experienced operators hire BuildHire's 3.5T and 5.5T excavators for commercial projects, site preparation, and civil works.
 
 **Tradies:** Plumbers, electricians, and NBN installers hire mini excavators for service trenching. The 0.8T and 1T are compact enough for residential properties and don't require a licence.
 
@@ -176,7 +172,7 @@ BuildHire does not provide a safety officer, a site supervisor, or an operator. 
 
 ### Is Dry Hire Right for You?
 
-If you hold the appropriate licence (or are hiring a machine under 3 tonnes), have some experience operating excavators or similar plant, and want to control your own schedule and costs — dry hire from BuildHire is the right choice.
+If you have some experience operating excavators or similar plant, can run the machine safely, and want to control your own schedule and costs, dry hire from BuildHire is the right choice.
 
 If you have no experience operating excavators and are uncomfortable operating the machine yourself, consider hiring a licensed operator separately to work alongside your BuildHire machine.
 
@@ -277,7 +273,7 @@ BuildHire's full-size option is the 14.5T Case CX145C, for bulk earthworks and c
 | Machine width | About 680mm to 1,990mm | Our 8T about 2,270mm, our 14.5T about 2,490mm |
 | Gate access | 0.8T to 1.7T fit most side gates; the 3.5T and 5.5T need a gate wider than about 1,740mm or 1,990mm | Requires large access |
 | Ground pressure | Low — rubber tracks | High — can damage surfaces |
-| Licence (NSW) | Under 3T: no licence; 3T+: HRWL | HRWL required |
+| Licence (NSW) | None needed (White Card on a construction site) | None needed (White Card on a construction site) |
 | Hire cost | $200–$490/day | $600–$1,500+/day |
 | Best for | Residential, landscaping, light commercial | Commercial, civil, bulk earthmoving |
 
@@ -287,14 +283,14 @@ BuildHire's full-size option is the 14.5T Case CX145C, for bulk earthworks and c
 - Your site has limited access (residential gate, narrow side passage)
 - You're working in an established garden or near existing structures
 - Your project is residential scale (pool, footings, landscaping, service trenching)
-- You don't hold an HRWL and want to hire a machine under 3 tonnes
+- You're new to excavators and want a smaller, easier machine
 - Your budget is limited
 
 **Choose a full-size excavator if:**
 - Your project involves bulk earthmoving (large commercial sites, civil works)
 - You need maximum reach (deep excavations, high-reach demolition)
 - Site access is unrestricted (large commercial or industrial sites)
-- You hold an HRWL and need maximum productivity
+- You're an experienced operator and need maximum productivity
 
 ### The 3.5T and 5.5T: The Sweet Spot
 
@@ -304,7 +300,7 @@ Call BuildHire on 1300 157 882 to discuss which machine is right for your projec
     relatedQuestions: [
       { q: "What is the largest mini excavator BuildHire offers?", a: "BuildHire's largest mini excavator is the 5.5T, at about 1,990mm wide. It suits civil works and commercial construction. Our largest machine overall is the 14.5T Case CX145C." },
       { q: "Can a mini excavator fit through a standard residential gate?", a: "Yes. The 1.7T mini excavator pulls its tracks in to about 950mm and fits through most standard residential gates. The 1T (about 750mm) and 0.8T (about 680mm) fit through even narrower gates." },
-      { q: "Do I need a licence for a full-size excavator in NSW?", a: "Yes. All excavators 3 tonnes and above require a High Risk Work Licence (HRWL) for earthmoving plant in NSW." },
+      { q: "Do I need a licence for a full-size excavator in NSW?", a: "No. There is no NSW licence for operating an excavator of any size. You must be able to run it safely, and on a construction site you need a White Card. Commercial sites often ask for an excavator ticket or verification of competency as their own rule." },
       { q: "What is the cheapest excavator to hire from BuildHire?", a: "The 0.8T mini excavator is BuildHire's most affordable machine at $200/day. It's ideal for tight access sites, fence post holes, and light landscaping." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -1307,7 +1303,7 @@ Standard solar cable trench requirements (as per AS/NZS 3000 Wiring Rules):
 
 The 0.8T or 1T mini excavator is ideal for solar cable trenching. Both machines:
 - Fit through standard residential side gates
-- Don't require a licence in NSW (under 3 tonnes)
+- Don't need a licence in NSW
 - Can complete a standard solar trench (10–30 metres) in 1–2 hours
 
 ### Dial Before You Dig
@@ -1723,30 +1719,30 @@ BuildHire's marketplace model is built around dry hire for several reasons:
 
 ### Do I Need a Licence for Dry Hire Equipment?
 
-For excavators under 3 tonnes, no licence is required in NSW. For excavators 3 tonnes and over, a High Risk Work Licence (HRWL) — specifically the Excavator licence (EX) — is required under NSW Work Health and Safety legislation.
+No. There is no NSW licence for operating an excavator, whatever its size. That covers BuildHire's 0.8T, 1T and 1.7T mini excavators and the 3.5T and 5.5T excavators.
 
-BuildHire's 0.8T, 1T, and 1.7T mini excavators do not require a licence. The 3.5T and 5.5T excavators require an EX licence.
+Whoever runs the machine must be able to operate it safely, and anyone doing construction work needs a White Card. Many commercial sites also ask for an excavator ticket or a verification of competency as their own site rule. If you are unsure, call us on 1300 157 882 before you book.
 
 ### Who Uses Dry Hire?
 
 Dry hire is ideal for:
-- **Licensed operators** who need a machine without the cost of wet hire
-- **Owner builders** who hold the relevant licences
+- **Experienced operators** who need a machine without the cost of wet hire
+- **Owner builders** running their own projects
 - **Contractors** who have qualified operators on their team
-- **Landscapers and trades** hiring mini excavators (under 3T) that don't require a licence
+- **Landscapers and trades** hiring mini excavators for residential jobs
 
 Call BuildHire on 1300 157 882 to discuss whether dry hire is right for your project.`,
     relatedQuestions: [
       { q: "Does BuildHire offer wet hire (with operator)?", a: "No. BuildHire is a dry hire only platform. All equipment is hired without an operator." },
-      { q: "Do I need a licence to hire a 1.7T mini excavator from BuildHire?", a: "No. Excavators under 3 tonnes do not require a licence in NSW. BuildHire's 0.8T, 1T, and 1.7T mini excavators can be operated without a licence." },
-      { q: "What licence do I need to operate a 3.5T excavator in NSW?", a: "A High Risk Work Licence (HRWL) with an Excavator (EX) endorsement is required to operate excavators 3 tonnes and over in NSW." }
+      { q: "Do I need a licence to hire a 1.7T mini excavator from BuildHire?", a: "No. No licence is needed to operate an excavator in NSW, including BuildHire's 0.8T, 1T, and 1.7T mini excavators. You must be able to run it safely, and on a construction site you need a White Card." },
+      { q: "What licence do I need to operate a 3.5T excavator in NSW?", a: "None. There is no NSW licence for operating an excavator, including the 3.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
   {
     slug: "excavator-hire-booking-tips",
     question: "What do I need to know before booking an excavator hire in NSW?",
-    shortAnswer: "Before booking, confirm your site access, check underground services (Dial Before You Dig), ensure you have the correct licence (if required), arrange spoil removal, and have a clear plan for your excavation.",
+    shortAnswer: "Before booking, confirm your site access, check underground services (Dial Before You Dig), make sure whoever runs the machine can operate it safely, arrange spoil removal, and have a clear plan for your excavation.",
     fullAnswer: `## What to Know Before Booking an Excavator Hire in NSW
 
 A well-prepared hire is a productive hire. Here's everything you need to know before booking an excavator from BuildHire.
@@ -1764,12 +1760,12 @@ If your site has a narrow driveway, low overhead clearance (trees, power lines),
 
 Before any excavation, call 1100 or visit dialbeforeyoudig.com.au to identify underground services in your area. This is a legal requirement in NSW. Submit your request at least 2–3 business days before your hire date.
 
-### 3. Check Licence Requirements
+### 3. Check What Your Operator Needs
 
-- **0.8T, 1T, 1.7T mini excavators:** No licence required in NSW
-- **3.5T, 5.5T excavators:** High Risk Work Licence (HRWL) with Excavator (EX) endorsement required
+- **All BuildHire excavators (0.8T to 5.5T):** No licence needed in NSW
+- **On a construction site:** Every operator needs a White Card, and the head contractor may ask for an excavator ticket or verification of competency
 
-Ensure all operators have the required licences before the machine arrives.
+Make sure whoever runs the machine can operate it safely and has what your site asks for before the machine arrives.
 
 ### 4. Arrange Spoil Removal
 
@@ -1849,7 +1845,7 @@ Delivery to Wollongong and the Illawarra is priced based on distance from BuildH
   {
     slug: "nsw-whs-excavation-compliance",
     question: "What are the NSW Work Health and Safety requirements for excavation?",
-    shortAnswer: "NSW WHS regulations require Dial Before You Dig before any excavation, trench shoring for excavations over 1.5m deep, a Safe Work Method Statement (SWMS) for high-risk work, and a High Risk Work Licence for excavators over 3 tonnes.",
+    shortAnswer: "NSW WHS regulations require Dial Before You Dig before any excavation, trench shoring for excavations over 1.5m deep, a Safe Work Method Statement (SWMS) for high-risk work, and a White Card for anyone doing construction work.",
     fullAnswer: `## NSW Work Health and Safety Requirements for Excavation
 
 Excavation is classified as high-risk construction work under the NSW Work Health and Safety Regulation 2017. Understanding your WHS obligations before hiring and operating an excavator is essential.
@@ -1874,8 +1870,8 @@ For trenches deeper than 1.5 metres, NSW WHS regulations require either:
 
 Sandy soils are particularly prone to trench collapse — shoring is strongly recommended for sandy soil trenches over 1.2m deep.
 
-**4. High Risk Work Licence**
-Operating an excavator of 3 tonnes or more requires a High Risk Work Licence (HRWL) with an Excavator (EX) endorsement, issued by SafeWork NSW. Excavators under 3 tonnes (BuildHire's 0.8T, 1T, and 1.7T) do not require a licence.
+**4. Operator Skills and White Card**
+No licence is needed to operate an excavator in NSW, whatever its size. None of the SafeWork NSW high risk work licence classes covers excavators. The person running the machine must be trained and able to operate it safely, and anyone doing construction work needs a White Card. Many commercial sites also ask for an excavator ticket or verification of competency. If you plan to lift loads with an excavator, check with SafeWork NSW.
 
 **5. Exclusion Zones**
 No person should be within 5 metres of an operating excavator unless they are directly involved in the work and are protected by appropriate controls.
@@ -1887,9 +1883,9 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
 
 - SafeWork NSW: safework.nsw.gov.au
 - Dial Before You Dig: dialbeforeyoudig.com.au or 1100
-- High Risk Work Licence applications: safework.nsw.gov.au/licences-and-registrations`,
+- White Card and licence information: safework.nsw.gov.au/licences-and-registrations`,
     relatedQuestions: [
-      { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. Excavators under 3 tonnes do not require a licence in NSW. BuildHire's 0.8T, 1T, and 1.7T mini excavators can be operated without a High Risk Work Licence." },
+      { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate an excavator in NSW, including BuildHire's 0.8T, 1T, and 1.7T mini excavators. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "When is trench shoring required in NSW?", a: "Trench shoring is required for excavations deeper than 1.5 metres under NSW WHS regulations. For sandy soil, shoring is recommended for trenches over 1.2m deep." },
       { q: "What is a Safe Work Method Statement (SWMS) and when do I need one?", a: "A SWMS is a document that identifies hazards, assesses risks, and specifies control measures for high-risk construction work. It is required for excavations deeper than 1.5m in NSW." }
     ],
@@ -1898,12 +1894,12 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
   {
     slug: "owner-builder-excavator-hire-nsw",
     question: "Can an owner builder hire an excavator in NSW?",
-    shortAnswer: "Yes. Owner builders in NSW can hire excavators on a dry hire basis. Excavators under 3 tonnes don't require a licence. For machines 3T and above, you need a High Risk Work Licence (HRWL) with an Excavator (EX) endorsement.",
-    fullAnswer: `## Owner Builder Excavator Hire in NSW\n\nOwner builders are one of BuildHire's most important customer groups. Taking on your own construction project is a significant undertaking, and hiring the right equipment at the right time is critical to keeping your project on schedule and within budget.\n\n### What Is an Owner Builder in NSW?\n\nAn owner builder is a person who builds or renovates their own home without engaging a licensed builder as the principal contractor. In NSW, owner builder permits are issued by NSW Fair Trading for projects over $10,000 in value. The owner builder takes on the legal responsibilities of a licensed builder for the project.\n\n### Can Owner Builders Hire Excavators?\n\nYes. Owner builders can hire excavators from BuildHire on a dry hire basis — the same as any other hirer. There are no restrictions on owner builders hiring construction equipment.\n\n**Licence requirements:**\n- Excavators under 3 tonnes (0.8T, 1T, 1.7T): No licence required\n- Excavators 3 tonnes and above (3.5T, 5.5T): High Risk Work Licence (HRWL) with Excavator (EX) endorsement required\n\n### Owner Builder Insurance Requirements\n\nNSW Fair Trading requires owner builders to hold owner builder insurance (also called home warranty insurance) for projects over $20,000. This insurance covers subsequent owners of the property for defects in the work.\n\nFor equipment hire, owner builders should also hold public liability insurance covering the use of hired plant on their site. Check your owner builder insurance policy to confirm it covers hired plant — some policies require a specific endorsement.\n\n### Common Owner Builder Excavation Tasks\n\nBuildHire's owner builder customers commonly hire excavators for:\n\n**Foundation excavation:** Strip footings, pad footings, and raft slab preparation for new builds and extensions.\n\n**Service trenching:** Water, sewer, stormwater, electrical, gas, and NBN trenches.\n\n**Site preparation:** Clearing, topsoil stripping, and rough grading before construction begins.\n\n**Drainage:** Stormwater systems, ag-pipe, and surface drainage.\n\n**Landscaping:** Retaining walls, level changes, and garden preparation after construction.\n\n### Owner Builder Project Planning Tips\n\n**Sequence your excavation work:** Plan all excavation tasks before hiring the machine. Combining foundation excavation, service trenching, and drainage installation into a single hire period is significantly more cost-effective than multiple separate hires.\n\n**Book in advance:** Owner builder projects often have tight timelines. Book your excavator 1–2 weeks in advance to secure your preferred machine and delivery date.\n\n**Have your plans approved first:** Ensure your building plans and development consent are in place before starting excavation. Excavating without approval can result in stop-work orders and costly remediation.\n\nCall BuildHire on 1300 157 882 or visit buildhire.com.au to discuss your owner builder project.`,
+    shortAnswer: "Yes. Owner builders in NSW can hire excavators on a dry hire basis. No licence is needed to operate any excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card.",
+    fullAnswer: `## Owner Builder Excavator Hire in NSW\n\nOwner builders are one of BuildHire's most important customer groups. Taking on your own construction project is a significant undertaking, and hiring the right equipment at the right time is critical to keeping your project on schedule and within budget.\n\n### What Is an Owner Builder in NSW?\n\nAn owner builder is a person who builds or renovates their own home without engaging a licensed builder as the principal contractor. In NSW, owner builder permits are issued by NSW Fair Trading for projects over $10,000 in value. The owner builder takes on the legal responsibilities of a licensed builder for the project.\n\n### Can Owner Builders Hire Excavators?\n\nYes. Owner builders can hire excavators from BuildHire on a dry hire basis, the same as any other hirer. There are no restrictions on owner builders hiring construction equipment.\n\n**Licence requirements:**\n- All BuildHire excavators (0.8T, 1T, 1.7T, 3.5T, 5.5T): No licence needed in NSW\n- You must be able to run the machine safely, and on a construction site you need a White Card\n\n### Owner Builder Insurance Requirements\n\nNSW Fair Trading requires owner builders to hold owner builder insurance (also called home warranty insurance) for projects over $20,000. This insurance covers subsequent owners of the property for defects in the work.\n\nFor equipment hire, owner builders should also hold public liability insurance covering the use of hired plant on their site. Check your owner builder insurance policy to confirm it covers hired plant. Some policies require a specific endorsement.\n\n### Common Owner Builder Excavation Tasks\n\nBuildHire's owner builder customers commonly hire excavators for:\n\n**Foundation excavation:** Strip footings, pad footings, and raft slab preparation for new builds and extensions.\n\n**Service trenching:** Water, sewer, stormwater, electrical, gas, and NBN trenches.\n\n**Site preparation:** Clearing, topsoil stripping, and rough grading before construction begins.\n\n**Drainage:** Stormwater systems, ag-pipe, and surface drainage.\n\n**Landscaping:** Retaining walls, level changes, and garden preparation after construction.\n\n### Owner Builder Project Planning Tips\n\n**Sequence your excavation work:** Plan all excavation tasks before hiring the machine. Combining foundation excavation, service trenching, and drainage installation into a single hire period is significantly more cost-effective than multiple separate hires.\n\n**Book in advance:** Owner builder projects often have tight timelines. Book your excavator 1–2 weeks in advance to secure your preferred machine and delivery date.\n\n**Have your plans approved first:** Ensure your building plans and development consent are in place before starting excavation. Excavating without approval can result in stop-work orders and costly remediation.\n\nCall BuildHire on 1300 157 882 or visit buildhire.com.au to discuss your owner builder project.`,
     relatedQuestions: [
-      { q: "Does an owner builder need a licence to operate a mini excavator in NSW?", a: "No licence is required for excavators under 3 tonnes. For the 3.5T and 5.5T, a High Risk Work Licence (HRWL) with an Excavator (EX) endorsement is required." },
+      { q: "Does an owner builder need a licence to operate a mini excavator in NSW?", a: "No. No licence is needed to operate any excavator in NSW, including the 3.5T and 5.5T. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "Does owner builder insurance cover hired excavators?", a: "Check your owner builder insurance policy. Some policies require a specific endorsement to cover hired plant. Contact your insurer before hiring." },
-      { q: "What excavator tasks can an owner builder do themselves in NSW?", a: "Owner builders can operate mini excavators (under 3T) without a licence for foundation excavation, service trenching, drainage, and site preparation." }
+      { q: "What excavator tasks can an owner builder do themselves in NSW?", a: "Owner builders can operate mini excavators without a licence for foundation excavation, service trenching, drainage, and site preparation." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
@@ -2033,10 +2029,10 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     slug: "site-manager-excavator-hire",
     question: "What do site managers need to know about hiring an excavator?",
     category: "Persona",
-    shortAnswer: "Site managers hiring excavators need to confirm: machine size for the task, site access for delivery, operator licensing requirements, and insurance coverage before the hire starts.",
-    fullAnswer: `## Excavator Hire Guide for Site Managers\n\nAs a site manager, getting excavator hire right means zero downtime, no compliance issues, and a machine that fits the task. Here's what to confirm before booking.\n\n### 1. Machine Size\n\nMatch the machine to the task:\n- **0.8T to 1.7T:** residential, tight access, landscaping\n- **3.5T:** light civil, trenching, residential subdivision\n- **5.5T and 14.5T:** medium civil and bulk earthworks\n\n### 2. Site Access for Delivery\n\nConfirm the delivery truck can access your site:\n- Minimum 2.5m wide access path\n- Minimum 4m overhead clearance\n- Level or gently sloping unloading surface\n\n### 3. Operator Licensing\n\nIn NSW, no licence is required for excavators under 3T. For 3T and above, operators must hold a High Risk Work Licence (HRWL). Dogging/Rigging is not required, but the plant operator licence (CV) is.\n\n### 4. Insurance\n\nBuildHire's machines are covered by our own fleet insurance. You are responsible for any damage caused by misuse or negligent operation. We recommend confirming your site's public liability insurance covers hired plant.\n\nCall 1300 157 882 or book online at buildhire.com.au.`,
+    shortAnswer: "Site managers hiring excavators need to confirm: machine size for the task, site access for delivery, what the operator needs (a White Card on construction sites, plus any ticket the site asks for), and insurance coverage before the hire starts.",
+    fullAnswer: `## Excavator Hire Guide for Site Managers\n\nAs a site manager, getting excavator hire right means zero downtime, no compliance issues, and a machine that fits the task. Here's what to confirm before booking.\n\n### 1. Machine Size\n\nMatch the machine to the task:\n- **0.8T to 1.7T:** residential, tight access, landscaping\n- **3.5T:** light civil, trenching, residential subdivision\n- **5.5T and 14.5T:** medium civil and bulk earthworks\n\n### 2. Site Access for Delivery\n\nConfirm the delivery truck can access your site:\n- Minimum 2.5m wide access path\n- Minimum 4m overhead clearance\n- Level or gently sloping unloading surface\n\n### 3. Operator Requirements\n\nIn NSW, no licence is needed to operate an excavator of any size. Operators must be able to run the machine safely and need a White Card for construction work. Many head contractors ask for an excavator ticket or verification of competency as a site rule. If you plan to lift loads with an excavator, check with SafeWork NSW.\n\n### 4. Insurance\n\nBuildHire's machines are covered by our own fleet insurance. You are responsible for any damage caused by misuse or negligent operation. We recommend confirming your site's public liability insurance covers hired plant.\n\nCall 1300 157 882 or book online at buildhire.com.au.`,
     relatedQuestions: [
-      { q: "Do operators need a licence to use a BuildHire excavator?", a: "No licence required for machines under 3T. For 3.5T and above, operators must hold a NSW High Risk Work Licence (plant operator — CV)." },
+      { q: "Do operators need a licence to use a BuildHire excavator?", a: "No. No licence is needed in NSW to operate any excavator BuildHire hires out. Operators must be able to run the machine safely and need a White Card on a construction site. Your site may ask for an excavator ticket or verification of competency." },
       { q: "What insurance do I need for a hired excavator on a construction site?", a: "BuildHire's machines are covered by our fleet insurance. Confirm your site's public liability insurance covers hired plant." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -2049,7 +2045,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     fullAnswer: `## Equipment Hire Guide for Owner-Builders in NSW\n\nAs an owner-builder, you're managing your own build, which means sourcing your own plant and equipment. Here's what most owner-builders hire at each stage.\n\n### Site Preparation\n\n- **Mini Excavator (1.7T):** strip topsoil, excavate footings, dig drainage\n\n### Slab and Footings\n\n- **Mini Excavator:** trench footings, excavate for slab\n- **Mini Dumper:** move concrete, gravel, and sand\n\n### Landscaping and Finishing\n\n- **Mini Excavator:** retaining walls, garden beds, drainage\n- **Mini Dumper:** move soil, mulch, and gravel\n\n### Booking Tips\n\n- Book at least 48 hours in advance for guaranteed next-day delivery\n- Confirm site access before booking (2.5m wide, 4m overhead clearance)\n- Check your owner-builder permit covers the scope of work\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "What size excavator do I need as an owner-builder?", a: "A 1.7T mini excavator suits most owner-builder jobs — footings, drainage, landscaping. Upgrade to 3.5T for larger excavations." },
-      { q: "Can an owner-builder operate a hired excavator without a licence?", a: "Yes. No licence is required for excavators under 3T in NSW. For 3.5T and above, a High Risk Work Licence is required." }
+      { q: "Can an owner-builder operate a hired excavator without a licence?", a: "Yes. No licence is needed to operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
@@ -2061,7 +2057,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     fullAnswer: `## Excavator Hire for Landscapers\n\nLandscapers are one of BuildHire's most frequent customer types. Here's what works best for residential landscaping jobs.\n\n### Best Machine for Landscaping\n\nThe **1.7T Mini Excavator** is the landscaper's workhorse:\n- Fits through a standard 900mm side gate (with bucket removed)\n- Handles digging, grading, and backfilling\n- No licence required in NSW\n- From $205/day, with delivery and collection quoted for your site\n\n### Common Landscaping Tasks\n\n- Retaining wall footings\n- Garden bed excavation\n- Drainage trenching\n- Pool surrounds and water features\n- Soil removal and levelling\n\n### Tips for Landscapers\n\n- Book the machine for the full job duration — day rates are cheaper than half-day rates\n- Confirm gate width before booking (minimum 900mm for a 1.7T with bucket removed)\n- Add a mini dumper if you need to move material around a tight backyard\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "Will a 1.7T mini excavator fit through a side gate?", a: "Yes — with the bucket removed, a 1.7T mini excavator fits through a standard 900mm side gate." },
-      { q: "Do landscapers need a licence to operate a mini excavator?", a: "No licence is required for excavators under 3T in NSW." }
+      { q: "Do landscapers need a licence to operate a mini excavator?", a: "No. No licence is needed to operate an excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
@@ -2070,9 +2066,9 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     question: "What should a civil engineer consider when hiring an excavator?",
     category: "Persona",
     shortAnswer: "Civil engineers should consider: machine size relative to excavation depth and volume, ground conditions, site access constraints, and NSW WHS compliance requirements before hiring.",
-    fullAnswer: `## Excavator Hire Considerations for Civil Engineers\n\nCivil engineers specifying plant hire for projects need to consider several factors beyond just machine size.\n\n### Machine Selection\n\n- **Excavation depth** — our 0.8T to 1.7T minis dig to about 1.46m to 2.21m, the 3.5T and 5.5T to 3.25m and 3.9m, and the 14.5T to about 5.5m\n- **Bucket capacity** — match to soil type and cycle time requirements\n- **Attachments** — hydraulic breaker, auger, compactor plate\n- **Tail swing** — zero tail swing machines for confined urban sites\n\n### Ground Conditions\n\n- Confirm bearing capacity for machine weight\n- Rock or hard fill may require a hydraulic breaker attachment\n- High water table — confirm pump availability\n\n### NSW WHS Compliance\n\n- Excavations over 1.5m require a Safe Work Method Statement (SWMS)\n- Excavations over 4m require an engineer-certified shoring design\n- Operators of 3.5T+ machines require a High Risk Work Licence\n\n### Delivery and Access\n\n- Confirm low-loader access to site (2.5m wide, 4m overhead clearance)\n- For remote or difficult access sites, call 1300 157 882 to discuss options\n\nCall 1300 157 882 for civil project pricing and availability.`,
+    fullAnswer: `## Excavator Hire Considerations for Civil Engineers\n\nCivil engineers specifying plant hire for projects need to consider several factors beyond just machine size.\n\n### Machine Selection\n\n- **Excavation depth:** our 0.8T to 1.7T minis dig to about 1.46m to 2.21m, the 3.5T and 5.5T to 3.25m and 3.9m, and the 14.5T to about 5.5m\n- **Bucket capacity:** match to soil type and cycle time requirements\n- **Attachments:** hydraulic breaker, auger, compactor plate\n- **Tail swing:** zero tail swing machines for confined urban sites\n\n### Ground Conditions\n\n- Confirm bearing capacity for machine weight\n- Rock or hard fill may require a hydraulic breaker attachment\n- High water table: confirm pump availability\n\n### NSW WHS Compliance\n\n- Excavations over 1.5m require a Safe Work Method Statement (SWMS)\n- Excavations over 4m require an engineer-certified shoring design\n- Operators need a White Card, and many sites ask for an excavator ticket or verification of competency (no NSW licence applies to excavators)\n\n### Delivery and Access\n\n- Confirm low-loader access to site (2.5m wide, 4m overhead clearance)\n- For remote or difficult access sites, call 1300 157 882 to discuss options\n\nCall 1300 157 882 for civil project pricing and availability.`,
     relatedQuestions: [
-      { q: "What are the NSW WHS requirements for excavations?", a: "Excavations over 1.5m require a SWMS. Over 4m require engineer-certified shoring. Operators of 3.5T+ machines need a High Risk Work Licence." },
+      { q: "What are the NSW WHS requirements for excavations?", a: "Excavations over 1.5m require a SWMS. Over 4m require engineer-certified shoring. Operators need a White Card; no NSW licence applies to excavators." },
       { q: "Can BuildHire supply a hydraulic breaker attachment?", a: "Yes. Hydraulic breaker attachments are available for the 3.5T and larger machines. Call 1300 157 882 to confirm availability." }
     ],
     schema: { type: "FAQPage", speakable: true }

@@ -45,7 +45,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     faqs: [
       { q: "Do you deliver excavators to all Sydney suburbs?", a: "Yes — BuildHire delivers to all Sydney metro suburbs, from the CBD and inner suburbs to Western Sydney, the Northern Beaches, Sutherland Shire, and beyond. Book by 12pm for guaranteed next-day delivery." },
       { q: "What is the minimum hire period for excavator hire in Sydney?", a: "Our minimum hire period is one day. We also offer weekly rates that cost less per day for longer projects across Sydney." },
-      { q: "Do I need a licence to operate a mini excavator in Sydney?", a: "No licence is required to operate excavators under 10 tonnes in NSW. Our team provides a full machine induction on delivery so you're confident and safe from the first dig." }
+      { q: "Do I need a licence to operate a mini excavator in Sydney?", a: "No licence is needed to operate an excavator in NSW. On a construction site you need a White Card. Our team provides a full machine induction on delivery so you're confident and safe from the first dig." }
     ],
     nearbyAreas: ["Parramatta", "Inner West", "Eastern Suburbs", "North Sydney", "Sutherland"],
     nearbyAreaSlugs: ["parramatta", "inner-west", "eastern-suburbs", "north-sydney", "sutherland"],
