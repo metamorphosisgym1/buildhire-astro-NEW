@@ -164,7 +164,7 @@ export const faqs: FAQ[] = [
   {
     slug: "what-is-dry-hire",
     question: "What is dry hire?",
-    answer: "Dry hire means hiring equipment without an operator — you operate the machine yourself. BuildHire is a dry hire specialist, meaning all machines are hired without an operator included. This is the most cost-effective option for experienced operators and owner-builders. If you need an operator, you will need to source one separately.",
+    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $200 a day in Sydney. It costs less than hiring with an operator. Book before 12pm for guaranteed next-day delivery. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
     category: "Dry Hire vs Wet Hire"
   },
   {
