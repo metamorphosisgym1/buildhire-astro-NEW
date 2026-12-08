@@ -32,7 +32,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     state: "NSW",
     suburbs: ["CBD", "Surry Hills", "Newtown", "Redfern", "Alexandria", "Zetland", "Waterloo", "Pyrmont"],
     intro: "BuildHire is a Sydney dry hire excavator company, delivering late-model Yanmar and Case machines across the Sydney metro area from our Arncliffe yard.",
-    bodyParagraph1: "Sydney's construction and landscaping market moves fast. Whether you're a pool builder in the Eastern Suburbs, a plumber running drainage in the Inner West, or a builder pouring footings in the CBD fringe, downtime from unreliable equipment hire is not an option. BuildHire was built specifically for Sydney's pace — we own our fleet outright, maintain every machine in-house, and guarantee next-day delivery to any Sydney suburb when you book by 12pm.",
+    bodyParagraph1: "Sydney's construction and landscaping market moves fast. Whether you're a pool builder in the Eastern Suburbs, a plumber running drainage in the Inner West, or a builder pouring footings in the CBD fringe, downtime from unreliable equipment hire is not an option. Book a 1.7T, 3.5T or 5.5T before 12pm and we guarantee next-day delivery to any Sydney suburb.",
     bodyParagraph2: "Our Sydney fleet covers every scale of project. The 0.8T and 1T mini excavators are ideal for tight access: narrow side gates, established gardens and inner-city backyards where a full-size machine simply won't fit. The 3.5T and 5.5T excavators handle the heavier work: pool excavations, retaining walls, drainage trenches, and site clearing. For major civil and commercial projects, our 14.5T Case excavator delivers the power and precision that large-scale Sydney builds demand.",
     caseStudy: {
       client: "FW Building",
@@ -43,7 +43,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     },
     bodyParagraph3: "Daily rates are shown online, incl GST, and delivery and collection are quoted for your site. Our online booking tool shows the hire price straight away, and our team takes same-day enquiries on 1300 157 882.",
     faqs: [
-      { q: "Do you deliver excavators to all Sydney suburbs?", a: "Yes — BuildHire delivers to all Sydney metro suburbs, from the CBD and inner suburbs to Western Sydney, the Northern Beaches, Sutherland Shire, and beyond. Book by 12pm for guaranteed next-day delivery." },
+      { q: "Do you deliver excavators to all Sydney suburbs?", a: "Yes. BuildHire delivers to all Sydney metro suburbs, from the CBD and inner suburbs to Western Sydney, the Northern Beaches and Sutherland Shire. Book a 1.7T, 3.5T or 5.5T by 12pm for guaranteed next-day delivery." },
       { q: "What is the minimum hire period for excavator hire in Sydney?", a: "Our minimum hire period is one day. We also offer weekly rates that cost less per day for longer projects across Sydney." },
       { q: "Do I need a licence to operate a mini excavator in Sydney?", a: "No licence is needed to operate an excavator in NSW. On a construction site you need a White Card. Our team provides a full machine induction on delivery so you're confident and safe from the first dig." }
     ],
@@ -67,11 +67,11 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Completed fencing installations across Parramatta and surrounding suburbs on schedule, with consistent machine performance across all sites.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent — exactly what we need when we're running multiple jobs across Western Sydney."
     },
-    bodyParagraph3: "BuildHire's delivery zone covers all of Parramatta LGA and the broader Western Sydney region including Granville, Merrylands, Wentworthville, Auburn, and Woodville. Book online for an instant price, or call our team for a same-day quote. With next-day delivery guaranteed when you book by 12pm, BuildHire keeps your Parramatta project moving without delays.",
+    bodyParagraph3: "BuildHire's delivery zone covers all of Parramatta LGA and the broader Western Sydney region including Granville, Merrylands, Wentworthville, Auburn, and Woodville. Book online for an instant price, or call our team for a same-day quote. Book a 1.7T, 3.5T or 5.5T before 12pm and next-day delivery is guaranteed.",
     faqs: [
-      { q: "Do you deliver excavators to Parramatta and Western Sydney?", a: "Yes — BuildHire delivers to all Parramatta suburbs and the wider Western Sydney region including Granville, Merrylands, Wentworthville, Auburn, and Woodville. Next-day delivery is guaranteed when you book by 12pm." },
+      { q: "Do you deliver excavators to Parramatta and Western Sydney?", a: "Yes — BuildHire delivers to all Parramatta suburbs and the wider Western Sydney region including Granville, Merrylands, Wentworthville, Auburn, and Woodville. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm." },
       { q: "What excavator sizes are available for hire in Parramatta?", a: "We offer excavators from 0.8T to 14.5T in Parramatta. The 1T and 1.7T mini excavators are popular for residential work, while the 3.5T to 5.5T range suits pool builds and drainage. Our 14.5T machine handles large commercial and civil projects." },
-      { q: "How quickly can BuildHire deliver to Parramatta?", a: "Book by 12pm and your machine will be on site the next business day. For urgent requirements, call our team on 1300 157 882 and we'll do our best to accommodate same-day delivery." }
+      { q: "How quickly can BuildHire deliver to Parramatta?", a: "Book a 1.7T, 3.5T or 5.5T by 12pm and it is on site the next day, guaranteed. For anything urgent, call 1300 157 882." }
     ],
     nearbyAreas: ["Blacktown", "Merrylands", "Granville", "Auburn", "Seven Hills"],
     nearbyAreaSlugs: ["blacktown", "merrylands", "granville", "auburn", "seven-hills"],
@@ -93,7 +93,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Delivered machines to multiple Penrith-area sites simultaneously, keeping the development programme on schedule across all lots.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time — that reliability is everything when you're running a development programme."
     },
-    bodyParagraph3: "BuildHire delivers to all Penrith suburbs including Kingswood, St Marys, Werrington, Emu Plains, Glenmore Park, and Jamisontown. Our online booking gives you an instant price in under 60 seconds — no waiting for a callback, no hidden fees. For Penrith operators who need equipment hire that keeps pace with Western Sydney's growth, BuildHire is the call to make.",
+    bodyParagraph3: "BuildHire delivers to all Penrith suburbs including Kingswood, St Marys, Werrington, Emu Plains, Glenmore Park, and Jamisontown. Our online booking gives you an instant price in under 60 seconds. For Penrith operators who need equipment hire that keeps pace with Western Sydney's growth, BuildHire is the call to make.",
     faqs: [
       { q: "Do you deliver excavators to Penrith and the Blue Mountains?", a: "Yes — BuildHire delivers to Penrith and all surrounding suburbs including Kingswood, St Marys, Emu Plains, and Glenmore Park. We also service the Blue Mountains and Hawkesbury regions." },
       { q: "What is the best excavator size for residential work in Penrith?", a: "For most Penrith residential projects — pools, retaining walls, drainage, footings — the 3.5T or 5.5T Yanmar excavator is the ideal choice. For tight access, the 1T or 1.7T mini excavator is the right fit." },
@@ -119,7 +119,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Liverpool-area projects completed on schedule with consistent machine performance and reliable delivery.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "Booking excavator hire in Liverpool is straightforward with BuildHire. Get an instant online price in under 60 seconds, book your dates, and your machine will be on site the next business day when you book by 12pm. Our team is also on 1300 157 882 for same-day enquiries and urgent requirements. No hidden fees, no fuel surcharges, no surprises.",
+    bodyParagraph3: "Booking excavator hire in Liverpool is straightforward with BuildHire. Get an instant online price in under 60 seconds, book your dates, and a 1.7T, 3.5T or 5.5T booked by 12pm is on site the next day, guaranteed. Our team is also on 1300 157 882 for same-day enquiries and urgent requirements.",
     faqs: [
       { q: "Do you deliver excavators to Liverpool and South Western Sydney?", a: "Yes — BuildHire delivers to Liverpool and all surrounding suburbs including Moorebank, Casula, Prestons, Fairfield, Cabramatta, and Warwick Farm." },
       { q: "What excavator sizes are best for Liverpool residential projects?", a: "The 3.5T Yanmar is the most popular choice for Liverpool residential work — pool excavations, retaining walls, drainage. For tight access, the 1T or 1.7T mini excavator is ideal." },
@@ -145,7 +145,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Campbelltown-area fencing installations completed efficiently with reliable machine performance throughout.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to all Campbelltown suburbs and the broader Macarthur region including Picton, Appin, Camden, and Narellan. Book online for an instant price or call our team for a same-day quote. With next-day delivery guaranteed when you book by 12pm, BuildHire keeps your Campbelltown project on schedule.",
+    bodyParagraph3: "BuildHire delivers to all Campbelltown suburbs and the broader Macarthur region including Picton, Appin, Camden, and Narellan. Book online for an instant price or call our team for a same-day quote. Book a 1.7T, 3.5T or 5.5T before 12pm and next-day delivery is guaranteed.",
     faqs: [
       { q: "Do you deliver excavators to Campbelltown and the Macarthur region?", a: "Yes — BuildHire delivers to Campbelltown and all surrounding areas including Minto, Ingleburn, Macquarie Fields, Oran Park, Gregory Hills, Camden, and Narellan." },
       { q: "What excavator is best for the clay and shale soils around Campbelltown?", a: "The 3.5T Yanmar ViO35 and 5.5T Yanmar ViO55 are the best choices for Campbelltown's soil conditions — both have the bucket force and torque to handle heavy clay and shale efficiently." },
@@ -161,7 +161,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "Western Sydney",
     state: "NSW",
     suburbs: ["Blacktown", "Seven Hills", "Kings Langley", "Quakers Hill", "Stanhope Gardens", "Marayong", "Lalor Park", "Kings Park"],
-    intro: "BuildHire delivers excavators and construction equipment to Blacktown and the greater Western Sydney region — owned fleet, next-day delivery, and no hidden fees.",
+    intro: "BuildHire delivers excavators and construction equipment to Blacktown and the greater Western Sydney region — owned fleet, next-day delivery.",
     bodyParagraph1: "Blacktown is one of the most active construction markets in NSW. The LGA spans from the established suburbs of Seven Hills and Kings Langley through to the rapidly developing precincts of Stanhope Gardens, Quakers Hill, and the North West Growth Area. BuildHire has been the dry hire partner of choice for Blacktown builders, landscapers, pool contractors, and civil operators who need equipment that shows up on time and performs without fail.",
     bodyParagraph2: "The diversity of project types across Blacktown LGA means our full fleet gets used here regularly. Compact 1T and 1.7T mini excavators handle the residential landscaping and pool work common in established Blacktown suburbs. The 3.5T and 5.5T Yanmar machines are the backbone of the residential construction trade: footings, drainage, retaining walls and site clearing. For the large-scale civil and infrastructure projects across the North West Growth Area, our 14.5T Case excavator delivers the capacity and reliability that major projects demand.",
     caseStudy: {
@@ -171,7 +171,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Delivered machines to multiple Blacktown-area sites on schedule, supporting a residential subdivision programme across several stages.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to all Blacktown suburbs including Seven Hills, Kings Langley, Quakers Hill, Stanhope Gardens, Marayong, Lalor Park, and Kings Park. Get an instant online price in under 60 seconds, or call our team for urgent requirements. Next-day delivery is guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Blacktown suburbs including Seven Hills, Kings Langley, Quakers Hill, Stanhope Gardens, Marayong, Lalor Park, and Kings Park. Get an instant online price in under 60 seconds, or call our team for urgent requirements. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Blacktown and surrounding suburbs?", a: "Yes — BuildHire delivers to all Blacktown suburbs including Seven Hills, Kings Langley, Quakers Hill, Stanhope Gardens, and Marayong. We also service the broader Hills District and North West Sydney." },
       { q: "What is the best excavator for residential work in Blacktown?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Blacktown residential projects — pools, footings, drainage, and retaining walls. For tight access, the 1T or 1.7T mini excavator is ideal." },
@@ -197,7 +197,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Pool excavation and retaining wall completed on schedule, with spoil removed efficiently using the mini dumper combination.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to all Hills District suburbs including Castle Hill, Baulkham Hills, Norwest, Bella Vista, Kellyville, Rouse Hill, Winston Hills, and Pennant Hills. Book online for an instant price or call our team. Next-day delivery is guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Hills District suburbs including Castle Hill, Baulkham Hills, Norwest, Bella Vista, Kellyville, Rouse Hill, Winston Hills, and Pennant Hills. Book online for an instant price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Castle Hill and the Hills District?", a: "Yes — BuildHire delivers to all Hills District suburbs including Castle Hill, Baulkham Hills, Norwest, Bella Vista, Kellyville, Rouse Hill, and Pennant Hills." },
       { q: "What excavator is best for pool excavation in the Hills District?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Hills District pool excavations — it has the reach and bucket capacity for most residential pools while remaining manoeuvrable on standard residential lots." },
@@ -223,7 +223,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Hornsby-area projects completed efficiently, with the compact machine navigating tight residential access across the Upper North Shore.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to all Hornsby suburbs and the broader Upper North Shore including Waitara, Normanhurst, Thornleigh, Pennant Hills, Beecroft, Cheltenham, and Asquith. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Hornsby suburbs and the broader Upper North Shore including Waitara, Normanhurst, Thornleigh, Pennant Hills, Beecroft, Cheltenham, and Asquith. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Hornsby and the Upper North Shore?", a: "Yes — BuildHire delivers to Hornsby and all Upper North Shore suburbs including Waitara, Normanhurst, Thornleigh, Pennant Hills, Beecroft, and Cheltenham." },
       { q: "What excavator is best for sandstone and steep blocks in Hornsby?", a: "The 1.7T Yanmar ViO17 and 3.5T Yanmar ViO35 are the best choices for Hornsby's sandstone and sloping block conditions — both have the precision and bucket force needed for these challenging sites." },
@@ -249,7 +249,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Pool excavation and retaining wall completed on schedule, with the machine performing consistently in the Shire's mixed soil conditions.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to all Sutherland Shire suburbs including Jannali, Loftus, Kirrawee, Gymea, Miranda, Caringbah, Cronulla, and Engadine. Book online for an instant price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Sutherland Shire suburbs including Jannali, Loftus, Kirrawee, Gymea, Miranda, Caringbah, Cronulla, and Engadine. Book online for an instant price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Sutherland Shire?", a: "Yes — BuildHire delivers to all Sutherland Shire suburbs including Sutherland, Miranda, Caringbah, Cronulla, Engadine, Kirrawee, and Gymea." },
       { q: "What excavator is best for pool excavation in the Sutherland Shire?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Sutherland Shire pool excavations — it handles the area's sandstone and clay conditions well and fits most residential lots." },
@@ -275,11 +275,11 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Basement excavation completed efficiently on a constrained Lower North Shore site, with the machine performing precisely in tight conditions.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to all Lower North Shore suburbs including Chatswood, Willoughby, Artarmon, St Leonards, Crows Nest, Lane Cove, Lindfield, and Roseville. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Lower North Shore suburbs including Chatswood, Willoughby, Artarmon, St Leonards, Crows Nest, Lane Cove, Lindfield, and Roseville. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Chatswood and the Lower North Shore?", a: "Yes — BuildHire delivers to all Lower North Shore suburbs including Chatswood, Willoughby, Artarmon, St Leonards, Crows Nest, and Lane Cove." },
       { q: "What is the best excavator for tight residential sites in Chatswood?", a: "The 0.8T and 1T mini excavators are ideal for tight Lower North Shore residential sites. For larger projects, the 1.7T (tracks pull in to about 950mm) or the 3.5T (about 1,740mm wide, so it needs a gate wider than that) provides more capacity." },
-      { q: "Do you deliver to North Sydney and Crows Nest?", a: "Yes — North Sydney, Crows Nest, St Leonards, and Artarmon are all within our Lower North Shore delivery zone. Next-day delivery guaranteed when you book by 12pm." }
+      { q: "Do you deliver to North Sydney and Crows Nest?", a: "Yes — North Sydney, Crows Nest, St Leonards, and Artarmon are all within our Lower North Shore delivery zone. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm." }
     ],
     nearbyAreas: ["North Sydney", "Lane Cove", "Mosman", "Hornsby", "Ryde"],
     nearbyAreaSlugs: ["north-sydney", "lane-cove", "mosman", "hornsby", "ryde"],
@@ -301,7 +301,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple St George area fencing installations completed efficiently, with the compact machine navigating tight residential access throughout the area.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to all St George suburbs including Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, Oatley, and Beverly Hills. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all St George suburbs including Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, Oatley, and Beverly Hills. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Kogarah, Hurstville, and Rockdale?", a: "Yes — BuildHire delivers to all St George suburbs including Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, and Oatley." },
       { q: "What is the best excavator for tight residential sites in the St George area?", a: "The 0.8T and 1T mini excavators are ideal for the compact residential lots common in the St George area. For pool excavations and larger drainage work, the 1.7T or 3.5T Yanmar is the right choice." },
@@ -354,7 +354,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Northern Beaches fencing and retaining wall projects completed efficiently, with the compact machine handling coastal access conditions.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to all Northern Beaches suburbs including Manly, Fairlight, Balgowlah, Seaforth, Dee Why, Brookvale, Curl Curl, and Frenchs Forest. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Northern Beaches suburbs including Manly, Fairlight, Balgowlah, Seaforth, Dee Why, Brookvale, Curl Curl, and Frenchs Forest. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Manly and the Northern Beaches?", a: "Yes — BuildHire delivers to all Northern Beaches suburbs including Manly, Dee Why, Brookvale, Frenchs Forest, and Curl Curl." },
       { q: "What excavator handles sandy coastal soils best?", a: "The 1T and 1.7T mini excavators are ideal for sandy Northern Beaches soils — their compact size and precise controls are well-suited to coastal residential conditions." },
@@ -370,7 +370,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "Eastern Suburbs",
     state: "NSW",
     suburbs: ["Bondi", "Bondi Junction", "Bondi Beach", "Tamarama", "Bronte", "Coogee", "Randwick", "Maroubra"],
-    intro: "BuildHire delivers excavators and construction equipment to Bondi and the Eastern Suburbs — compact machines for tight urban sites, next-day delivery, and no hidden fees.",
+    intro: "BuildHire delivers excavators and construction equipment to Bondi and the Eastern Suburbs — compact machines for tight urban sites, next-day delivery.",
     bodyParagraph1: "The Eastern Suburbs are among Sydney's most densely developed residential areas, with compact lots, narrow streets, and established gardens creating unique challenges for excavation work. BuildHire's compact fleet — particularly the 0.8T and 1T mini excavators — is purpose-built for Eastern Suburbs residential projects where access is tight and precision is essential. From pool builds in Bondi to drainage upgrades in Coogee and retaining walls in Randwick, we deliver the right machine for the job.",
     bodyParagraph2: "Eastern Suburbs projects often require the smallest possible machine footprint. Our 0.8T Yanmar SV08 is the go-to choice for the tightest Eastern Suburbs sites — it fits through a standard 900mm gate and can work in backyards where no other machine can operate. For slightly larger projects, the 1T Kubota U10-5 provides additional capacity while still fitting through most residential access points. Our mini dumpers are also popular in the Eastern Suburbs for spoil removal where truck access is impossible.",
     caseStudy: {
@@ -380,7 +380,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Pool excavation completed on a constrained Eastern Suburbs site, with spoil removed efficiently using the mini dumper combination.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to all Eastern Suburbs including Bondi, Bondi Junction, Tamarama, Bronte, Coogee, Randwick, and Maroubra. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Eastern Suburbs including Bondi, Bondi Junction, Tamarama, Bronte, Coogee, Randwick, and Maroubra. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Bondi and the Eastern Suburbs?", a: "Yes — BuildHire delivers to all Eastern Suburbs including Bondi, Coogee, Randwick, Maroubra, and Bronte." },
       { q: "What is the smallest excavator you hire in the Eastern Suburbs?", a: "Our smallest machine is the 0.8T Yanmar SV08 — it fits through a 900mm gate and can work in backyards where no other excavator can operate. It's the most popular choice for tight Eastern Suburbs sites." },
@@ -406,7 +406,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Bankstown-area fencing installations completed on schedule with consistent machine performance.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to all Bankstown suburbs including Punchbowl, Yagoona, Greenacre, Condell Park, Chester Hill, Bass Hill, and Sefton. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Bankstown suburbs including Punchbowl, Yagoona, Greenacre, Condell Park, Chester Hill, Bass Hill, and Sefton. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Bankstown and Canterbury?", a: "Yes — BuildHire delivers to all Bankstown and Canterbury suburbs including Punchbowl, Yagoona, Greenacre, Condell Park, and Chester Hill." },
       { q: "What excavator is best for residential work in Bankstown?", a: "The 1.7T Yanmar ViO17 is the most popular choice for Bankstown residential projects — compact enough for residential access, with the capacity for pool excavations and drainage work." },
@@ -432,7 +432,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Drainage and retaining wall completed on a constrained Inner West terrace site, with spoil removed efficiently using the mini dumper.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to all Inner West suburbs including Newtown, Marrickville, Leichhardt, Balmain, Rozelle, Annandale, Glebe, and Petersham. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Inner West suburbs including Newtown, Marrickville, Leichhardt, Balmain, Rozelle, Annandale, Glebe, and Petersham. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to the Inner West?", a: "Yes — BuildHire delivers to all Inner West suburbs including Newtown, Marrickville, Leichhardt, Balmain, Rozelle, and Glebe." },
       { q: "What is the best excavator for tight Inner West terrace sites?", a: "The 0.8T Yanmar SV08 is the best choice for tight Inner West terrace sites — it fits through a 900mm gate and can work in the compact backyards common across the Inner West." },
@@ -459,7 +459,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Northern Beaches pool and landscaping projects completed on schedule with consistent machine performance.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to all Northern Beaches suburbs from Manly to Palm Beach including Dee Why, Brookvale, Frenchs Forest, Narrabeen, Mona Vale, Newport, and Avalon. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Northern Beaches suburbs from Manly to Palm Beach including Dee Why, Brookvale, Frenchs Forest, Narrabeen, Mona Vale, Newport, and Avalon. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators across the Northern Beaches?", a: "Yes — BuildHire delivers to all Northern Beaches suburbs from Manly to Palm Beach including Dee Why, Brookvale, Narrabeen, Mona Vale, and Newport." },
       { q: "What excavator is best for sandy Northern Beaches soils?", a: "The 1T and 1.7T mini excavators are ideal for sandy Northern Beaches conditions — compact and precise, with the bucket force needed for coastal residential work." },
@@ -475,7 +475,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "Eastern Suburbs",
     state: "NSW",
     suburbs: ["Bondi", "Coogee", "Randwick", "Maroubra", "Kingsford", "Kensington", "Paddington", "Woollahra"],
-    intro: "BuildHire delivers compact excavators and construction equipment to the Eastern Suburbs — purpose-built for tight urban sites, next-day delivery, and no hidden fees.",
+    intro: "BuildHire delivers compact excavators and construction equipment to the Eastern Suburbs — purpose-built for tight urban sites, next-day delivery.",
     bodyParagraph1: "The Eastern Suburbs demand the most compact machines in BuildHire's fleet. Narrow lots, established gardens, and tight street access across Bondi, Coogee, Randwick, and Maroubra mean that machine selection is the difference between a project that runs smoothly and one that stalls before it starts. Our 0.8T and 1T mini excavators are purpose-built for Eastern Suburbs conditions — small enough to fit through standard residential gates, precise enough for work in established gardens, and powerful enough to handle the clay and sandstone soils common across the area.",
     bodyParagraph2: "Pool builds, drainage upgrades, and retaining walls are the most common project types in the Eastern Suburbs, and BuildHire's compact fleet handles all three. The 0.8T Yanmar SV08 is the go-to choice for the tightest sites, while the 1T Kubota U10-5 provides additional capacity for slightly larger projects. Our mini dumpers are essential for Eastern Suburbs spoil removal where truck access is blocked by parked cars and narrow streets.",
     caseStudy: {
@@ -485,7 +485,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Pool excavation completed efficiently on a constrained Eastern Suburbs site with no damage to established gardens.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to all Eastern Suburbs including Bondi, Coogee, Randwick, Maroubra, Kingsford, Kensington, Paddington, and Woollahra. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Eastern Suburbs including Bondi, Coogee, Randwick, Maroubra, Kingsford, Kensington, Paddington, and Woollahra. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to the Eastern Suburbs?", a: "Yes — BuildHire delivers to all Eastern Suburbs including Bondi, Coogee, Randwick, Maroubra, Kingsford, Paddington, and Woollahra." },
       { q: "What is the smallest excavator available for Eastern Suburbs projects?", a: "Our 0.8T Yanmar SV08 is the smallest machine in our fleet — it fits through a 900mm gate and is ideal for the tight residential sites common across the Eastern Suburbs." },
@@ -511,7 +511,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Hills District pool and retaining wall projects completed on schedule with consistent machine performance.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to all Hills District suburbs including Castle Hill, Baulkham Hills, Kellyville, Rouse Hill, Norwest, Bella Vista, Winston Hills, and Cherrybrook. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all Hills District suburbs including Castle Hill, Baulkham Hills, Kellyville, Rouse Hill, Norwest, Bella Vista, Winston Hills, and Cherrybrook. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators across the Hills District?", a: "Yes — BuildHire delivers to all Hills District suburbs including Castle Hill, Baulkham Hills, Kellyville, Rouse Hill, Norwest, and Bella Vista." },
       { q: "What excavator is best for pool excavation in the Hills District?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Hills District pool excavations — it has the reach and capacity for most residential pools on Hills District blocks." },
@@ -527,7 +527,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "Hills District",
     state: "NSW",
     suburbs: ["Baulkham Hills", "Winston Hills", "Bella Vista", "Norwest", "Crestwood", "Glenwood", "Parklea", "Stanhope Gardens"],
-    intro: "BuildHire delivers excavators and construction equipment to Baulkham Hills and the Hills District — next-day delivery, late-model machines, and no hidden fees.",
+    intro: "BuildHire delivers excavators and construction equipment to Baulkham Hills and the Hills District — next-day delivery, late-model machines.",
     bodyParagraph1: "Baulkham Hills is at the heart of the Hills District's residential construction activity. The suburb's mix of established homes on generous blocks and newer infill development creates consistent demand for excavator hire across pool builds, retaining walls, drainage, and residential construction. BuildHire delivers to Baulkham Hills and all surrounding Hills District suburbs with the same reliability and service standards we bring to every Sydney job.",
     bodyParagraph2: "For Baulkham Hills residential projects, the 3.5T Yanmar ViO35 is the most popular choice — it has the reach and bucket capacity for pool excavations and retaining walls on standard Hills District blocks. For projects with tight access or established gardens, the 1.7T Yanmar provides the precision needed. Our mini dumpers are also popular in Baulkham Hills for spoil removal on pool and landscaping projects where truck access is restricted.",
     caseStudy: {
@@ -537,7 +537,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Baulkham Hills fencing installation completed efficiently with consistent machine performance.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Baulkham Hills and all surrounding Hills District suburbs including Winston Hills, Bella Vista, Norwest, Crestwood, and Stanhope Gardens. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Baulkham Hills and all surrounding Hills District suburbs including Winston Hills, Bella Vista, Norwest, Crestwood, and Stanhope Gardens. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Baulkham Hills?", a: "Yes — BuildHire delivers to Baulkham Hills and all surrounding Hills District suburbs including Winston Hills, Bella Vista, Norwest, and Stanhope Gardens." },
       { q: "What excavator is best for residential work in Baulkham Hills?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Baulkham Hills residential projects — pool excavations, retaining walls, and drainage." },
@@ -563,7 +563,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Kellyville residential project completed on schedule with consistent machine performance.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Kellyville and all surrounding Hills District suburbs including Kellyville Ridge, Beaumont Hills, Rouse Hill, and Stanhope Gardens. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Kellyville and all surrounding Hills District suburbs including Kellyville Ridge, Beaumont Hills, Rouse Hill, and Stanhope Gardens. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Kellyville?", a: "Yes — BuildHire delivers to Kellyville and all surrounding Hills District suburbs including Kellyville Ridge, Beaumont Hills, Rouse Hill, and Stanhope Gardens." },
       { q: "What excavator is best for Kellyville residential projects?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Kellyville residential work — pool excavations, retaining walls, and drainage." },
@@ -589,7 +589,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Rouse Hill estate lots completed on schedule with consistent machine performance across all stages.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Rouse Hill and all North West Growth Area suburbs including Box Hill, Schofields, Riverstone, and Marsden Park. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Rouse Hill and all North West Growth Area suburbs including Box Hill, Schofields, Riverstone, and Marsden Park. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Rouse Hill and the North West Growth Area?", a: "Yes — BuildHire delivers to Rouse Hill, Box Hill, Schofields, Riverstone, and Marsden Park." },
       { q: "What excavator is best for new estate construction in Rouse Hill?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Rouse Hill estate construction — bulk earthworks, footing excavation, and drainage." },
@@ -615,7 +615,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Marsden Park estate development completed on schedule with machines delivered to multiple lots simultaneously.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Marsden Park and all North West Sydney growth area suburbs including Riverstone, Schofields, Box Hill, and Colebee. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Marsden Park and all North West Sydney growth area suburbs including Riverstone, Schofields, Box Hill, and Colebee. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Marsden Park?", a: "Yes — BuildHire delivers to Marsden Park and all surrounding North West Sydney suburbs including Riverstone, Schofields, and Box Hill." },
       { q: "What excavator is best for new estate construction in Marsden Park?", a: "The 5.5T Yanmar ViO55 and 14.5T Case are the most popular choices for Marsden Park estate construction, for bulk earthworks and footing excavation." },
@@ -641,7 +641,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Box Hill estate development progressed on schedule with heavy earthworks completed efficiently.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Box Hill and all surrounding North West Sydney suburbs including Rouse Hill, Marsden Park, Schofields, and Riverstone. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Box Hill and all surrounding North West Sydney suburbs including Rouse Hill, Marsden Park, Schofields, and Riverstone. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Box Hill?", a: "Yes — BuildHire delivers to Box Hill and all surrounding North West Sydney suburbs including Rouse Hill, Marsden Park, Schofields, and Riverstone." },
       { q: "What excavator is best for Box Hill estate construction?", a: "The 14.5T Case and 5.5T Yanmar are the most popular choices for Box Hill estate construction, for bulk earthworks, drainage and footing excavation." },
@@ -667,7 +667,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Schofields residential development completed on schedule with consistent machine performance.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Schofields and all surrounding North West Sydney suburbs including Riverstone, Marsden Park, Box Hill, and Quakers Hill. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Schofields and all surrounding North West Sydney suburbs including Riverstone, Marsden Park, Box Hill, and Quakers Hill. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Schofields?", a: "Yes — BuildHire delivers to Schofields and all surrounding North West Sydney suburbs including Riverstone, Marsden Park, and Box Hill." },
       { q: "What excavator is best for Schofields residential construction?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Schofields residential construction — bulk earthworks, footing excavation, and drainage." },
@@ -693,7 +693,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Riverstone estate development completed on schedule with consistent machine performance.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Riverstone and all surrounding North West Sydney suburbs including Schofields, Marsden Park, Box Hill, and Quakers Hill. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Riverstone and all surrounding North West Sydney suburbs including Schofields, Marsden Park, Box Hill, and Quakers Hill. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Riverstone?", a: "Yes — BuildHire delivers to Riverstone and all surrounding North West Sydney suburbs including Schofields, Marsden Park, and Box Hill." },
       { q: "What excavator is best for Riverstone estate construction?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Riverstone estate construction." },
@@ -719,7 +719,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Windsor acreage development completed on schedule with the machine handling the larger block conditions efficiently.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Windsor and all Hawkesbury suburbs including Windsor Downs, McGraths Hill, Pitt Town, and Wilberforce. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Windsor and all Hawkesbury suburbs including Windsor Downs, McGraths Hill, Pitt Town, and Wilberforce. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Windsor and the Hawkesbury?", a: "Yes — BuildHire delivers to Windsor and all Hawkesbury suburbs including Windsor Downs, McGraths Hill, Pitt Town, and Wilberforce." },
       { q: "What excavator is best for acreage properties in Windsor?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Windsor acreage projects — site clearing, drainage, and earthworks on larger rural blocks." },
@@ -745,7 +745,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Richmond-area fencing installations completed efficiently with consistent machine performance.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Richmond and all Hawkesbury suburbs including North Richmond, Clarendon, Kurmond, and Glossodia. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Richmond and all Hawkesbury suburbs including North Richmond, Clarendon, Kurmond, and Glossodia. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Richmond and the Hawkesbury?", a: "Yes — BuildHire delivers to Richmond and all Hawkesbury suburbs including North Richmond, Clarendon, Kurmond, and Glossodia." },
       { q: "What excavator is best for Richmond residential projects?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Richmond residential work — pool excavations, retaining walls, and drainage." },
@@ -771,7 +771,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Oran Park estate development completed on schedule with consistent machine performance.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Oran Park and all Camden corridor suburbs including Gregory Hills, Gledswood Hills, Harrington Park, Narellan, and Camden. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Oran Park and all Camden corridor suburbs including Gregory Hills, Gledswood Hills, Harrington Park, Narellan, and Camden. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Oran Park and the Camden corridor?", a: "Yes — BuildHire delivers to Oran Park, Gregory Hills, Gledswood Hills, Harrington Park, Narellan, and Camden." },
       { q: "What excavator is best for Oran Park estate construction?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Oran Park estate construction — bulk earthworks and footing excavation." },
@@ -797,7 +797,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Leppington estate development completed on schedule with consistent machine performance.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Leppington and all South West Growth Area suburbs including Austral, Edmondson Park, Denham Court, and Rossmore. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Leppington and all South West Growth Area suburbs including Austral, Edmondson Park, Denham Court, and Rossmore. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Leppington and the South West Growth Area?", a: "Yes — BuildHire delivers to Leppington, Austral, Edmondson Park, Denham Court, and the surrounding South West Growth Area suburbs." },
       { q: "What excavator is best for Leppington estate construction?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Leppington estate construction." },
@@ -823,7 +823,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Edmondson Park estate development completed on schedule.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Edmondson Park and all surrounding South Western Sydney suburbs including Leppington, Austral, Denham Court, and Bardia. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Edmondson Park and all surrounding South Western Sydney suburbs including Leppington, Austral, Denham Court, and Bardia. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Edmondson Park?", a: "Yes — BuildHire delivers to Edmondson Park and all surrounding South Western Sydney suburbs." },
       { q: "What excavator is best for Edmondson Park residential construction?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Edmondson Park estate construction." },
@@ -849,7 +849,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Gregory Hills residential project completed on schedule with consistent machine performance.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Gregory Hills and all Camden corridor suburbs including Gledswood Hills, Oran Park, Harrington Park, and Narellan. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Gregory Hills and all Camden corridor suburbs including Gledswood Hills, Oran Park, Harrington Park, and Narellan. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Gregory Hills?", a: "Yes — BuildHire delivers to Gregory Hills and all Camden corridor suburbs including Gledswood Hills, Oran Park, and Narellan." },
       { q: "What excavator is best for Gregory Hills residential projects?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Gregory Hills residential work — pool excavations, retaining walls, and drainage." },
@@ -875,7 +875,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Narellan-area fencing installations completed on schedule.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, Currans Hill, and Elderslie. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, Currans Hill, and Elderslie. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Narellan and Camden?", a: "Yes — BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, and Elderslie." },
       { q: "What excavator is best for Narellan residential projects?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Narellan residential work." },
@@ -901,7 +901,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Camden residential project completed on schedule with consistent machine performance.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Camden and all surrounding suburbs including Camden South, Elderslie, Spring Farm, Kirkham, Cobbitty, and Grasmere. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Camden and all surrounding suburbs including Camden South, Elderslie, Spring Farm, Kirkham, Cobbitty, and Grasmere. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Camden?", a: "Yes — BuildHire delivers to Camden and all surrounding suburbs including Camden South, Elderslie, Spring Farm, Cobbitty, and Grasmere." },
       { q: "What excavator is best for Camden residential projects?", a: "The 3.5T Yanmar ViO35 is the most popular choice for Camden residential work." },
@@ -917,7 +917,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "Macarthur",
     state: "NSW",
     suburbs: ["Picton", "Thirlmere", "Tahmoor", "Buxton", "Bargo", "Douglas Park", "Maldon", "Wilton"],
-    intro: "BuildHire delivers excavators and construction equipment to Picton and the Southern Highlands gateway — next-day delivery, late-model machines, and transparent pricing.",
+    intro: "BuildHire delivers excavators and construction equipment to Picton and Wollondilly Shire, with next-day delivery and prices shown online.",
     bodyParagraph1: "Picton and the surrounding Wollondilly Shire are experiencing significant growth driven by the Western Sydney Airport and the Wilton New Town development. From rural residential properties in Thirlmere and Buxton to the new Wilton estate, BuildHire delivers reliable plant hire to the Picton area with late-model machines and next-day delivery.",
     bodyParagraph2: "For Picton area projects, the 3.5T and 5.5T Yanmar excavators handle most residential and rural requirements. For the larger earthworks required in the Wilton New Town development, the 14.5T Case excavator provides the capacity needed.",
     caseStudy: {
@@ -927,7 +927,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Picton rural residential project completed on schedule.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Picton and all Wollondilly Shire suburbs including Thirlmere, Tahmoor, Buxton, Bargo, Douglas Park, and Wilton. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Picton and all Wollondilly Shire suburbs including Thirlmere, Tahmoor, Buxton, Bargo, Douglas Park, and Wilton. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Picton and Wollondilly?", a: "Yes — BuildHire delivers to Picton and all Wollondilly Shire suburbs including Thirlmere, Tahmoor, Buxton, Bargo, and Wilton." },
       { q: "What excavator is best for rural residential projects in Picton?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Picton rural residential projects — site clearing, drainage, and earthworks on larger blocks." },
@@ -953,7 +953,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Appin rural residential project completed on schedule.",
       quote: "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new, well-maintained, and always arrive on time."
     },
-    bodyParagraph3: "BuildHire delivers to Appin and all surrounding Macarthur suburbs including Wedderburn, Menangle, Wilton, and Douglas Park. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Appin and all surrounding Macarthur suburbs including Wedderburn, Menangle, Wilton, and Douglas Park. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Appin?", a: "Yes — BuildHire delivers to Appin and all surrounding Macarthur suburbs including Wedderburn, Menangle, Wilton, and Douglas Park." },
       { q: "What excavator is best for Appin rural projects?", a: "The 5.5T Yanmar ViO55 is the most popular choice for Appin rural residential projects." },
@@ -979,7 +979,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Minto-area fencing installations completed on schedule.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Minto and all surrounding South Western Sydney suburbs including Minto Heights, Ingleburn, Macquarie Fields, and Leumeah. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Minto and all surrounding South Western Sydney suburbs including Minto Heights, Ingleburn, Macquarie Fields, and Leumeah. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Minto and Ingleburn?", a: "Yes — BuildHire delivers to Minto, Ingleburn, Macquarie Fields, and all surrounding South Western Sydney suburbs." },
       { q: "What excavator is best for Minto residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for Minto residential work." },
@@ -1005,7 +1005,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Fairfield residential project completed on schedule.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Fairfield and all surrounding South Western Sydney suburbs including Cabramatta, Canley Vale, Smithfield, and Wetherill Park. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Fairfield and all surrounding South Western Sydney suburbs including Cabramatta, Canley Vale, Smithfield, and Wetherill Park. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Fairfield and Cabramatta?", a: "Yes — BuildHire delivers to Fairfield, Cabramatta, Canley Vale, Smithfield, and all surrounding South Western Sydney suburbs." },
       { q: "What excavator is best for Fairfield residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for Fairfield residential work." },
@@ -1031,7 +1031,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Cabramatta-area fencing installations completed on schedule.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Cabramatta and all surrounding South Western Sydney suburbs including Canley Vale, Canley Heights, Lansvale, Carramar, and Villawood. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Cabramatta and all surrounding South Western Sydney suburbs including Canley Vale, Canley Heights, Lansvale, Carramar, and Villawood. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Cabramatta?", a: "Yes — BuildHire delivers to Cabramatta, Canley Vale, Canley Heights, Villawood, and all surrounding South Western Sydney suburbs." },
       { q: "What excavator is best for Cabramatta residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for Cabramatta residential work." },
@@ -1048,7 +1048,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     state: "NSW",
     suburbs: ["Cronulla", "Caringbah", "Miranda", "Gymea", "Woolooware", "Burraneer", "Kurnell", "Bundeena"],
     intro: "BuildHire delivers excavators and construction equipment to Cronulla and the Sutherland Shire — next-day delivery, late-model machines, and transparent pricing.",
-    bodyParagraph1: "Cronulla and the Sutherland Shire are home to a thriving residential construction market. Pool excavations, retaining walls, and landscaping projects are a daily occurrence across Caringbah, Miranda, and Gymea. BuildHire delivers to Cronulla and all surrounding Sutherland Shire suburbs with late-model Yanmar machines and guaranteed next-day delivery when you book by 12pm.",
+    bodyParagraph1: "Cronulla and the Sutherland Shire are home to a thriving residential construction market. Pool excavations, retaining walls, and landscaping projects are a daily occurrence across Caringbah, Miranda, and Gymea. BuildHire delivers to Cronulla and all surrounding Sutherland Shire suburbs. Book a 1.7T, 3.5T or 5.5T before 12pm and next-day delivery is guaranteed.",
     bodyParagraph2: "The coastal terrain across Cronulla and the Shire often demands compact, manoeuvrable equipment. Our 0.8T and 1.7T mini excavators are ideal for tight residential access — narrow side gates, established gardens, and beachside properties where a larger machine won't fit. For pool excavations and larger earthworks, the 3.5T and 5.5T Yanmar excavators deliver the power and precision that Sutherland Shire projects demand.",
     caseStudy: {
       client: "Mac Developments",
@@ -1057,7 +1057,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Pool excavation completed on schedule with no damage to surrounding landscaping.",
       quote: "BuildHire has been fantastic for our pool builds in the Shire. The machines always arrive on time and in perfect condition — exactly what you need when you're working to a tight programme."
     },
-    bodyParagraph3: "BuildHire delivers to Cronulla and all surrounding Sutherland Shire suburbs including Caringbah, Miranda, Gymea, Woolooware, and Kurnell. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Cronulla and all surrounding Sutherland Shire suburbs including Caringbah, Miranda, Gymea, Woolooware, and Kurnell. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Cronulla and the Sutherland Shire?", a: "Yes — BuildHire delivers to Cronulla, Caringbah, Miranda, Gymea, and all surrounding Sutherland Shire suburbs." },
       { q: "What excavator is best for pool excavations in Cronulla?", a: "The 3.5T Yanmar ViO35-7 is the most popular choice for pool excavations in Cronulla and the Shire — powerful enough for the job, compact enough for residential access." },
@@ -1083,7 +1083,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple townhouse sites prepared on schedule across the Ryde area.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Ryde and all surrounding Northern Sydney suburbs including Meadowbank, West Ryde, Eastwood, Ermington, and Gladesville. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Ryde and all surrounding Northern Sydney suburbs including Meadowbank, West Ryde, Eastwood, Ermington, and Gladesville. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Ryde and Meadowbank?", a: "Yes — BuildHire delivers to Ryde, Meadowbank, West Ryde, Eastwood, Ermington, and all surrounding Northern Sydney suburbs." },
       { q: "What excavator is best for Ryde townhouse developments?", a: "The 3.5T Yanmar ViO35-7 is ideal for Ryde townhouse and dual-occupancy sites: powerful enough for footing excavation, and about 1,740mm wide, so the site needs a gate or driveway wider than that." },
@@ -1109,7 +1109,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Strathfield-area fencing installations completed on schedule.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Strathfield and all surrounding Inner West suburbs including Homebush, Homebush West, Flemington, North Strathfield, Burwood, and Croydon. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Strathfield and all surrounding Inner West suburbs including Homebush, Homebush West, Flemington, North Strathfield, Burwood, and Croydon. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Strathfield and Homebush?", a: "Yes — BuildHire delivers to Strathfield, Homebush, Burwood, Croydon, and all surrounding Inner West suburbs." },
       { q: "What excavator is best for Strathfield residential projects?", a: "The 0.8T and 1.7T mini excavators are ideal for tight Strathfield residential sites. For larger works, the 3.5T Yanmar is the most popular choice." },
@@ -1135,7 +1135,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Auburn residential project completed on schedule.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Auburn and all surrounding Western Sydney suburbs including Lidcombe, Berala, Regents Park, Birrong, and Granville. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Auburn and all surrounding Western Sydney suburbs including Lidcombe, Berala, Regents Park, Birrong, and Granville. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Auburn and Lidcombe?", a: "Yes — BuildHire delivers to Auburn, Lidcombe, Berala, Regents Park, and all surrounding Western Sydney suburbs." },
       { q: "What excavator is best for Auburn residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for Auburn residential work." },
@@ -1161,7 +1161,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Multiple Seven Hills-area fencing installations completed on schedule.",
       quote: "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and performance is always consistent."
     },
-    bodyParagraph3: "BuildHire delivers to Seven Hills and all surrounding Western Sydney suburbs including Toongabbie, Old Toongabbie, Girraween, Wentworthville, and Pendle Hill. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Seven Hills and all surrounding Western Sydney suburbs including Toongabbie, Old Toongabbie, Girraween, Wentworthville, and Pendle Hill. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Seven Hills and Toongabbie?", a: "Yes — BuildHire delivers to Seven Hills, Toongabbie, Girraween, Wentworthville, and all surrounding Western Sydney suburbs." },
       { q: "What excavator is best for Seven Hills residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for Seven Hills residential work." },
@@ -1187,7 +1187,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Merrylands residential project completed on schedule.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to Merrylands and all surrounding Western Sydney suburbs including Guildford, Guildford West, South Granville, Woodville, and Granville. Get an instant online price or call our team. Next-day delivery guaranteed when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to Merrylands and all surrounding Western Sydney suburbs including Guildford, Guildford West, South Granville, Woodville, and Granville. Get an instant online price or call our team. Next-day delivery is guaranteed on the 1.7T, 3.5T and 5.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Merrylands and Guildford?", a: "Yes — BuildHire delivers to Merrylands, Guildford, Granville, Harris Park, and all surrounding Western Sydney suburbs." },
       { q: "What excavator is best for Merrylands residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for Merrylands residential work." },
