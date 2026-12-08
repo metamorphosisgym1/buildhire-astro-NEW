@@ -39,7 +39,7 @@ export const faqs: FAQ[] = [
   {
     slug: "is-gst-included-in-buildhire-prices",
     question: "Is GST included in BuildHire's hire prices?",
-    answer: "Yes, all prices displayed on the BuildHire website and quoted over the phone are inclusive of GST. There are no hidden fees or surcharges added at checkout.",
+    answer: "Yes, all prices displayed on the BuildHire website and quoted over the phone are inclusive of GST.",
     category: "Pricing & Booking"
   },
   // Delivery & Logistics
@@ -276,9 +276,9 @@ export const faqs: FAQ[] = [
   { slug: "how-long-does-it-take-to-excavate-a-house-slab", question: "How long does it take to excavate for a house slab?", answer: "For a standard residential house slab (15m x 10m, 300mm deep), excavation typically takes 4 to 8 hours with a 3.5T excavator. Harder ground, rock, or restricted access can extend this. Having skip bins or trucks ready for continuous spoil removal significantly speeds up the process.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator"] },
 
   // Pricing
-  { slug: "is-gst-included-in-buildhire-prices", question: "Are BuildHire's prices inclusive of GST?", answer: "Yes, all BuildHire hire rates are inclusive of GST. There are no hidden charges or surprise fees. The price you see is the price you pay for the equipment hire. Delivery and collection are quoted for your site and hire dates.", category: "Pricing & Booking" },
+  { slug: "is-gst-included-in-buildhire-prices", question: "Are BuildHire's prices inclusive of GST?", answer: "Yes, all BuildHire hire rates are inclusive of GST. Delivery and collection are quoted for your site and hire dates.", category: "Pricing & Booking" },
   { slug: "what-payment-methods-does-buildhire-accept", question: "What payment methods does BuildHire accept?", answer: "BuildHire accepts payment by credit card (Visa, Mastercard), bank transfer, and EFTPOS. Payment is required at the time of booking or before delivery. For account customers with established credit terms, invoice payment is available. Contact us to discuss account terms.", category: "Pricing & Booking" },
-  { slug: "is-there-a-damage-waiver-or-insurance-required", question: "Is there a damage waiver or insurance required?", answer: "BuildHire does not charge a mandatory damage waiver. However, you are responsible for any damage to equipment during the hire period beyond normal wear and tear. We recommend ensuring your public liability insurance covers hired equipment. Contact your insurer before hiring if you are unsure.", category: "Pricing & Booking" },
+  { slug: "is-there-a-damage-waiver-or-insurance-required", question: "Is there a damage waiver or insurance required?", answer: "You are responsible for any damage to equipment during the hire period beyond normal wear and tear. We recommend ensuring your public liability insurance covers hired equipment. Contact your insurer before hiring if you are unsure.", category: "Pricing & Booking" },
 
   // Safety
   { slug: "what-safety-checks-should-i-do-before-operating-an-excavator", question: "What safety checks should I do before operating an excavator?", answer: "Before operating an excavator, complete a pre-start inspection: check engine oil, coolant, and hydraulic fluid levels; inspect tracks for damage; check all pins and buckets are secure; test all controls in a safe area before beginning work; identify all underground services (dial 1100); and ensure all bystanders are clear of the swing radius.", category: "Safety" },

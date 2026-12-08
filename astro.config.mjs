@@ -72,13 +72,16 @@ function deliveryCopyGuard() {
           // The /book/ machine pages carry the same confirmed wording (1.7T, 3.5T, 5.5T only).
           const unixPath = file.replace(/\\/g, '/');
           if (unixPath.endsWith('/hire-now/index.html') || unixPath.includes('/book/')) continue;
+          // Sydney suburb pages keep "next-day delivery": Murphy 30 Nov 2026, the guarantee is true and is not softened.
+          // Wollongong stays guarded until Will confirms the guarantee covers it (open question, Dec 2026).
+          const keepNextDay = unixPath.includes('/service-areas/') && !unixPath.includes('/service-areas/wollongong/');
           const html = await readFile(file, 'utf8');
           // Phrase swaps are safe anywhere. The sentence rewrites only run on
           // visible body text, never on <head> (titles, meta) or <script>
           // (JSON-LD), where a regex splice breaks the tag or the JSON.
           const phraseSwaps = (text) => text
             .replace(includedDeliveryPricing, 'hire pricing and delivery confirmed for the specific job')
-            .replace(/next-day delivery/gi, (m) => (m[0] === 'N' ? 'Delivery subject to availability' : 'delivery subject to availability'))
+            .replace(/next-day delivery/gi, (m) => (keepNextDay ? m : m[0] === 'N' ? 'Delivery subject to availability' : 'delivery subject to availability'))
             .replace(/for an instant price/gi, 'to start a quote request');
           const sentenceRewrites = (text) => text
             .replace(bookingDeadline, 'Share your equipment, dates and site details to confirm availability and a delivery quote.')
