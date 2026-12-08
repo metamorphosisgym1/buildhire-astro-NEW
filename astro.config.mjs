@@ -72,9 +72,9 @@ function deliveryCopyGuard() {
           // The /book/ machine pages carry the same confirmed wording (1.7T, 3.5T, 5.5T only).
           const unixPath = file.replace(/\\/g, '/');
           if (unixPath.endsWith('/hire-now/index.html') || unixPath.includes('/book/')) continue;
-          // Sydney suburb pages keep "next-day delivery": Murphy 30 Nov 2026, the guarantee is true and is not softened.
+          // The /service-areas/ hub and Sydney suburb pages keep "next-day delivery": Murphy 30 Nov 2026, the guarantee is true and is not softened.
           // Wollongong stays guarded until Will confirms the guarantee covers it (open question, Dec 2026).
-          const keepNextDay = unixPath.includes('/service-areas/') && !unixPath.includes('/service-areas/wollongong/');
+          const keepNextDay = /\/service-areas\/([^/]+\/)?index\.html$/.test(unixPath) && !unixPath.includes('/service-areas/wollongong/');
           const html = await readFile(file, 'utf8');
           // Phrase swaps are safe anywhere. The sentence rewrites only run on
           // visible body text, never on <head> (titles, meta) or <script>
