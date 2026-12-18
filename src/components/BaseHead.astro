@@ -6,6 +6,7 @@ export interface Props {
   ogImage?: string;
   noindex?: boolean;
   crumbs?: { name: string; path: string }[];
+  dateModified?: string;
 }
 
 const {
@@ -15,6 +16,7 @@ const {
   ogImage = '/og-image.png',
   noindex = false,
   crumbs,
+  dateModified,
 } = Astro.props;
 
 const rawCanonicalPath = canonicalPath ?? Astro.url.pathname;
@@ -155,7 +157,7 @@ const webPageSchema = {
   "inLanguage": "en-AU",
   "isPartOf": { "@id": "https://buildhire.com.au/#website" },
   "about": { "@id": "https://buildhire.com.au/#organization" },
-  "dateModified": "2026-07-22",
+  ...(dateModified ? { "dateModified": dateModified } : {}),
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": ["h1", "h2", ".answer-short", ".answer-full", "[data-speakable]"]

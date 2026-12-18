@@ -9,9 +9,10 @@ export interface Props {
   ogImage?: string;
   noindex?: boolean;
   crumbs?: { name: string; path: string }[];
+  dateModified?: string;
 }
 
-const { title, description, canonicalPath, ogImage, noindex, crumbs } = Astro.props;
+const { title, description, canonicalPath, ogImage, noindex, crumbs, dateModified } = Astro.props;
 ---
 
 <!doctype html>
@@ -24,6 +25,7 @@ const { title, description, canonicalPath, ogImage, noindex, crumbs } = Astro.pr
       ogImage={ogImage}
       noindex={noindex}
       crumbs={crumbs}
+      dateModified={dateModified}
     />
   </head>
   <body>
