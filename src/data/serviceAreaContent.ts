@@ -327,9 +327,9 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       outcome: "Wollongong residential project completed on schedule, with consistent machine performance in the Illawarra's varied soil conditions.",
       quote: "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always on site when they say, always in perfect condition."
     },
-    bodyParagraph3: "BuildHire delivers to all Wollongong suburbs. Contact our team to confirm delivery timelines for your site. Get an instant online price or call us for a regional quote.",
+    bodyParagraph3: "BuildHire delivers to all Wollongong suburbs. Get an instant online price or call us for a regional quote.",
     faqs: [
-      { q: "Do you deliver excavators to Wollongong and the Illawarra?", a: "Yes. BuildHire delivers to Wollongong suburbs, including Dapto. Contact our team to confirm delivery timelines." },
+      { q: "Do you deliver excavators to Wollongong and the Illawarra?", a: "Yes. BuildHire delivers to Wollongong suburbs, including Dapto. Book a 1.7T, 3.5T or 5.5T before 12pm for guaranteed next-day delivery." },
       { q: "What excavator is best for coastal Wollongong projects?", a: "The 1.7T and 3.5T Yanmar excavators are the most popular choices for coastal Wollongong residential work — both handle the sandy and clay soils common in the Illawarra well." },
       { q: "Do you deliver to Kiama and Shellharbour?", a: "Yes — Kiama and Shellharbour are within our Illawarra delivery zone. Contact our team to confirm delivery lead times for these locations." }
     ],

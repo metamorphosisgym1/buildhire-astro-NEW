@@ -73,10 +73,11 @@ function deliveryCopyGuard() {
           const unixPath = file.replace(/\\/g, '/');
           if (unixPath.endsWith('/hire-now/index.html') || unixPath.includes('/book/')) continue;
           // The /service-areas/ hub and Sydney suburb pages keep "next-day delivery": Murphy 30 Nov 2026, the guarantee is true and is not softened.
-          // Wollongong stays guarded until Will confirms the guarantee covers it (open question, Dec 2026).
+          // Wollongong keeps it too: Will confirmed 6 Dec 2026 (portal 405c4ccf), shipped 21 Dec 2026 (Q-2026-12-18-6).
           // The 0.8T, 1T, 1.7T, 3.5T and 5.5T equipment pages keep it too (CL-2026-12-15-4; 0.8T and 1T confirmed by Will 6 Dec 2026, portal 405c4ccf).
-          const keepNextDay = (/\/service-areas\/([^/]+\/)?index\.html$/.test(unixPath) && !unixPath.includes('/service-areas/wollongong/'))
-            || /\/equipment\/(08t-mini|1t-mini|17t-mini|35t|55t)-excavator-hire-sydney\/index\.html$/.test(unixPath);
+          // The mini excavator hub lists only the 0.8T, 1.7T and 3.5T, so it keeps it as well (Q-2026-12-18-7, 21 Dec 2026).
+          const keepNextDay = /\/service-areas\/([^/]+\/)?index\.html$/.test(unixPath)
+            || /\/equipment\/(08t-mini|1t-mini|17t-mini|35t|55t|mini)-excavator-hire-sydney\/index\.html$/.test(unixPath);
           const html = await readFile(file, 'utf8');
           // Phrase swaps are safe anywhere. The sentence rewrites only run on
           // visible body text, never on <head> (titles, meta) or <script>
