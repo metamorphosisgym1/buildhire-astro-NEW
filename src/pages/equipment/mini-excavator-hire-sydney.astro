@@ -220,10 +220,16 @@ const faqSchema = {
         <h2 class="text-3xl font-bold text-[var(--color-text)] mb-4 text-center">Sydney Delivery Areas</h2>
         <p class="text-center text-[var(--color-text-muted)] mb-10 max-w-2xl mx-auto">We deliver mini excavators across Greater Sydney. Delivery and collection are quoted for your site.</p>
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-          {["Sydney CBD", "Eastern Suburbs", "Inner West", "North Shore", "Northern Beaches", "Western Sydney", "Hills District", "South West Sydney", "Parramatta", "Blacktown", "Penrith", "Liverpool", "Sutherland Shire", "Cronulla", "Manly", "Chatswood"].map(area => (
-            <div class="bg-[var(--color-bg)] rounded-lg px-4 py-3 text-sm font-medium text-[var(--color-text)] text-center">
-              {area}
-            </div>
+          {[["Sydney CBD", "sydney"], ["Eastern Suburbs", "eastern-suburbs"], ["Inner West", "inner-west"], ["North Shore", ""], ["Northern Beaches", "northern-beaches"], ["Western Sydney", ""], ["Hills District", "hills-district"], ["South West Sydney", ""], ["Parramatta", "parramatta"], ["Blacktown", "blacktown"], ["Penrith", "penrith"], ["Liverpool", "liverpool"], ["Sutherland Shire", "sutherland"], ["Cronulla", "cronulla"], ["Manly", "manly"], ["Chatswood", "chatswood"]].map(([area, slug]) => (
+            slug ? (
+              <a href={`/service-areas/${slug}/`} class="block bg-[var(--color-bg)] rounded-lg px-4 py-3 text-sm font-medium text-[var(--color-text)] text-center hover:text-[var(--color-primary)] underline-offset-2 hover:underline">
+                {area}
+              </a>
+            ) : (
+              <div class="bg-[var(--color-bg)] rounded-lg px-4 py-3 text-sm font-medium text-[var(--color-text)] text-center">
+                {area}
+              </div>
+            )
           ))}
         </div>
       </div>
