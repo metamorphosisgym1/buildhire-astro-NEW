@@ -194,7 +194,7 @@ const breadcrumbSchema = {
         </h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { icon: "🚛", title: "Next-Day Delivery", desc: area.slug === 'wollongong' ? `Delivery to ${area.name} is subject to availability. Share your site and hire details for a quote.` : `Book a 1.7T, 3.5T or 5.5T before 12pm for guaranteed next-day delivery to ${area.name}.` },
+            { icon: "🚛", title: "Next-Day Delivery", desc: `Book a 1.7T, 3.5T or 5.5T before 12pm for guaranteed next-day delivery to ${area.name}.` },
             { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
             { icon: "🔧", title: "Late-Model Fleet", desc: "Low-hour Yanmar and Case machines serviced to the highest standards." },
             { icon: "📱", title: "Phone Support", desc: "Call our team on 1300 157 882 for same-day enquiries and booking changes." }
@@ -281,7 +281,7 @@ const breadcrumbSchema = {
           Ready to Book Excavator Hire in {area.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg leading-relaxed">
-          Book online in 60 seconds or call us for an instant quote. Delivery across {area.region}, subject to availability.
+          Book online in 60 seconds or call us for an instant quote. {!['appin', 'picton', 'richmond', 'windsor'].includes(area.slug) && `Book before 12pm for guaranteed next-day delivery to ${area.name}.`}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a
