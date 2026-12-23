@@ -414,7 +414,7 @@ export default function BookingCalculator() {
                     type="date"
                     value={startDate}
                     onChange={(e) => setStartDate(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors appearance-none"
+                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
                 </div>
                 <div>
@@ -424,7 +424,7 @@ export default function BookingCalculator() {
                     type="date"
                     value={endDate}
                     onChange={(e) => setEndDate(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors appearance-none"
+                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
                 </div>
               </div>
@@ -437,7 +437,7 @@ export default function BookingCalculator() {
                   value={suburb}
                   onChange={(e) => setSuburb(e.target.value)}
                   placeholder="e.g. Parramatta 2150"
-                  className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                  className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                 />
               </div>
 
@@ -448,7 +448,7 @@ export default function BookingCalculator() {
                     id="booking-job"
                     value={jobType}
                     onChange={(e) => setJobType(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors"
                   >
                     <option value="">Select a job type</option>
                     <option value="Landscaping or retaining">Landscaping or retaining</option>
@@ -465,7 +465,7 @@ export default function BookingCalculator() {
                     id="booking-access"
                     value={siteAccess}
                     onChange={(e) => setSiteAccess(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors"
                   >
                     <option value="">Select site access</option>
                     <option value="Tight or narrow access">Tight or narrow access</option>
@@ -570,7 +570,7 @@ export default function BookingCalculator() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your full name"
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                   />
                 </div>
                 <div>
@@ -586,7 +586,7 @@ export default function BookingCalculator() {
                     }}
                     aria-invalid={phoneError}
                     placeholder="e.g. 0412 345 678"
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                   />
                   {phoneError && (
                     <p role="alert" className="text-sm text-destructive mt-1">
@@ -600,7 +600,7 @@ export default function BookingCalculator() {
                     id="found-us"
                     value={foundUs}
                     onChange={(e) => setFoundUs(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors"
                   >
                     <option value="">Choose one</option>
                     <option>Google search</option>
@@ -621,7 +621,7 @@ export default function BookingCalculator() {
                       value={aiAsked}
                       onChange={(e) => setAiAsked(e.target.value)}
                       placeholder="e.g. mini excavator hire near me"
-                      className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                      className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                     />
                   </div>
                 )}

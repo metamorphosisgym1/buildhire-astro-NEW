@@ -51,12 +51,12 @@ const breadcrumbSchema = {
     <section class="bg-[hsl(var(--background))] pt-28 pb-16">
       <div class="max-w-5xl mx-auto px-6">
         <nav class="text-sm text-[hsl(var(--muted-foreground))] mb-6 flex items-center gap-2">
-          <a href="/" class="hover:text-[hsl(var(--primary))] transition-colors">Home</a>
+          <a href="/" class="hover:text-[var(--color-primary)] transition-colors">Home</a>
           <span>/</span>
           <span class="text-[hsl(var(--foreground))]">Service Areas</span>
         </nav>
 
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[hsl(var(--primary))]/10 text-[hsl(var(--primary))] text-sm font-semibold mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[hsl(var(--primary))]/20 text-[var(--color-primary)] text-sm font-semibold mb-6">
           📍 Serving Sydney Metro
         </div>
 
@@ -67,10 +67,10 @@ const breadcrumbSchema = {
           BuildHire delivers late-model Yanmar and Case excavators across Sydney. Find your area below for local pricing, availability, and next-day delivery.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="/#booking" class="bg-[hsl(var(--primary))] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
+          <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
             Get an Instant Quote →
           </a>
-          <a href="tel:1300157882" class="border-2 border-[hsl(var(--primary))] text-[hsl(var(--primary))] font-bold px-8 py-4 rounded-lg hover:bg-[hsl(var(--primary))] hover:text-white transition text-lg text-center">
+          <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg text-center">
             📞 1300 157 882
           </a>
         </div>
@@ -92,18 +92,18 @@ const breadcrumbSchema = {
                 {areas.map(area => (
                   <a
                     href={`/service-areas/${area.slug}/`}
-                    class="group bg-[hsl(var(--background))] border border-[hsl(var(--border))] rounded-xl p-5 hover:border-[hsl(var(--primary))] hover:shadow-md transition-all"
+                    class="group bg-[hsl(var(--background))] border border-[hsl(var(--border))] rounded-xl p-5 hover:border-[var(--color-primary)] hover:shadow-md transition-all"
                   >
                     <div class="flex items-start justify-between gap-2">
                       <div>
-                        <h3 class="font-bold text-[hsl(var(--foreground))] group-hover:text-[hsl(var(--primary))] transition-colors mb-1">
+                        <h3 class="font-bold text-[hsl(var(--foreground))] group-hover:text-[var(--color-primary)] transition-colors mb-1">
                           Excavator Hire {area.name}
                         </h3>
                         <p class="text-xs text-[hsl(var(--muted-foreground))]">
                           {area.suburbs.slice(0, 3).join(", ")}{area.suburbs.length > 3 ? ` + ${area.suburbs.length - 3} more` : ""}
                         </p>
                       </div>
-                      <span class="text-[hsl(var(--primary))] text-lg shrink-0 group-hover:translate-x-1 transition-transform">→</span>
+                      <span class="text-[var(--color-primary)] text-lg shrink-0 group-hover:translate-x-1 transition-transform">→</span>
                     </div>
                   </a>
                 ))}
@@ -138,7 +138,7 @@ const breadcrumbSchema = {
     </section>
 
     <!-- CTA -->
-    <section class="bg-[hsl(var(--primary))] py-16">
+    <section class="bg-[var(--color-primary)] py-16">
       <div class="max-w-3xl mx-auto px-6 text-center">
         <h2 class="text-3xl font-bold text-white mb-4 tracking-tight">
           Can't Find Your Area?
@@ -147,10 +147,10 @@ const breadcrumbSchema = {
           Outside Sydney metro? Call us and we'll confirm availability for your location.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/#booking" class="bg-white text-[hsl(var(--primary))] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">
+          <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">
             Book Online Now →
           </a>
-          <a href="tel:1300157882" class="border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-[hsl(var(--primary))] transition text-lg">
+          <a href="tel:1300157882" class="border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-[var(--color-primary)] transition text-lg">
             Call 1300 157 882
           </a>
         </div>

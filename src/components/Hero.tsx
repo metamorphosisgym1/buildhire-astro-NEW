@@ -1,5 +1,5 @@
 import { ChevronDown } from "lucide-react";
-import { googleReviewCount } from "../data/googleReviews";
+import { googleProfileUrl, googleReviewCount } from "../data/googleReviews";
 
 export default function Hero() {
   return (
@@ -52,7 +52,7 @@ export default function Hero() {
         >
           Or call 1300 157 882 for a delivery quote
         </a>
-        <p className="mt-4 text-white/80 text-sm font-semibold">Rated 5.0 on Google from {googleReviewCount} reviews</p>
+        <p className="mt-2"><a href={googleProfileUrl} target="_blank" rel="noopener" className="inline-flex min-h-[44px] items-center text-white/90 hover:text-white text-sm font-semibold underline underline-offset-4">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
       </div>
       {/* Scroll arrow */}
       <a
