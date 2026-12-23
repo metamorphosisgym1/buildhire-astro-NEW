@@ -832,11 +832,11 @@ BuildHire's weekend hire works exactly the same as weekday hire — same rates, 
 
 ### Council Noise Restrictions for Weekend Work
 
-Before hiring an excavator for weekend work, check your local council's noise restrictions. In most NSW councils, construction noise is restricted on Sundays and public holidays. The NSW Protection of the Environment Operations Act 1997 sets standard hours:
+Before hiring an excavator for weekend work, check your local council's noise restrictions. The NSW EPA's Interim Construction Noise Guideline recommends these standard hours for construction work:
 
-- Monday–Friday: 7am–6pm
-- Saturday: 7am–5pm
-- Sunday and public holidays: Prohibited (or restricted to 8am–4pm in some councils)
+- Monday to Friday: 7am to 6pm
+- Saturday: 8am to 1pm
+- Sunday and public holidays: no work
 
 Check your local council's website or call them to confirm the specific hours for your area. Operating an excavator outside permitted hours can result in fines.
 
