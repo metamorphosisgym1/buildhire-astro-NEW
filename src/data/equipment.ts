@@ -101,9 +101,9 @@ const equipmentCatalog: Equipment[] = [
     ],
     faqs: [
       { q: "How much does it cost to hire a 1.7T mini excavator?", a: "BuildHire's 1.7T Yanmar ViO17 starts from $205/day (incl GST). Weekly rate is $1,100/week (incl GST). Delivery and collection are quoted for your site and hire dates." },
-      { q: "What is the difference between a 0.8T and 1.7T mini excavator?", a: "The 1.7T excavator is larger and more powerful, offering greater digging depth (up to 2,210mm) and bucket capacity. It handles heavier earthworks and deeper trenches while still fitting through most residential access points." },
+      { q: "What is the difference between a 0.8T and 1.7T mini excavator?", a: "The 1.7T excavator is larger and more powerful, offering greater digging depth (up to 2,210mm) and bucket capacity. It handles heavier earthworks and deeper trenches, and its tracks pull in to approximately 950mm for side access." },
       { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
-      { q: "Can the 1.7T excavator fit through a standard gate?", a: "Yes. The Yanmar ViO17 has retractable tracks that narrow to approximately 950mm, allowing it to pass through most standard residential gates and access points." }
+      { q: "Can the 1.7T excavator fit through a standard gate?", a: "It needs a clear opening wider than its tracks, which pull in to approximately 950mm. Measure the narrowest point on the way in before you book. If yours is tighter than that, call 1300 157 882 and we will help you pick a smaller machine." }
     ]
   },
   {

@@ -3,6 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+import MachineHero from '../../components/MachineHero.astro';
+import { googleTextReviews } from '../../data/googleReviews';
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -25,27 +27,14 @@ const faqSchema = {
 };
 ---
 <Layout
-  crumbs={[{ name: "Equipment", path: "/equipment/" }, { name: "1T Mini Excavator Hire", path: "/equipment/1t-mini-excavator-hire-sydney/" }]} title="1T Mini Excavator Hire Sydney | Kubota U10-5 From $200/day | BuildHire" description="1T Kubota U10-5 mini excavator hire in Sydney from $200/day, foldable ROPS for tight access. Book before 12pm for guaranteed next-day delivery." canonicalPath="/equipment/1t-mini-excavator-hire-sydney" ogImage="/og-image.png">
+  crumbs={[{ name: "Equipment", path: "/equipment/" }, { name: "1T Mini Excavator Hire", path: "/equipment/1t-mini-excavator-hire-sydney/" }]} title="1T Mini Excavator Hire Sydney | Kubota U10-5 From $200/day | BuildHire" description="1T Kubota U10-5 mini excavator hire in Sydney from $200/day, foldable ROPS for tight access. Book before 12pm for guaranteed next-day delivery." canonicalPath="/equipment/1t-mini-excavator-hire-sydney" dateModified="2026-12-24" ogImage="/og-image.png">
   <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <div class="min-h-screen pb-20">
-    <Header client:load />
-    <section class="bg-[var(--color-bg)] pt-28 pb-16">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="text-center mb-10">
-          <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Available Now</span>
-          <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">1T Mini Excavator Hire Sydney</h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Kubota U10-5, ultra-compact with foldable ROPS for indoor and tight-access work. From <strong class="text-[var(--color-primary)]">$200/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney.</p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-            <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">Book Now, Instant Pricing →</a>
-            <a href="tel:1300157882" class="border-2 border-[var(--color-primary )] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden shadow-xl max-w-3xl mx-auto">
-          <img src="/assets/kubota-u10-5-branded.webp" alt="Kubota U10-5 1T Mini Excavator Hire Sydney, BuildHire" class="w-full object-cover" width="1200" height="675" loading="eager" />
-        </div>
-      </div>
-    </section>
+    <Header client:load bookHref="#form" />
+    <MachineHero h1="1T Mini Excavator Hire Sydney" machine="1T Mini Excavator (Kubota U10-5)" review={googleTextReviews[0]}>
+      1T mini excavator hire in Sydney with the Kubota U10-5, narrow enough for tight access and with a foldable ROPS for indoor work. From <strong class="text-[var(--color-primary)]">$200/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney.
+    </MachineHero>
     <section class="bg-white py-16">
       <div class="max-w-5xl mx-auto px-6">
         <h2 class="text-3xl font-bold text-[var(--color-text)] mb-10 text-center">Machine Specs and Pricing</h2>
@@ -111,12 +100,12 @@ const faqSchema = {
         <h2 class="text-3xl font-bold text-white mb-4">Ready to Book Your 1T Mini Excavator?</h2>
         <p class="text-white/80 mb-8 text-lg">Book online in 60 seconds or call us for an instant quote. Book before 12pm for guaranteed next-day delivery across Sydney.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">Book Online Now →</a>
+          <a href="#form" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">Book Online Now →</a>
           <a href="tel:1300157882" class="border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-[var(--color-primary)] transition text-lg">Call 1300 157 882</a>
         </div>
       </div>
     </section>
-    <Footer client:visible />
-    <StickyBottomBar client:load />
+    <Footer client:visible bookHref="#form" />
+    <StickyBottomBar client:load bookHref="#form" />
   </div>
 </Layout>

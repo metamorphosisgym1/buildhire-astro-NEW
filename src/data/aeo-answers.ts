@@ -15,7 +15,7 @@ export const aeoAnswers: AeoAnswer[] = [
   {
     slug: "what-size-excavator-do-i-need-for-a-pool",
     question: "What size excavator do I need for a pool?",
-    shortAnswer: "Most residential pools use a 1.7T or 3.5T excavator. A 1.7T fits through standard gates and suits pools up to 8m. A 3.5T is faster for larger pools or difficult soil conditions.",
+    shortAnswer: "Most residential pools use a 1.7T or 3.5T excavator. A 1.7T fits through gates wider than about 950mm and suits pools up to 8m. A 3.5T is faster for larger pools or difficult soil conditions.",
     fullAnswer: `## What Size Excavator Do You Need for Pool Excavation?
 
 Choosing the right excavator size for pool excavation is one of the most common questions BuildHire receives from Sydney pool builders and landscapers. The answer depends on four factors: pool size, site access, soil conditions, and your timeline.
@@ -70,7 +70,7 @@ Before booking your excavator for pool work, confirm:
 
 BuildHire can deliver an excavator and a mini dumper for pool excavation projects. Call 1300 157 882 to discuss your project.`,
     relatedQuestions: [
-      { q: "Can a mini excavator fit through a standard residential gate for pool work?", a: "Yes. The 1.7T mini excavator pulls its tracks in to about 950mm and fits through most standard residential gates. The 1T (about 750mm) and 0.8T (about 680mm) fit through narrower gates." },
+      { q: "Can a mini excavator fit through a standard residential gate for pool work?", a: "Often, yes. Measure the gate first. The 0.8T pulls its tracks in to about 680mm, the 1T to about 750mm and the 1.7T to about 950mm, so the 1.7T will not fit a 900mm gate." },
       { q: "How deep can a 1.7T excavator dig for a pool?", a: "The 1.7T mini excavator has a maximum dig depth of 2,210mm, which is sufficient for most residential pool depths of 1,500 to 1,800mm." },
       { q: "Do I need a licence to operate an excavator for pool work in NSW?", a: "No. No licence is needed to operate an excavator in NSW, including the 1.7T mini excavator. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "How long does it take to excavate a pool with a 1.7T mini excavator?", a: "A standard residential pool (6 to 8m) in average soil conditions takes 1 to 2 days with a 1.7T mini excavator. Difficult soil (clay, rock) or larger pools may take longer." }
@@ -136,7 +136,7 @@ For many projects in Sydney (larger residential builds, commercial landscaping, 
 Call BuildHire on 1300 157 882 to discuss which machine is right for your project.`,
     relatedQuestions: [
       { q: "What is the largest mini excavator BuildHire offers?", a: "BuildHire's largest mini excavator is the 5.5T, at about 1,990mm wide. It suits civil works and commercial construction. Our largest machine overall is the 14.5T Case CX145C." },
-      { q: "Can a mini excavator fit through a standard residential gate?", a: "Yes. The 1.7T mini excavator pulls its tracks in to about 950mm and fits through most standard residential gates. The 1T (about 750mm) and 0.8T (about 680mm) fit through even narrower gates." },
+      { q: "Can a mini excavator fit through a standard residential gate?", a: "Often, yes. Measure the gate first. The 0.8T pulls its tracks in to about 680mm, the 1T to about 750mm and the 1.7T to about 950mm, so the 1.7T will not fit a 900mm gate." },
       { q: "Do I need a licence for a full-size excavator in NSW?", a: "No. There is no NSW licence for operating an excavator of any size. You must be able to run it safely, and on a construction site you need a White Card. Commercial sites may ask for an excavator ticket or verification of competency as their own rule." },
       { q: "What is the cheapest excavator to hire from BuildHire?", a: "The 0.8T mini excavator is BuildHire's most affordable machine at $200/day. It's ideal for tight access sites, fence post holes, and light landscaping." }
     ],
@@ -377,7 +377,7 @@ Call BuildHire on 1300 157 882 to discuss your usage pattern and find the most c
   {
     slug: "excavator-hire-for-landscaping",
     question: "What excavator is best for landscaping in Sydney?",
-    shortAnswer: "The 1T or 1.7T mini excavator is ideal for most residential landscaping in Sydney. Both fit through standard gates, cause minimal ground damage, and handle retaining walls, drainage, and garden reshaping efficiently.",
+    shortAnswer: "The 1T or 1.7T mini excavator is ideal for most residential landscaping in Sydney. The 1T fits gates wider than about 750mm and the 1.7T gates wider than about 950mm. Both cause minimal ground damage, and handle retaining walls, drainage, and garden reshaping efficiently.",
     fullAnswer: `## Best Excavator for Landscaping in Sydney
 
 Landscaping projects in Sydney range from simple garden bed reshaping to complex retaining wall construction, drainage systems, and level changes. Choosing the right excavator makes the difference between a smooth, efficient job and a frustrating, slow one.
@@ -1641,7 +1641,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     slug: "landscaper-excavator-hire",
     question: "What excavator should a landscaper hire for residential jobs?",
     category: "Persona",
-    shortAnswer: "Landscapers typically hire a 1.7T mini excavator for residential jobs. It fits through standard side gates, handles most digging tasks, and is easy to operate without a licence.",
+    shortAnswer: "Landscapers typically hire a 1.7T mini excavator for residential jobs. It fits side gates wider than about 950mm, handles most digging tasks, and is easy to operate without a licence.",
     fullAnswer: `## Excavator Hire for Landscapers\n\nLandscapers are one of BuildHire's most frequent customer types. Here's what works best for residential landscaping jobs.\n\n### Best Machine for Landscaping\n\nThe **1.7T Mini Excavator** is the landscaper's workhorse:\n- Tracks pull in to about 950mm, so measure the side gate first\n- Handles digging, grading, and backfilling\n- No licence required in NSW\n- From $205/day, with delivery and collection quoted for your site\n\n### Common Landscaping Tasks\n\n- Retaining wall footings\n- Garden bed excavation\n- Drainage trenching\n- Pool surrounds and water features\n- Soil removal and levelling\n\n### Tips for Landscapers\n\n- Book the machine for the full job duration. Day rates are cheaper than half-day rates\n- Confirm gate width before booking (the 1.7T tracks pull in to about 950mm)\n- Add a mini dumper if you need to move material around a tight backyard\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "Will a 1.7T mini excavator fit through a side gate?", a: "Measure the gate first. The tracks on the 1.7T pull in to about 950mm, so it will not fit a 900mm gate." },

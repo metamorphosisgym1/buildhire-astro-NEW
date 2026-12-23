@@ -6,6 +6,12 @@ import { isAustralianMobile, newEventId, SEND_FAILED, sendLead } from "../lib/se
 
 const NOT_SURE = "Not sure yet";
 
+// Phones run 5am to 8pm Sydney time, 7 days.
+const outsidePhoneHours = () => {
+  const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Australia/Sydney", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+  return hour < 5 || hour >= 20;
+};
+
 type AnswerKey = "who" | "machine" | "length";
 
 const QUESTIONS: { key: AnswerKey; title: string; options: { label: string; value: string }[] }[] = [
@@ -50,6 +56,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
   const leadEventId = useRef("");
   const [sending, setSending] = useState(false);
   const [sendFailed, setSendFailed] = useState(false);
+  const [phonesShut, setPhonesShut] = useState(false);
 
   useEffect(() => {
     trackBuildHireEvent("booking_step_view", { booking_step: step + 1, booking_form: formName });
@@ -97,8 +104,10 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
     }
     const ok = await sendResult;
     setSending(false);
-    if (ok) setStep(THANKS_STEP);
-    else setSendFailed(true);
+    if (ok) {
+      setPhonesShut(formName === "machine_page" && outsidePhoneHours());
+      setStep(THANKS_STEP);
+    } else setSendFailed(true);
   };
 
   const question = questions[step];
@@ -108,7 +117,11 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
     <div className="bg-background text-foreground rounded-2xl p-5 md:p-7 shadow-xl">
       {step < THANKS_STEP && (
         <>
-          <p className="text-sm font-medium mb-3">Answer {questions.length} quick questions to check dates on your machine.</p>
+          <p className="text-sm font-medium mb-3">
+            {formName === "machine_page" && step === CONTACT_STEP
+              ? "Last step: tell us where to send your dates and price."
+              : `Answer ${questions.length} quick questions to check dates on your machine.`}
+          </p>
           <div className="flex gap-1.5 mb-4" aria-hidden="true">
             {[...questions, null].map((_, i) => (
               <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= step ? "bg-[hsl(var(--emerald))]" : "bg-secondary"}`} />
@@ -201,10 +214,12 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
           <span className="w-11 h-11 rounded-full bg-[hsl(var(--emerald))] text-white flex items-center justify-center mb-3">
             <Check size={24} aria-hidden="true" />
           </span>
-          <h2 className="text-xl font-bold mb-4 leading-snug">Got it. We'll call you within 10 minutes.</h2>
+          <h2 className="text-xl font-bold mb-4 leading-snug">
+            {phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}
+          </h2>
           {rate && (
             <p className="text-sm mt-4">
-              Your {answers.machine.split(" ")[0]} hire: ${rate.rate} a day or ${rate.weeklyRate?.toLocaleString("en-AU")} for a 7 day week, including GST. We quote delivery when you book.
+              Your {answers.machine.split(" ")[0]} hire: ${rate.rate} a day or ${rate.weeklyRate?.toLocaleString("en-AU")} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", including GST"}. We quote delivery when you book.
             </p>
           )}
           <p className="text-sm mt-3">
