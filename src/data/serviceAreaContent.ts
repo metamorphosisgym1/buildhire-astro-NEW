@@ -636,7 +636,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Narellan", "Narellan Vale", "Mount Annan", "Harrington Park", "Currans Hill", "Camden South", "Elderslie", "Spring Farm"],
     intro: "BuildHire delivers excavators and construction equipment to Narellan and the Camden area: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Narellan is the commercial hub of the Camden growth corridor, surrounded by some of South Western Sydney's most active residential construction precincts. Mount Annan, Harrington Park, Currans Hill, and Elderslie all have strong demand for reliable plant hire. BuildHire delivers to Narellan and all Camden area suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Narellan area residential projects, the 3.5T and 5.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Camden growth corridor.",
+    bodyParagraph2: "For Narellan area residential projects, the 3.5T and 5.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Camden growth corridor.",
     bodyParagraph3: "BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, Currans Hill, and Elderslie. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Narellan and Camden?", a: "Yes. BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, and Elderslie." },
@@ -712,7 +712,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Minto", "Minto Heights", "Ingleburn", "Macquarie Fields", "Leumeah", "Claymore", "Raby", "Eagle Vale"],
     intro: "BuildHire delivers excavators and construction equipment to Minto and South Western Sydney: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Minto and Ingleburn are established residential suburbs in South Western Sydney with a strong construction and renovation market. BuildHire delivers to Minto and all surrounding South Western Sydney suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Minto residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Minto and Ingleburn area.",
+    bodyParagraph2: "For Minto residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Minto and Ingleburn area.",
     bodyParagraph3: "BuildHire delivers to Minto and all surrounding South Western Sydney suburbs including Minto Heights, Ingleburn, Macquarie Fields, and Leumeah. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Minto and Ingleburn?", a: "Yes. BuildHire delivers to Minto, Ingleburn, Macquarie Fields, and all surrounding South Western Sydney suburbs." },
@@ -731,7 +731,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Fairfield", "Fairfield Heights", "Fairfield West", "Cabramatta", "Canley Vale", "Canley Heights", "Smithfield", "Wetherill Park"],
     intro: "BuildHire delivers excavators and construction equipment to Fairfield and South Western Sydney: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Fairfield and the surrounding suburbs (Cabramatta, Canley Vale, Smithfield, and Wetherill Park) are home to a high concentration of residential builders, landscapers, and tradespeople who rely on consistent plant hire. BuildHire delivers to Fairfield and all surrounding South Western Sydney suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Fairfield residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Fairfield area.",
+    bodyParagraph2: "For Fairfield residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Fairfield area.",
     bodyParagraph3: "BuildHire delivers to Fairfield and all surrounding South Western Sydney suburbs including Cabramatta, Canley Vale, Smithfield, and Wetherill Park. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Fairfield and Cabramatta?", a: "Yes. BuildHire delivers to Fairfield, Cabramatta, Canley Vale, Smithfield, and all surrounding South Western Sydney suburbs." },
@@ -750,7 +750,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Cabramatta", "Cabramatta West", "Canley Vale", "Canley Heights", "Lansvale", "Carramar", "Villawood", "Leightonfield"],
     intro: "BuildHire delivers excavators and construction equipment to Cabramatta and South Western Sydney: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Cabramatta and the surrounding South Western Sydney suburbs are home to a busy residential construction and renovation market. BuildHire delivers to Cabramatta and all surrounding suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Cabramatta residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Cabramatta area, including Canley Vale, Canley Heights, and Villawood.",
+    bodyParagraph2: "For Cabramatta residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Cabramatta area, including Canley Vale, Canley Heights, and Villawood.",
     bodyParagraph3: "BuildHire delivers to Cabramatta and all surrounding South Western Sydney suburbs including Canley Vale, Canley Heights, Lansvale, Carramar, and Villawood. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Cabramatta?", a: "Yes. BuildHire delivers to Cabramatta, Canley Vale, Canley Heights, Villawood, and all surrounding South Western Sydney suburbs." },
@@ -826,7 +826,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Auburn", "Berala", "Lidcombe", "Regents Park", "Birrong", "Rookwood", "Clyde", "Granville"],
     intro: "BuildHire delivers excavators and construction equipment to Auburn and Western Sydney: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Auburn and the surrounding Western Sydney suburbs (Lidcombe, Berala, Regents Park, and Granville) are home to a high concentration of residential builders and tradespeople. BuildHire delivers to Auburn and all surrounding Western Sydney suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Auburn residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Auburn and Western Sydney area.",
+    bodyParagraph2: "For Auburn residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Auburn and Western Sydney area.",
     bodyParagraph3: "BuildHire delivers to Auburn and all surrounding Western Sydney suburbs including Lidcombe, Berala, Regents Park, Birrong, and Granville. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Auburn and Lidcombe?", a: "Yes. BuildHire delivers to Auburn, Lidcombe, Berala, Regents Park, and all surrounding Western Sydney suburbs." },
@@ -845,7 +845,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Seven Hills", "Toongabbie", "Old Toongabbie", "Girraween", "Wentworthville", "Pendle Hill", "Prospect", "Blacktown"],
     intro: "BuildHire delivers excavators and construction equipment to Seven Hills and Western Sydney: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Seven Hills and the surrounding Western Sydney suburbs (Toongabbie, Girraween, Wentworthville, and Pendle Hill) are home to a busy residential construction and renovation market. BuildHire delivers to Seven Hills and all surrounding suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Seven Hills residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Seven Hills and Western Sydney area.",
+    bodyParagraph2: "For Seven Hills residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Seven Hills and Western Sydney area.",
     bodyParagraph3: "BuildHire delivers to Seven Hills and all surrounding Western Sydney suburbs including Toongabbie, Old Toongabbie, Girraween, Wentworthville, and Pendle Hill. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Seven Hills and Toongabbie?", a: "Yes. BuildHire delivers to Seven Hills, Toongabbie, Girraween, Wentworthville, and all surrounding Western Sydney suburbs." },
@@ -864,7 +864,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Merrylands", "Merrylands West", "Guildford", "Guildford West", "South Granville", "Woodville", "Granville", "Harris Park"],
     intro: "BuildHire delivers excavators and construction equipment to Merrylands and Western Sydney: next-day delivery, late-model machines, and transparent pricing.",
     bodyParagraph1: "Merrylands and the surrounding Western Sydney suburbs (Guildford, Granville, and Harris Park) are home to a busy residential construction and renovation market. BuildHire delivers to Merrylands and all surrounding suburbs with late-model machines and next-day delivery.",
-    bodyParagraph2: "For Merrylands residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices: pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Merrylands and Western Sydney area.",
+    bodyParagraph2: "For Merrylands residential projects, the 1.7T and 3.5T Yanmar excavators are the most popular choices for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Merrylands and Western Sydney area.",
     bodyParagraph3: "BuildHire delivers to Merrylands and all surrounding Western Sydney suburbs including Guildford, Guildford West, South Granville, Woodville, and Granville. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Merrylands and Guildford?", a: "Yes. BuildHire delivers to Merrylands, Guildford, Granville, Harris Park, and all surrounding Western Sydney suburbs." },

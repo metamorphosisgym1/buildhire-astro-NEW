@@ -15,8 +15,11 @@ export async function getStaticPaths() {
 }
 
 const { faq } = Astro.props;
-const title = `${faq.question} | BuildHire FAQ`;
-const description = faq.answer.substring(0, 155) + '...';
+const isDryHire = faq.slug === 'what-is-dry-hire';
+const title = isDryHire ? 'What Is Dry Hire? Meaning and Cost | BuildHire' : `${faq.question} | BuildHire FAQ`;
+const description = isDryHire
+  ? 'Dry hire means you hire a machine without an operator and run it yourself. See how it compares with wet hire. Excavators from $200 a day in Sydney.'
+  : faq.answer.substring(0, 155) + '...';
 const canonicalPath = `/faq/${faq.slug}/`;
 // Real dates from git history (scripts/page-dates.mjs)
 const dates = (pageDates.faq as Record<string, { published: string; modified: string }>)[faq.slug];
@@ -122,17 +125,16 @@ const articleSchema = {
               <thead><tr class="border-b border-gray-200 text-[var(--color-text)]"><th class="py-3 pr-4"></th><th class="py-3 pr-4">Dry hire</th><th class="py-3">Wet hire</th></tr></thead>
               <tbody>
                 <tr class="border-b border-gray-100"><td class="py-3 pr-4 font-semibold text-[var(--color-text)]">Who runs the machine</td><td class="py-3 pr-4">You or your team</td><td class="py-3">An operator the hire company sends</td></tr>
-                <tr class="border-b border-gray-100"><td class="py-3 pr-4 font-semibold text-[var(--color-text)]">What you pay for</td><td class="py-3 pr-4">The machine, delivery and fuel</td><td class="py-3">The machine and the operator</td></tr>
-                <tr class="border-b border-gray-100"><td class="py-3 pr-4 font-semibold text-[var(--color-text)]">Who sets the hours</td><td class="py-3 pr-4">You do</td><td class="py-3">The operator's booking</td></tr>
-                <tr class="border-b border-gray-100"><td class="py-3 pr-4 font-semibold text-[var(--color-text)]">Who answers for safe operation</td><td class="py-3 pr-4">You, the hirer</td><td class="py-3">The hire company, for its operator</td></tr>
+                <tr class="border-b border-gray-100"><td class="py-3 pr-4 font-semibold text-[var(--color-text)]">What you pay for</td><td class="py-3 pr-4">The machine, delivery and fuel</td><td class="py-3">The machine and the operator. Ask if travel and fuel are included</td></tr>
+                <tr class="border-b border-gray-100"><td class="py-3 pr-4 font-semibold text-[var(--color-text)]">Who sets the hours</td><td class="py-3 pr-4">You do</td><td class="py-3">The operator's schedule</td></tr>
               </tbody>
             </table>
           </div>
           <h2 class="text-2xl font-bold text-[var(--color-text)] mb-4">What Is Dry Hire for an Excavator?</h2>
-          <p class="mb-4">You hire the excavator on its own. BuildHire brings it to your site, shows you the controls, and picks it up when you are done. Each machine comes with a mud bucket, a GP bucket and a ripper.</p>
+          <p class="mb-4">Dry hire for an excavator means you hire the machine without an operator. BuildHire brings it to your site, shows you the controls, and picks it up when you are done. Each machine comes with a mud bucket, a GP bucket and a ripper.</p>
           <p class="mb-10">Prices run from $200 a day for the <a class="underline text-[var(--color-primary)]" href="/equipment/08t-mini-excavator-hire-sydney/">0.8T</a> to $490 a day for the <a class="underline text-[var(--color-primary)]" href="/equipment/145t-excavator-hire-sydney/">14.5T</a>. See <a class="underline text-[var(--color-primary)]" href="/blog/excavator-hire-cost-sydney/">excavator hire costs in Sydney</a>.</p>
           <h2 class="text-2xl font-bold text-[var(--color-text)] mb-4">Who Is Responsible During a Dry Hire?</h2>
-          <p class="mb-4">You are. While the machine is on your site you look after it and run it safely, so check your cover first: <a class="underline text-[var(--color-primary)]" href="/answers/excavator-hire-insurance/">what insurance you need for a dry hire excavator</a>.</p>
+          <p class="mb-4">On a dry hire, you are responsible for the machine while it is on your site. You look after it and run it safely, so check your cover first: <a class="underline text-[var(--color-primary)]" href="/answers/excavator-hire-insurance/">what insurance you need for a dry hire excavator</a>. The head contractor may also ask for an excavator ticket or a verification of competency.</p>
           <p class="pb-16">Not sure which one suits your job? Read <a class="underline text-[var(--color-primary)]" href="/blog/dry-hire-vs-wet-hire-excavator-sydney/">dry hire vs wet hire for excavators</a>.</p>
         </div>
       </section>

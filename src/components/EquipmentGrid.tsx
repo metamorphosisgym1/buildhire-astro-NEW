@@ -420,7 +420,7 @@ export default function EquipmentGrid() {
         <div className="mt-10 text-center bg-muted/30 border border-secondary rounded-xl px-6 py-4">
           <p className="text-sm text-muted-foreground">
             <span className="font-semibold text-foreground">Outside Sydney Metro?</span>{" "}
-            Delivery & collection outside the Sydney metropolitan area is available, please{" "}
+            Delivery & collection outside the Sydney metropolitan area is available. Please{" "}
             <a href="#booking" className="text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-primary)] transition-colors">
               contact us
             </a>{" "}
