@@ -1,4 +1,5 @@
 import { ChevronDown } from "lucide-react";
+import { googleReviewCount } from "../data/googleReviews";
 
 export default function Hero() {
   return (
@@ -21,13 +22,13 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight mb-6 animate-fade-in-up">
-          Sydney <span className="text-primary">Excavator & Equipment Hire</span>
+          Excavator Hire <span className="text-primary">Sydney</span>
         </h1>
         <p
           className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto"
           style={{ animationDelay: "0.2s" }}
         >
-          Mini excavator hire Sydney — dry-hire rates shown online, with availability and delivery quoted for your site and hire dates.
+          Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Dry hire from $200 a day, incl GST.
         </p>
         {/* Dual CTAs */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
@@ -51,6 +52,7 @@ export default function Hero() {
         >
           Or call 1300 157 882 for a delivery quote
         </a>
+        <p className="mt-4 text-white/80 text-sm font-semibold">Rated 5.0 on Google from {googleReviewCount} reviews</p>
       </div>
       {/* Scroll arrow */}
       <a

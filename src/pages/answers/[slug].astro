@@ -4,6 +4,8 @@ import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import { aeoAnswers } from '../../data/aeo-answers';
+import { createMarkdownProcessor } from '@astrojs/markdown-remark';
+import pageDates from '../../data/page-dates.json';
 
 export async function getStaticPaths() {
   return aeoAnswers.map(answer => ({
@@ -22,6 +24,10 @@ const normaliseDeliveryCopy = (value: string) => value
 
 const shortAnswer = normaliseDeliveryCopy(answer.shortAnswer);
 const fullAnswer = normaliseDeliveryCopy(answer.fullAnswer);
+// The answers are written in Markdown. Render them, so visitors see headings, lists and tables, not ## and **.
+const markdown = await createMarkdownProcessor();
+const fullAnswerHtml = (await markdown.render(fullAnswer)).code;
+const fullAnswerText = fullAnswerHtml.replace(/<[^>]+>/g, ' ').replace(/&#x26;|&amp;/g, '&').replace(/&#x3C;|&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const relatedQuestions = (answer.relatedQuestions ?? []).map((question) => ({
   ...question,
   a: normaliseDeliveryCopy(question.a),
@@ -30,6 +36,8 @@ const relatedQuestions = (answer.relatedQuestions ?? []).map((question) => ({
 const title = `${answer.question} | BuildHire Answer`;
 const description = shortAnswer;
 const canonicalPath = `/answers/${answer.slug}/`;
+// Real dates from git history (scripts/page-dates.mjs)
+const dates = (pageDates.answers as Record<string, { published: string; modified: string }>)[answer.slug];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -40,7 +48,7 @@ const faqSchema = {
       "name": answer.question,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": fullAnswer
+        "text": fullAnswerText
       }
     },
     ...relatedQuestions.map(rq => ({
@@ -56,6 +64,7 @@ const articleSchema = {
   "@type": "Article",
   "headline": answer.question,
   "description": shortAnswer,
+  ...(dates ? { "datePublished": dates.published, "dateModified": dates.modified } : {}),
   "author": {
     "@type": "Organization",
     "name": "BuildHire",
@@ -67,12 +76,12 @@ const articleSchema = {
     "url": "https://buildhire.com.au",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://buildhire.com.au/logo.png"
+      "url": "https://buildhire.com.au/favicon.png"
     }
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": `https://www.buildhire.com.au${canonicalPath}`
+    "@id": `https://buildhire.com.au${canonicalPath}`
   }
 };
 
@@ -91,13 +100,13 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buildhire.com.au" },
-    { "@type": "ListItem", "position": 2, "name": "Answers", "item": "https://www.buildhire.com.au/answers/" },
-    { "@type": "ListItem", "position": 3, "name": answer.question, "item": `https://www.buildhire.com.au${canonicalPath}` }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildhire.com.au/" },
+    { "@type": "ListItem", "position": 2, "name": "Answers", "item": "https://buildhire.com.au/answers/" },
+    { "@type": "ListItem", "position": 3, "name": answer.question, "item": `https://buildhire.com.au${canonicalPath}` }
   ]
 };
 ---
-<Layout title={title} description={description} canonicalPath={canonicalPath}>
+<Layout title={title} description={description} canonicalPath={canonicalPath} dateModified={dates?.modified}>
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(speakableSchema)} />
@@ -135,10 +144,8 @@ const breadcrumbSchema = {
     <!-- Full Answer -->
     <section class="bg-[var(--color-bg)] pb-16">
       <div class="max-w-3xl mx-auto px-6">
-        <h2 class="text-xl font-bold text-[var(--color-text)] mb-4">Full Answer</h2>
-        <div class="prose prose-lg max-w-none text-[var(--color-text-muted)] leading-relaxed speakable-full-answer">
-          <p>{fullAnswer}</p>
-        </div>
+        {!fullAnswer.trimStart().startsWith('## ') && <h2 class="text-xl font-bold text-[var(--color-text)] mb-4">Full Answer</h2>}
+        <div class="answer-body text-[var(--color-text-muted)] leading-relaxed speakable-full-answer" set:html={fullAnswerHtml} />
       </div>
     </section>
 
@@ -166,7 +173,7 @@ const breadcrumbSchema = {
           <h2 class="text-2xl font-bold text-[var(--color-text)] mb-3">Need Equipment for Your Project?</h2>
           <p class="text-[var(--color-text-muted)] mb-6">Send your equipment, dates and site details to BuildHire to confirm availability, hire pricing and a delivery quote.</p>
           <div class="flex flex-wrap gap-4 justify-center">
-            <a href="https://www.buildhire.com.au/#booking" class="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-primary)] text-white font-semibold rounded-lg hover:opacity-90 transition-opacity">
+            <a href="/#booking" class="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-primary)] text-white font-semibold rounded-lg hover:opacity-90 transition-opacity">
               Start a Quote Request
             </a>
             <a href="tel:1300157882" class="inline-flex items-center gap-2 px-6 py-3 border border-[var(--color-border)] text-[var(--color-text)] font-semibold rounded-lg hover:border-[var(--color-primary)] transition-colors">
@@ -181,3 +188,19 @@ const breadcrumbSchema = {
   </div>
   <StickyBottomBar client:load />
 </Layout>
+
+<style is:global>
+  .answer-body h2 { font-size: 1.5rem; line-height: 1.3; font-weight: 700; color: var(--color-text); margin: 2rem 0 0.75rem; }
+  .answer-body > h2:first-child { margin-top: 0; }
+  .answer-body h3 { font-size: 1.2rem; line-height: 1.4; font-weight: 700; color: var(--color-text); margin: 1.75rem 0 0.5rem; }
+  .answer-body p { margin: 0 0 1rem; }
+  .answer-body ul, .answer-body ol { margin: 0 0 1rem; padding-left: 1.5rem; }
+  .answer-body ul { list-style: disc; }
+  .answer-body ol { list-style: decimal; }
+  .answer-body li { margin-bottom: 0.4rem; }
+  .answer-body strong { font-weight: 600; color: var(--color-text); }
+  .answer-body a { color: var(--color-primary); text-decoration: underline; }
+  .answer-body table { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; }
+  .answer-body th, .answer-body td { text-align: left; padding: 0.6rem 0.9rem 0.6rem 0; border-bottom: 1px solid var(--color-border); }
+  .answer-body th { color: var(--color-text); font-weight: 700; }
+</style>

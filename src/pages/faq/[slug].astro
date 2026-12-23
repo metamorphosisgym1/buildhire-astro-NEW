@@ -4,7 +4,8 @@ import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import { faqs } from '../../data/faqs';
-import { equipment } from '../../data/equipment';
+import pageDates from '../../data/page-dates.json';
+import { equipment, sydneyHirePath } from '../../data/equipment';
 
 export async function getStaticPaths() {
   return faqs.map(faq => ({
@@ -17,6 +18,8 @@ const { faq } = Astro.props;
 const title = `${faq.question} | BuildHire FAQ`;
 const description = faq.answer.substring(0, 155) + '...';
 const canonicalPath = `/faq/${faq.slug}/`;
+// Real dates from git history (scripts/page-dates.mjs)
+const dates = (pageDates.faq as Record<string, { published: string; modified: string }>)[faq.slug];
 
 // Related equipment items
 const relatedItems = faq.relatedEquipment
@@ -47,9 +50,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buildhire.com.au" },
-    { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://www.buildhire.com.au/faq" },
-    { "@type": "ListItem", "position": 3, "name": faq.question, "item": `https://www.buildhire.com.au${canonicalPath}` }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildhire.com.au/" },
+    { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://buildhire.com.au/faq/" },
+    { "@type": "ListItem", "position": 3, "name": faq.question, "item": `https://buildhire.com.au${canonicalPath}` }
   ]
 };
 
@@ -58,12 +61,14 @@ const articleSchema = {
   "@type": "Article",
   "headline": faq.question,
   "description": description,
-  "url": `https://www.buildhire.com.au${canonicalPath}`,
+  ...(dates ? { "datePublished": dates.published, "dateModified": dates.modified } : {}),
+  "author": { "@type": "Organization", "name": "BuildHire", "url": "https://buildhire.com.au" },
+  "url": `https://buildhire.com.au${canonicalPath}`,
   "publisher": {
     "@type": "Organization",
     "name": "BuildHire",
-    "url": "https://www.buildhire.com.au",
-    "logo": { "@type": "ImageObject", "url": "https://www.buildhire.com.au/images/buildhire-logo.png" }
+    "url": "https://buildhire.com.au",
+    "logo": { "@type": "ImageObject", "url": "https://buildhire.com.au/favicon.png" }
   },
   "speakable": {
     "@type": "SpeakableSpecification",
@@ -71,7 +76,7 @@ const articleSchema = {
   }
 };
 ---
-<Layout title={title} description={description} canonicalPath={canonicalPath}>
+<Layout title={title} description={description} canonicalPath={canonicalPath} dateModified={dates?.modified}>
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
@@ -117,7 +122,7 @@ const articleSchema = {
           </h2>
           <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
             {relatedItems.map(item => (
-              <a href={`/hire/${item.slug}/sydney/`} class="bg-[var(--color-bg)] rounded-xl p-6 hover:shadow-md transition group">
+              <a href={sydneyHirePath(item.slug)} class="bg-[var(--color-bg)] rounded-xl p-6 hover:shadow-md transition group">
                 <div class="text-sm text-[var(--color-text-muted)] mb-1">{item.category}</div>
                 <h3 class="font-bold text-[var(--color-text)] mb-2 group-hover:text-[var(--color-primary)] transition">{item.shortName}</h3>
                 <div class="text-[var(--color-primary)] font-semibold text-sm mb-3">{item.price}</div>
@@ -133,7 +138,7 @@ const articleSchema = {
     <section class="bg-[var(--color-primary)] py-14">
       <div class="max-w-3xl mx-auto px-6 text-center">
         <h2 class="text-2xl font-bold text-white mb-4">Ready to Hire Equipment?</h2>
-        <p class="text-white/80 mb-8">Delivery across Sydney, subject to availability.</p>
+        <p class="text-white/80 mb-8">Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition">
             Book Online Now →

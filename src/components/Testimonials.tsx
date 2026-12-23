@@ -1,7 +1,5 @@
-import { useState } from "react";
 import { Star, User } from "lucide-react";
 
-const CHAR_LIMIT = 120;
 const testimonials = [
   {
     quote:
@@ -24,9 +22,6 @@ const testimonials = [
 ];
 
 function TestimonialCard({ t }: { t: typeof testimonials[0] }) {
-  const [expanded, setExpanded] = useState(false);
-  const isLong = t.quote.length > CHAR_LIMIT;
-  const displayQuote = !isLong || expanded ? t.quote : t.quote.slice(0, CHAR_LIMIT).trimEnd() + "…";
   return (
     <div className="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-8 flex flex-col justify-between">
       <div>
@@ -36,17 +31,8 @@ function TestimonialCard({ t }: { t: typeof testimonials[0] }) {
           ))}
         </div>
         <p className="text-white/80 leading-relaxed mb-2 italic">
-          "{displayQuote}"
+          "{t.quote}"
         </p>
-        {isLong && (
-          <button
-            onClick={() => setExpanded(!expanded)}
-            className="text-primary text-sm font-medium hover:underline underline-offset-2 mb-4 transition-colors"
-            aria-expanded={expanded}
-          >
-            {expanded ? "Show less" : "Read more"}
-          </button>
-        )}
       </div>
       <div className="flex items-center gap-3 mt-4">
         <div className="w-12 h-12 rounded-full bg-white/10 border border-white/20 flex items-center justify-center flex-shrink-0">

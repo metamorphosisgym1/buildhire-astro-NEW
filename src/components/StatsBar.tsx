@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
+import { googleReviewCount } from "../data/googleReviews";
 const stats = [
   { value: 15, suffix: "+", label: "Items of Equipment" },
-  { value: "Quote-First", suffix: "", label: "Delivery & Collection" },
-  { value: "Job-Specific", suffix: "", label: "Equipment Planning" },
+  { value: "Next Day", suffix: "", label: "Guaranteed delivery, 0.8T to 14.5T, booked before 12pm" },
+  { value: "5.0", suffix: "", label: `Google rating from ${googleReviewCount} reviews` },
 ];
 function AnimatedNumber({ target, suffix }: { target: number | string; suffix: string }) {
   const ref = useRef<HTMLSpanElement>(null);

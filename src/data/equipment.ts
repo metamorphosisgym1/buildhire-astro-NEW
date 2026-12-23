@@ -243,3 +243,10 @@ export const equipment: Equipment[] = equipmentCatalog.map((item) => ({
       ),
   })),
 }));
+
+// The mini dumper has one page, /equipment/mini-dumper-hire-sydney/. Its /hire/ suburb pages were
+// folded into it on 24 Dec 2026 (301s in public/_redirects), so /hire/ no longer builds them.
+const MINI_DUMPER = "mini-dumper-700kg";
+export const hirePageEquipment: Equipment[] = equipment.filter((item) => item.slug !== MINI_DUMPER);
+export const sydneyHirePath = (slug: string) =>
+  slug === MINI_DUMPER ? "/equipment/mini-dumper-hire-sydney/" : `/hire/${slug}/sydney/`;

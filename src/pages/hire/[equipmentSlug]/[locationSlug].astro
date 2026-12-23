@@ -3,11 +3,11 @@ import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header';
 import Footer from '../../../components/Footer';
 import StickyBottomBar from '../../../components/StickyBottomBar';
-import { equipment } from '../../../data/equipment';
+import { equipment, hirePageEquipment } from '../../../data/equipment';
 import { locations } from '../../../data/locations';
 
 export async function getStaticPaths() {
-  return equipment.flatMap(item =>
+  return hirePageEquipment.flatMap(item =>
     locations.map(location => ({
       params: { equipmentSlug: item.slug, locationSlug: location.slug },
       props: { item, location }
@@ -67,9 +67,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buildhire.com.au" },
-    { "@type": "ListItem", "position": 2, "name": "Equipment Hire", "item": "https://www.buildhire.com.au/equipment" },
-    { "@type": "ListItem", "position": 3, "name": `${item.shortName} Hire ${location.name}`, "item": `https://www.buildhire.com.au${canonicalPath}` }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildhire.com.au/" },
+    { "@type": "ListItem", "position": 2, "name": "Equipment Hire", "item": "https://buildhire.com.au/equipment/" },
+    { "@type": "ListItem", "position": 3, "name": `${item.shortName} Hire ${location.name}`, "item": `https://buildhire.com.au${canonicalPath}` }
   ]
 };
 

@@ -3,12 +3,12 @@ import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
 import StickyBottomBar from '../../../../components/StickyBottomBar';
-import { equipment } from '../../../../data/equipment';
+import { hirePageEquipment } from '../../../../data/equipment';
 import { useCases } from '../../../../data/use-cases';
 import { locations } from '../../../../data/locations';
 
 export async function getStaticPaths() {
-  return equipment.flatMap(item =>
+  return hirePageEquipment.flatMap(item =>
     useCases
       .filter(uc => uc.equipmentRecommendations.includes(item.slug))
       .map(useCase => ({

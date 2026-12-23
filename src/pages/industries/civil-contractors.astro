@@ -15,12 +15,12 @@ const breadcrumbSchema = {
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Excavator Hire for Civil Contractors Sydney",
+  "name": "Civil Construction Equipment Hire Sydney",
   "provider": { "@type": "LocalBusiness", "@id": "https://buildhire.com.au/#organization", "name": "BuildHire", "url": "https://buildhire.com.au", "telephone": "+611300157882" },
   "areaServed": { "@type": "State", "name": "New South Wales" },
   "description": "Dry hire excavators for civil contractors across Sydney. Bulk earthworks, road preparation, site excavation, and civil infrastructure. 3.5T to 14.5T available. From $340/day.",
-  "offers": { "@type": "AggregateOffer", "priceCurrency": "AUD", "lowPrice": "325", "highPrice": "490", "offerCount": "6" },
-  "dateModified": "2026-05-27",
+  "offers": { "@type": "AggregateOffer", "priceCurrency": "AUD", "lowPrice": "340", "highPrice": "490", "offerCount": "3" },
+  "dateModified": "2026-12-24",
   "url": "https://buildhire.com.au/industries/civil-contractors",
   "relatedLink": [
     { "@type": "WebPage", "url": "https://buildhire.com.au/blog/excavator-hire-cost-sydney/", "name": "Excavator Hire Cost Sydney" },
@@ -39,8 +39,8 @@ const faqSchema = {
 };
 ---
 <Layout
-  title="Excavator Hire for Civil Contractors Sydney | 3.5T to 14.5T | BuildHire"
-  description="Excavator dry hire for civil contractors in Sydney. 5.5T and 14.5T machines for bulk earthworks, civil infrastructure, and road preparation. Trade rates available."
+  title="Civil Construction Equipment Hire Sydney | 3.5T to 14.5T | BuildHire"
+  description="Civil construction equipment hire in Sydney: 3.5T, 5.5T and 14.5T excavators from $340/day incl GST, for earthworks, drainage and road prep. Dry hire."
   canonicalPath="/industries/civil-contractors"
   ogImage="/og-image.png"
 >
@@ -60,8 +60,8 @@ const faqSchema = {
         </nav>
         <div class="text-center mb-10">
           <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Civil Contractor Specialists</span>
-          <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Civil Contractors in Sydney</h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Bulk earthworks, civil infrastructure, road preparation, and large-scale site excavation. Fleet from 3.5T to 14.5T. Trade rates available for ongoing projects.</p>
+          <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Civil Construction Equipment Hire Sydney</h1>
+          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Hire excavators for civil construction in Sydney from $340 a day incl GST. We dry hire 3.5T, 5.5T and 14.5T machines for bulk earthworks, drainage, road preparation, civil infrastructure and large-scale site excavation. Trade rates available for ongoing projects.</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">Get Instant Pricing →</a>
             <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
@@ -84,7 +84,8 @@ const faqSchema = {
             </thead>
             <tbody>
               {[
-                { machine: "5.5T Excavator", rate: "$370/day", weight: "5,500 kg", best: "Medium earthworks, drainage, site prep" },
+                { machine: "3.5T Excavator", rate: "$340/day", weight: "3,490 kg", best: "Service trenches, footings, tighter civil sites" },
+                { machine: "5.5T Excavator", rate: "$370/day", weight: "5,490 kg", best: "Medium earthworks, drainage, site prep" },
                 { machine: "8T Excavator", rate: "Coming soon", weight: "8,225 kg", best: "Bulk earthworks, road prep, civil infrastructure" },
                 { machine: "14.5T Excavator", rate: "$490/day", weight: "14,900 kg", best: "Large civil sites, heavy earthworks" },
               ].map((r, i) => (

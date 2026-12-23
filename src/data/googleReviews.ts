@@ -23,7 +23,7 @@ export const googleTextReviews = [
 ];
 
 // Total reviews on the Google listing (not the number of screenshots above).
-// Read 30 Nov 2026 by Local Falcon API: 14 reviews, average 5.0. Update when Google's count changes.
-export const googleReviewCount = 14;
+// Read 24 Dec 2026 by Local Falcon API: 15 reviews, average 5.0. Update when Google's count changes.
+export const googleReviewCount = 15;
 
 export const reviewSrc = (file: number) => `/assets/hire-now/reviews/review-${String(file).padStart(2, '0')}.webp`;

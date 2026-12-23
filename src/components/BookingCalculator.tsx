@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { isAustralianMobile, newEventId, sendLead } from "../lib/sendLead";
@@ -150,6 +150,22 @@ export default function BookingCalculator() {
   const [phoneError, setPhoneError] = useState(false);
   const [sent, setSent] = useState(false);
 
+  // Each step has a different height, so without this the next step opened above the screen
+  // (532px on a phone). Bring the form card back under the fixed header on every step change and on the sent message.
+  const cardRef = useRef<HTMLDivElement>(null);
+  const lastView = useRef("1");
+  useEffect(() => {
+    const view = sent ? "sent" : String(step);
+    if (lastView.current === view) return;
+    lastView.current = view;
+    // Instant and after layout: a smooth scroll is cancelled when the card changes height under it.
+    const frame = requestAnimationFrame(() => {
+      cardRef.current?.scrollIntoView({ behavior: "instant", block: "start" });
+      cardRef.current?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [step, sent]);
+
   useEffect(() => {
     trackBuildHireEvent("booking_step_view", {
       booking_step: step,
@@ -258,7 +274,7 @@ export default function BookingCalculator() {
           ))}
         </div>
 
-        <div className="bg-background border border-secondary rounded-2xl p-4 md:p-8">
+        <div ref={cardRef} tabIndex={-1} className="bg-background border border-secondary rounded-2xl p-4 md:p-8 scroll-mt-32 outline-none">
 
           {/* ── Step 1: Choose equipment ── */}
           {step === 1 && (

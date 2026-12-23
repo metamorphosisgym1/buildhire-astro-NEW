@@ -152,7 +152,7 @@ BuildHire does not offer wet hire. If you need an operator, you'll need to sourc
 
 ### Who Uses Dry Hire Excavators?
 
-**Owner builders:** Dry hiring a mini excavator for pool excavation, footing work, or service trenching is one of the most cost-effective decisions an owner builder can make. A 2-day hire at $205/day saves $800–$1,600 compared to wet hire.
+**Owner builders:** Dry hiring a mini excavator for pool excavation, footing work, or service trenching is one of the most cost-effective decisions an owner builder can make. A 2-day hire at $205/day saves $790 to $1,990 compared to wet hire.
 
 **Landscapers:** Professional landscapers hire mini excavators for retaining walls, drainage, turf preparation, and garden reshaping. Dry hire gives them the machine when they need it, for as long as they need it.
 
@@ -274,7 +274,7 @@ BuildHire's full-size option is the 14.5T Case CX145C, for bulk earthworks and c
 | Gate access | 0.8T to 1.7T fit most side gates; the 3.5T and 5.5T need a gate wider than about 1,740mm or 1,990mm | Requires large access |
 | Ground pressure | Low — rubber tracks | High — can damage surfaces |
 | Licence (NSW) | None needed (White Card on a construction site) | None needed (White Card on a construction site) |
-| Hire cost | $200–$490/day | $600–$1,500+/day |
+| Hire cost | $200 to $370/day | Our 14.5T is $490/day |
 | Best for | Residential, landscaping, light commercial | Commercial, civil, bulk earthmoving |
 
 ### Which Is Right for Your Project?
@@ -391,7 +391,7 @@ When your project can't wait, BuildHire offers same-day excavator delivery acros
 
 Same-day hire cannot be booked online — it must be arranged by phone. Call BuildHire on 1300 157 882 as early as possible. The earlier you call, the better the chance of securing same-day delivery. BuildHire's team will confirm availability and arrange delivery for the same day.
 
-For next-day delivery, online booking is available 24/7 at buildhire.com.au. Book before 12pm for guaranteed next-day delivery.
+For next-day delivery, online booking is available 24/7 at buildhire.com.au. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney.
 
 ### Same-Day Delivery Coverage
 
@@ -427,7 +427,7 @@ BuildHire's team can process your booking over the phone in under 5 minutes.
 If you're facing an emergency situation — burst pipe, collapsed retaining wall, urgent site preparation — call BuildHire on 1300 157 882. We'll do everything possible to get a machine to your site as quickly as possible.`,
     relatedQuestions: [
       { q: "How do I book same-day excavator hire with BuildHire?", a: "Call BuildHire on 1300 157 882 as early as possible. Same-day hire cannot be booked online and is subject to fleet availability." },
-      { q: "What is the cut-off time for next-day excavator delivery in Sydney?", a: "Book online before 12pm for guaranteed next-day delivery. For same-day delivery, call 1300 157 882 as early as possible." },
+      { q: "What is the cut-off time for next-day excavator delivery in Sydney?", a: "Book a 0.8T to 14.5T excavator online before 12pm for guaranteed next-day delivery. For same-day delivery, call 1300 157 882 as early as possible." },
       { q: "Does BuildHire offer same-day delivery to Western Sydney?", a: "Yes. BuildHire's same-day delivery covers all of Greater Sydney including Western Sydney (Parramatta, Penrith, Blacktown, Liverpool). Call 1300 157 882 to confirm availability." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -516,9 +516,9 @@ The purchase price of a mini excavator is just the beginning. The true cost of o
 
 At BuildHire's daily rate of $205/day for a 1.7T mini excavator:
 
-- 30 days of hire = $8,400
-- 50 days of hire = $14,000
-- 100 days of hire = $28,000
+- 30 days of hire = $6,150
+- 50 days of hire = $10,250
+- 100 days of hire = $20,500
 
 When you factor in the full cost of ownership (not just purchase price), the break-even point is approximately **150–200 days of use per year**. If you use an excavator fewer than 150 days per year, hiring is cheaper.
 
@@ -832,11 +832,11 @@ BuildHire's weekend hire works exactly the same as weekday hire — same rates, 
 
 ### Council Noise Restrictions for Weekend Work
 
-Before hiring an excavator for weekend work, check your local council's noise restrictions. In most NSW councils, construction noise is restricted on Sundays and public holidays. The NSW Protection of the Environment Operations Act 1997 sets standard hours:
+Before hiring an excavator for weekend work, check your local council's noise restrictions. The NSW EPA's Interim Construction Noise Guideline recommends these standard hours for construction work:
 
-- Monday–Friday: 7am–6pm
-- Saturday: 7am–5pm
-- Sunday and public holidays: Prohibited (or restricted to 8am–4pm in some councils)
+- Monday to Friday: 7am to 6pm
+- Saturday: 8am to 1pm
+- Sunday and public holidays: no work
 
 Check your local council's website or call them to confirm the specific hours for your area. Operating an excavator outside permitted hours can result in fines.
 
@@ -1037,7 +1037,7 @@ At the end of your hire, the process is reversed. You position the machine near 
 - Sufficient overhead clearance (minimum 4m for the trailer with machine loaded)
 - A level or gently sloping surface for unloading
 
-If your site has difficult access — narrow driveway, low overhead clearance, or steep gradient — contact BuildHire before booking to confirm the low-loader can access your site.
+If your site has difficult access (narrow driveway, low overhead clearance or steep gradient), contact BuildHire before booking to confirm the low-loader can access your site.
 
 ### If You Need to Transport the Machine Yourself
 
@@ -1628,7 +1628,7 @@ BuildHire's Northern Beaches customers commonly hire excavators for:
 - Landscaping (established gardens requiring careful machine selection)
 - Service trenching (NBN, plumbing, electrical)
 
-Book online at buildhire.com.au or call 1300 157 882 for Northern Beaches excavator hire.`,
+See the suburbs we cover on our [excavator hire Northern Beaches](/service-areas/northern-beaches/) page, or call 1300 157 882.`,
     relatedQuestions: [
       { q: "Does BuildHire deliver to Manly and the Northern Beaches?", a: "Yes. BuildHire delivers to Manly and all Northern Beaches locations. Delivery and collection are quoted for your site and hire dates." },
       { q: "What excavator is best for sandy soil on the Northern Beaches?", a: "The 1.7T mini excavator is ideal for Northern Beaches sandy soil — fast, efficient, and fits through most residential gates." },
@@ -1705,11 +1705,11 @@ Dry hire is the hire of equipment without an operator. When you hire an excavato
 | Cost | Lower (machine only) | Higher (machine + operator) |
 | Flexibility | Hirer controls schedule | Operator's schedule applies |
 | Responsibility | Hirer responsible for operation | Hire company responsible |
-| Licence required | Yes (for some machines) | No |
+| NSW excavator licence | Not needed | Not needed |
 
 ### Why BuildHire Is Dry Hire Only
 
-BuildHire's marketplace model is built around dry hire for several reasons:
+BuildHire only dry hires, for several reasons:
 
 **Pricing transparency:** Dry hire rates are straightforward — machine cost only. Wet hire rates vary based on operator experience, award rates, and overtime — making transparent comparison difficult.
 
@@ -1789,7 +1789,7 @@ If you have workers on site during the excavation, brief them on the exclusion z
 
 Call BuildHire on 1300 157 882 if you have any questions before your hire.`,
     relatedQuestions: [
-      { q: "How much notice does BuildHire need for equipment delivery?", a: "For standard bookings, 24–48 hours notice is recommended. For same-day delivery, call 1300 157 882 as early as possible — subject to fleet availability." },
+      { q: "How much notice does BuildHire need for equipment delivery?", a: "Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. For same-day delivery, call 1300 157 882 as early as possible. It depends on fleet availability." },
       { q: "What happens if my site access is too tight for BuildHire's delivery truck?", a: "Contact BuildHire before booking if you have access concerns. Alternative delivery arrangements may be possible for sites with difficult access." },
       { q: "Can I extend my hire period if the job takes longer than expected?", a: "Yes. Contact BuildHire as soon as possible if you need to extend your hire. Extensions are subject to fleet availability." }
     ],
@@ -1895,7 +1895,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     slug: "owner-builder-excavator-hire-nsw",
     question: "Can an owner builder hire an excavator in NSW?",
     shortAnswer: "Yes. Owner builders in NSW can hire excavators on a dry hire basis. No licence is needed to operate any excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card.",
-    fullAnswer: `## Owner Builder Excavator Hire in NSW\n\nOwner builders are one of BuildHire's most important customer groups. Taking on your own construction project is a significant undertaking, and hiring the right equipment at the right time is critical to keeping your project on schedule and within budget.\n\n### What Is an Owner Builder in NSW?\n\nAn owner builder is a person who builds or renovates their own home without engaging a licensed builder as the principal contractor. In NSW, owner builder permits are issued by NSW Fair Trading for projects over $10,000 in value. The owner builder takes on the legal responsibilities of a licensed builder for the project.\n\n### Can Owner Builders Hire Excavators?\n\nYes. Owner builders can hire excavators from BuildHire on a dry hire basis, the same as any other hirer. There are no restrictions on owner builders hiring construction equipment.\n\n**Licence requirements:**\n- All BuildHire excavators (0.8T, 1T, 1.7T, 3.5T, 5.5T, 14.5T): No licence needed in NSW\n- You must be able to run the machine safely, and on a construction site you need a White Card\n\n### Owner Builder Insurance Requirements\n\nNSW Fair Trading requires owner builders to hold owner builder insurance (also called home warranty insurance) for projects over $20,000. This insurance covers subsequent owners of the property for defects in the work.\n\nFor equipment hire, owner builders should also hold public liability insurance covering the use of hired plant on their site. Check your owner builder insurance policy to confirm it covers hired plant. Some policies require a specific endorsement.\n\n### Common Owner Builder Excavation Tasks\n\nBuildHire's owner builder customers commonly hire excavators for:\n\n**Foundation excavation:** Strip footings, pad footings, and raft slab preparation for new builds and extensions.\n\n**Service trenching:** Water, sewer, stormwater, electrical, gas, and NBN trenches.\n\n**Site preparation:** Clearing, topsoil stripping, and rough grading before construction begins.\n\n**Drainage:** Stormwater systems, ag-pipe, and surface drainage.\n\n**Landscaping:** Retaining walls, level changes, and garden preparation after construction.\n\n### Owner Builder Project Planning Tips\n\n**Sequence your excavation work:** Plan all excavation tasks before hiring the machine. Combining foundation excavation, service trenching, and drainage installation into a single hire period is significantly more cost-effective than multiple separate hires.\n\n**Book in advance:** Owner builder projects often have tight timelines. Book your excavator 1–2 weeks in advance to secure your preferred machine and delivery date.\n\n**Have your plans approved first:** Ensure your building plans and development consent are in place before starting excavation. Excavating without approval can result in stop-work orders and costly remediation.\n\nCall BuildHire on 1300 157 882 or visit buildhire.com.au to discuss your owner builder project.`,
+    fullAnswer: `## Owner Builder Excavator Hire in NSW\n\nOwner builders are one of BuildHire's most important customer groups. Taking on your own construction project is a significant undertaking, and hiring the right equipment at the right time is critical to keeping your project on schedule and within budget.\n\n### What Is an Owner Builder in NSW?\n\nAn owner builder is a person who builds or renovates their own home without engaging a licensed builder as the principal contractor. In NSW, owner builder permits are issued by NSW Fair Trading for projects over $10,000 in value. The owner builder takes on the legal responsibilities of a licensed builder for the project.\n\n### Can Owner Builders Hire Excavators?\n\nYes. Owner builders can hire excavators from BuildHire on a dry hire basis, the same as any other hirer. There are no restrictions on owner builders hiring construction equipment.\n\n**Licence requirements:**\n- All BuildHire excavators (0.8T, 1T, 1.7T, 3.5T, 5.5T, 14.5T): No licence needed in NSW\n- You must be able to run the machine safely, and on a construction site you need a White Card\n\n### Owner Builder Insurance Requirements\n\nHome building compensation cover is no longer available for work an owner builder does. Each licensed contractor you hire directly for residential building work must provide it if their contract is over $20,000 ([NSW Government](https://www.nsw.gov.au/housing-and-construction/building-or-renovating-a-home/owner-builder/working)).\n\nFor equipment hire, owner builders should also hold public liability insurance covering the use of hired plant on their site. Check your public liability policy to confirm it covers hired plant. Some policies require a specific endorsement.\n\n### Common Owner Builder Excavation Tasks\n\nBuildHire's owner builder customers commonly hire excavators for:\n\n**Foundation excavation:** Strip footings, pad footings, and raft slab preparation for new builds and extensions.\n\n**Service trenching:** Water, sewer, stormwater, electrical, gas, and NBN trenches.\n\n**Site preparation:** Clearing, topsoil stripping, and rough grading before construction begins.\n\n**Drainage:** Stormwater systems, ag-pipe, and surface drainage.\n\n**Landscaping:** Retaining walls, level changes, and garden preparation after construction.\n\n### Owner Builder Project Planning Tips\n\n**Sequence your excavation work:** Plan all excavation tasks before hiring the machine. Combining foundation excavation, service trenching, and drainage installation into a single hire period is significantly more cost-effective than multiple separate hires.\n\n**Book in advance:** Owner builder projects often have tight timelines. Book your excavator 1–2 weeks in advance to secure your preferred machine and delivery date.\n\n**Have your plans approved first:** Ensure your building plans and development consent are in place before starting excavation. Excavating without approval can result in stop-work orders and costly remediation.\n\nCall BuildHire on 1300 157 882 or visit buildhire.com.au to discuss your owner builder project.`,
     relatedQuestions: [
       { q: "Does an owner builder need a licence to operate a mini excavator in NSW?", a: "No. No licence is needed to operate any excavator in NSW, including the 3.5T and 5.5T. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "Does owner builder insurance cover hired excavators?", a: "Check your owner builder insurance policy. Some policies require a specific endorsement to cover hired plant. Contact your insurer before hiring." },
@@ -1942,7 +1942,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     slug: "excavator-hire-delivery-nsw",
     question: "How does BuildHire deliver excavators across NSW?",
     shortAnswer: "Delivery and collection are quoted for your site and hire dates. Delivery to Wollongong, the Blue Mountains and other areas outside Sydney is available — call 1300 157 882 for pricing.",
-    fullAnswer: `## BuildHire Excavator Delivery Across NSW\n\nBuildHire's delivery service is one of the key reasons customers choose us over local hire depots. You don't need a trailer, a tow vehicle, or a loading ramp — we bring the machine to your site and take it away when you're done.\n\n### How Delivery Works\n\nBuildHire's delivery driver arrives at your site with the excavator loaded on a low-loader trailer. The driver:\n1. Positions the trailer at a suitable unloading point on or near your site\n2. Lowers the trailer ramps\n3. Drives the excavator off the trailer under its own power\n4. Positions the machine at your preferred starting point\n5. Provides a brief operating handover\n\nAt the end of your hire, the process is reversed. You position the machine near the road or driveway access; the BuildHire driver loads it back onto the trailer.\n\n### Delivery Pricing\n\n**Greater Sydney (all suburbs):** Delivery and collection are quoted for your site and hire dates. Larger machines (5.5T+) via third-party transport, pricing on enquiry.\n\n**Outside Sydney (Wollongong, Illawarra, Blue Mountains):** Priced by distance. Call 1300 157 882 for a quote.\n\n**Rural NSW:** Delivery available to most rural NSW locations. Call 1300 157 882 for a quote.\n\n### Delivery Timing\n\n**Standard delivery:** Book at least 24–48 hours in advance. Delivery is scheduled for the morning of your hire start date (typically 7am–9am).\n\n**Same-day delivery:** Available subject to fleet availability. Call 1300 157 882 as early as possible for same-day delivery.\n\n**After-hours delivery:** Contact BuildHire to discuss after-hours delivery options for urgent projects.\n\n### Site Access Requirements\n\nBuildHire's low-loader delivery truck requires:\n- Minimum 2.5m wide access path from the road to the unloading point\n- Minimum 4m overhead clearance (trees, power lines, awnings)\n- A level or gently sloping surface for unloading\n\nIf your site has difficult access — narrow driveway, low overhead clearance, or steep gradient — contact BuildHire before booking to confirm the low-loader can access your site.\n\n### Delivery to Apartment Buildings and Units\n\nFor apartment buildings and unit complexes, the excavator is typically unloaded on the street or in the car park and walked to the work area. Contact BuildHire to discuss access arrangements for apartment sites.\n\nBook online at buildhire.com.au or call 1300 157 882 to arrange delivery.`,
+    fullAnswer: `## BuildHire Excavator Delivery Across NSW\n\nBuildHire's delivery service is one of the key reasons customers choose us over local hire depots. You don't need a trailer, a tow vehicle, or a loading ramp. We bring the machine to your site and take it away when you're done.\n\n### How Delivery Works\n\nBuildHire's delivery driver arrives at your site with the excavator loaded on a low-loader trailer. The driver:\n1. Positions the trailer at a suitable unloading point on or near your site\n2. Lowers the trailer ramps\n3. Drives the excavator off the trailer under its own power\n4. Positions the machine at your preferred starting point\n5. Provides a brief operating handover\n\nAt the end of your hire, the process is reversed. You position the machine near the road or driveway access; the BuildHire driver loads it back onto the trailer.\n\n### Delivery Pricing\n\n**Greater Sydney (all suburbs):** Delivery and collection are quoted for your site and hire dates. Larger machines (5.5T+) via third-party transport, pricing on enquiry.\n\n**Outside Sydney (Wollongong, Illawarra, Blue Mountains):** Priced by distance. Call 1300 157 882 for a quote.\n\n**Rural NSW:** Delivery available to most rural NSW locations. Call 1300 157 882 for a quote.\n\n### Delivery Timing\n\n**Next-day delivery:** Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Delivery is scheduled for the morning of your hire start date (typically 7am to 9am).\n\n**Same-day delivery:** Available subject to fleet availability. Call 1300 157 882 as early as possible for same-day delivery.\n\n**After-hours delivery:** Contact BuildHire to discuss after-hours delivery options for urgent projects.\n\n### Site Access Requirements\n\nBuildHire's low-loader delivery truck requires:\n- Minimum 2.5m wide access path from the road to the unloading point\n- Minimum 4m overhead clearance (trees, power lines, awnings)\n- A level or gently sloping surface for unloading\n\nIf your site has difficult access (narrow driveway, low overhead clearance or steep gradient), contact BuildHire before booking to confirm the low-loader can access your site.\n\n### Delivery to Apartment Buildings and Units\n\nFor apartment buildings and unit complexes, the excavator is typically unloaded on the street or in the car park and walked to the work area. Contact BuildHire to discuss access arrangements for apartment sites.\n\nBook online at buildhire.com.au or call 1300 157 882 to arrange delivery.`,
     relatedQuestions: [
       { q: "How much does BuildHire charge for excavator delivery in Sydney?", a: "Delivery and collection are quoted for your site and hire dates. This covers both delivery and collection." },
       { q: "Does BuildHire deliver to regional NSW?", a: "Yes. BuildHire delivers to Wollongong, the Illawarra and the Blue Mountains; ask about other areas. Call 1300 157 882 for regional delivery pricing." },
@@ -1957,8 +1957,8 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     slug: "excavator-hire-parramatta",
     question: "Where can I hire an excavator in Parramatta?",
     category: "Location",
-    shortAnswer: "BuildHire delivers excavators directly to Parramatta and all Western Sydney suburbs. Book online for next-day delivery — no depot pickup required.",
-    fullAnswer: `## Excavator Hire in Parramatta\n\nParramatta is one of BuildHire's busiest delivery zones. We service all of Western Sydney including Parramatta, Westmead, Granville, Harris Park, Merrylands, and Woodville.\n\n### Available Equipment\n\n- **0.8T Mini Excavator:** tight residential blocks, garden work, footings\n- **1.7T Mini Excavator:** most popular for Parramatta residential projects\n- **3.5T Excavator:** commercial and civil work in Parramatta CBD surrounds\n- **5.5T and 14.5T Excavators:** larger projects\n\n### Delivery to Parramatta\n\nDelivery and collection are quoted for your site and hire dates. Next-day delivery available for bookings placed before 12pm. Call 1300 157 882 or book online at buildhire.com.au.`,
+    shortAnswer: "BuildHire delivers excavators directly to Parramatta and all Western Sydney suburbs, no depot pickup needed. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery.",
+    fullAnswer: `## Excavator Hire in Parramatta\n\nParramatta is one of BuildHire's busiest delivery zones. We service all of Western Sydney including Parramatta, Westmead, Granville, Harris Park, Merrylands, and Woodville.\n\n### Available Equipment\n\n- **0.8T Mini Excavator:** tight residential blocks, garden work, footings\n- **1.7T Mini Excavator:** most popular for Parramatta residential projects\n- **3.5T Excavator:** commercial and civil work in Parramatta CBD surrounds\n- **5.5T and 14.5T Excavators:** larger projects\n\n### Delivery to Parramatta\n\nDelivery and collection are quoted for your site and hire dates. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 or book online at buildhire.com.au.\n\nSee our [excavator hire Parramatta](/service-areas/parramatta/) page for local delivery details.`,
     relatedQuestions: [
       { q: "How much does excavator hire cost in Parramatta?", a: "From $205/day for a 1.7T mini excavator, plus delivery and collection quoted for your site." },
       { q: "Does BuildHire deliver to Parramatta on weekends?", a: "Yes, weekend delivery is available. Book before 12pm Friday for Saturday delivery." }
@@ -2042,7 +2042,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     question: "What equipment do owner-builders typically need to hire?",
     category: "Persona",
     shortAnswer: "Owner-builders in NSW typically hire mini excavators for footings and drainage, and mini dumpers for moving materials on site.",
-    fullAnswer: `## Equipment Hire Guide for Owner-Builders in NSW\n\nAs an owner-builder, you're managing your own build, which means sourcing your own plant and equipment. Here's what most owner-builders hire at each stage.\n\n### Site Preparation\n\n- **Mini Excavator (1.7T):** strip topsoil, excavate footings, dig drainage\n\n### Slab and Footings\n\n- **Mini Excavator:** trench footings, excavate for slab\n- **Mini Dumper:** move concrete, gravel, and sand\n\n### Landscaping and Finishing\n\n- **Mini Excavator:** retaining walls, garden beds, drainage\n- **Mini Dumper:** move soil, mulch, and gravel\n\n### Booking Tips\n\n- Book at least 48 hours in advance for guaranteed next-day delivery\n- Confirm site access before booking (2.5m wide, 4m overhead clearance)\n- Check your owner-builder permit covers the scope of work\n\nBook online at buildhire.com.au or call 1300 157 882.`,
+    fullAnswer: `## Equipment Hire Guide for Owner-Builders in NSW\n\nAs an owner-builder, you're managing your own build, which means sourcing your own plant and equipment. Here's what most owner-builders hire at each stage.\n\n### Site Preparation\n\n- **Mini Excavator (1.7T):** strip topsoil, excavate footings, dig drainage\n\n### Slab and Footings\n\n- **Mini Excavator:** trench footings, excavate for slab\n- **Mini Dumper:** move concrete, gravel, and sand\n\n### Landscaping and Finishing\n\n- **Mini Excavator:** retaining walls, garden beds, drainage\n- **Mini Dumper:** move soil, mulch, and gravel\n\n### Booking Tips\n\n- Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery\n- Confirm site access before booking (2.5m wide, 4m overhead clearance)\n- Check your owner-builder permit covers the scope of work\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "What size excavator do I need as an owner-builder?", a: "A 1.7T mini excavator suits most owner-builder jobs — footings, drainage, landscaping. Upgrade to 3.5T for larger excavations." },
       { q: "Can an owner-builder operate a hired excavator without a licence?", a: "Yes. No licence is needed to operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card." }

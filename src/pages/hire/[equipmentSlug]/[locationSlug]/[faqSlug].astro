@@ -3,7 +3,7 @@ import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
 import StickyBottomBar from '../../../../components/StickyBottomBar';
-import { equipment } from '../../../../data/equipment';
+import { hirePageEquipment } from '../../../../data/equipment';
 import { locations } from '../../../../data/locations';
 
 export function generateSlug(text: string) {
@@ -14,7 +14,7 @@ export function generateSlug(text: string) {
 }
 
 export async function getStaticPaths() {
-  return equipment.flatMap(item =>
+  return hirePageEquipment.flatMap(item =>
     // Priority filter: only build 15 priority locations to stay within Netlify build limits
     locations.filter(l => ['sydney','parramatta','penrith','liverpool','campbelltown','blacktown','castle-hill','hornsby','sutherland','chatswood','wollongong','inner-west','northern-beaches','eastern-suburbs'].includes(l.slug)).flatMap(location =>
       item.faqs.map(faq => ({

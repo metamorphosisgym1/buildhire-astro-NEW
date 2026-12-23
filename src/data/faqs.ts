@@ -33,7 +33,7 @@ export const faqs: FAQ[] = [
   {
     slug: "how-do-i-book-equipment-hire-with-buildhire",
     question: "How do I book equipment hire with BuildHire?",
-    answer: "You can book with BuildHire by calling 1300 157 882 or submitting an enquiry through the website. Delivery across Greater Sydney is subject to availability. You will need to provide your delivery address, hire dates, and a valid ID.",
+    answer: "You can book with BuildHire by calling 1300 157 882 or submitting an enquiry through the website. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. You will need to provide your delivery address, hire dates, and a valid ID.",
     category: "Pricing & Booking"
   },
   {
@@ -46,7 +46,7 @@ export const faqs: FAQ[] = [
   {
     slug: "does-buildhire-offer-next-day-delivery",
     question: "Does BuildHire offer next-day delivery?",
-    answer: "Yes. BuildHire offers next-day delivery for all bookings placed before 12pm Monday to Friday. We deliver across Greater Sydney and most of NSW. Call 1300 157 882 to confirm availability for your specific location.",
+    answer: "Yes. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. The 0.8T to 5.5T are also guaranteed next day to Wollongong and the Blue Mountains. For anywhere else in NSW, call 1300 157 882 to confirm timing.",
     category: "Delivery & Logistics"
   },
   {
@@ -164,7 +164,7 @@ export const faqs: FAQ[] = [
   {
     slug: "what-is-dry-hire",
     question: "What is dry hire?",
-    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $200 a day in Sydney. It costs less than hiring with an operator. Book before 12pm for guaranteed next-day delivery. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
+    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $200 a day in Sydney. It costs less than hiring with an operator. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
     category: "Dry Hire vs Wet Hire"
   },
   {
@@ -199,7 +199,7 @@ export const faqs: FAQ[] = [
   {
     slug: "how-far-in-advance-do-i-need-to-book",
     question: "How far in advance do I need to book equipment?",
-    answer: "For next-day delivery, bookings must be placed before 12pm the day prior. For weekend hires, we recommend booking by Thursday. During peak periods (spring and summer), booking 2–3 days in advance is recommended to guarantee availability. Call 1300 157 882 to check current availability.",
+    answer: "Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. For Saturday delivery, book before 12pm Friday. In spring and summer, booking a few days ahead helps you get the machine you want. Call 1300 157 882 to check current availability.",
     category: "General"
   },
   {
@@ -223,7 +223,7 @@ export const faqs: FAQ[] = [
   {
     slug: "does-buildhire-operate-on-weekends",
     question: "Does BuildHire operate on weekends?",
-    answer: "Yes, BuildHire delivers and collects equipment on weekends. Weekend delivery availability is subject to scheduling — call 1300 157 882 or book online to confirm weekend availability for your area. We recommend booking weekend hires by Thursday to guarantee delivery.",
+    answer: "Yes, BuildHire delivers and collects equipment on weekends. For Saturday delivery, book before 12pm Friday. For Sunday delivery, book before 12pm Saturday. Book online or call 1300 157 882.",
     category: "General"
   },
 
@@ -253,7 +253,7 @@ export const faqs: FAQ[] = [
   { slug: "what-areas-does-buildhire-deliver-to", question: "What areas does BuildHire deliver to?", answer: "BuildHire delivers to all major Sydney suburbs and nearby areas including Wollongong and the Blue Mountains, and beyond. Delivery charges may vary for regional locations. Call 1300 157 882 to confirm delivery availability and pricing for your area.", category: "Delivery & Logistics" },
   { slug: "how-long-does-delivery-take", question: "How long does equipment delivery take?", answer: "For next-day delivery, book before 12pm the day prior. Delivery is typically completed in the morning between 7am and 12pm, though exact times depend on the delivery schedule. You will receive a call from the driver with an estimated arrival time on the morning of delivery.", category: "Delivery & Logistics" },
   { slug: "can-buildhire-deliver-to-a-construction-site", question: "Can BuildHire deliver to a construction site?", answer: "Yes, BuildHire regularly delivers to active construction sites. Please ensure there is a clear, safe area for the delivery truck to unload. If the site has restricted access or specific delivery requirements, contact us when booking to discuss logistics.", category: "Delivery & Logistics" },
-  { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "BuildHire is primarily a delivery service and does not operate a customer pick-up depot. All equipment is delivered and collected by our team. This ensures the machine is transported safely and correctly, and that you receive a full briefing on operation at the time of delivery.", category: "Delivery & Logistics" },
+  { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "Yes, by arrangement. Excavators and the mini dumper can be collected from our Arncliffe yard, and a plant trailer for the 1.7T is $50/day incl GST. Most customers have the machine delivered. Call 1300 157 882 to arrange a pick-up time.", category: "Delivery & Logistics" },
   { slug: "what-do-i-need-to-prepare-for-equipment-delivery", question: "What do I need to prepare for equipment delivery?", answer: "Ensure there is a clear, level area for the delivery truck to park and unload. The driveway or street access should accommodate a large tilt-tray truck. Remove any obstacles from the delivery path. Have a valid ID ready for the driver. Ensure someone is on site at the time of delivery to receive the machine and sign the hire agreement.", category: "Delivery & Logistics" },
 
   // Plumbing & Trenching
@@ -271,7 +271,7 @@ export const faqs: FAQ[] = [
   { slug: "how-deep-do-you-need-to-excavate-for-a-concrete-driveway", question: "How deep do you need to excavate for a concrete driveway?", answer: "For a standard residential concrete driveway, you typically need to excavate 150–200mm below the finished surface level. This allows for 100mm of compacted road base and 100mm of concrete. The exact depth depends on the existing ground level and the required finished height.", category: "Equipment Selection" },
 
   // Builder-specific
-  { slug: "what-excavator-for-footing-excavation", question: "What size excavator is best for footing excavation?", answer: "For standard residential footing excavation, a 1.7T or 3.5T excavator is most commonly used. The 1.7T is ideal for smaller footprints and tighter sites. The 3.5T is faster for larger slabs and provides more reach for deeper footings. Both machines are available for next-day delivery across Sydney.", category: "Equipment Selection", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
+  { slug: "what-excavator-for-footing-excavation", question: "What size excavator is best for footing excavation?", answer: "For standard residential footing excavation, a 1.7T or 3.5T excavator is most commonly used. The 1.7T is ideal for smaller footprints and tighter sites. The 3.5T is faster for larger slabs and provides more reach for deeper footings. Book either one before 12pm for guaranteed next-day delivery across Sydney.", category: "Equipment Selection", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "can-an-excavator-dig-a-basement", question: "Can an excavator dig a basement?", answer: "Yes, excavators are the primary tool for basement excavation. The 5.5T excavator is most commonly used for residential basement work, providing the reach and bucket capacity needed for efficient bulk excavation. For very deep basements or large commercial projects, larger machines may be required. Contact us to discuss your specific requirements.", category: "Equipment Selection", relatedEquipment: ["5-5t-excavator"] },
   { slug: "how-long-does-it-take-to-excavate-a-house-slab", question: "How long does it take to excavate for a house slab?", answer: "For a standard residential house slab (15m x 10m, 300mm deep), excavation typically takes 4 to 8 hours with a 3.5T excavator. Harder ground, rock, or restricted access can extend this. Having skip bins or trucks ready for continuous spoil removal significantly speeds up the process.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator"] },
 
@@ -288,14 +288,14 @@ export const faqs: FAQ[] = [
 
   // NSW Specific
   { slug: "do-i-need-council-approval-to-excavate-in-nsw", question: "Do I need council approval to excavate in NSW?", answer: "For most residential excavation work (pools, landscaping, driveways), council approval is not required as long as the work is within the scope of exempt development under the NSW State Environmental Planning Policy. However, for significant earthworks, retaining walls over 1m, or work near heritage items, a Development Application (DA) may be required. Check with your local council before starting.", category: "Licensing & Legal" },
-  { slug: "what-are-the-noise-restrictions-for-excavation-in-nsw", question: "What are the noise restrictions for excavation work in NSW?", answer: "In NSW, construction noise is regulated by the NSW Environment Protection Authority (EPA). Standard residential construction hours are Monday to Friday 7am–6pm, Saturday 7am–5pm, and Sunday/public holidays no work. Some councils have stricter local requirements. Always check with your local council for specific noise restrictions in your area.", category: "Licensing & Legal" },
+  { slug: "what-are-the-noise-restrictions-for-excavation-in-nsw", question: "What are the construction hours and noise restrictions in NSW?", answer: "Standard construction hours in NSW are Monday to Friday 7am to 6pm and Saturday 8am to 1pm, with no work on Sundays or public holidays. These are the recommended standard hours in the NSW EPA's Interim Construction Noise Guideline, which counts excavation as construction work. Your council or your development consent can set different hours, so check both before you start the machine.", category: "Licensing & Legal" },
 
   // Specific Suburbs
-  { slug: "excavator-hire-western-sydney", question: "Does BuildHire deliver excavators to Western Sydney?", answer: "Yes, BuildHire delivers excavators to all Western Sydney suburbs including Parramatta, Blacktown, Penrith, Liverpool, Campbelltown, Castle Hill, and surrounding areas. Next-day delivery is available for bookings placed before 12pm. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-northern-beaches", question: "Does BuildHire deliver excavators to the Northern Beaches?", answer: "Yes, BuildHire delivers excavators to the Northern Beaches including Manly, Dee Why, Brookvale, Frenchs Forest, and surrounding areas. Next-day delivery is available. Delivery charges apply. Call 1300 157 882 to confirm delivery availability and pricing for your specific suburb.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-sutherland-shire", question: "Does BuildHire deliver excavators to the Sutherland Shire?", answer: "Yes, BuildHire delivers excavators to the Sutherland Shire including Sutherland, Cronulla, Miranda, Caringbah, and Engadine. Next-day delivery is available for bookings placed before 12pm. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-hills-district", question: "Does BuildHire deliver excavators to the Hills District?", answer: "Yes, BuildHire delivers excavators to the Hills District including Castle Hill, Baulkham Hills, Kellyville, Rouse Hill, and surrounding areas. Next-day delivery is available. Call 1300 157 882 to confirm delivery availability for your suburb.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-south-western-sydney", question: "Does BuildHire deliver excavators to South Western Sydney?", answer: "Yes, BuildHire delivers excavators to South Western Sydney including Liverpool, Campbelltown, Narellan, Camden, Oran Park, Leppington, and surrounding growth corridor suburbs. Next-day delivery is available. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
+  { slug: "excavator-hire-western-sydney", question: "Does BuildHire deliver excavators to Western Sydney?", answer: "Yes, BuildHire delivers excavators to all Western Sydney suburbs including Parramatta, Blacktown, Penrith, Liverpool, Campbelltown, Castle Hill, and surrounding areas. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
+  { slug: "excavator-hire-northern-beaches", question: "Does BuildHire deliver excavators to the Northern Beaches?", answer: "Yes, BuildHire delivers excavators to the Northern Beaches including Manly, Dee Why, Brookvale, Frenchs Forest, and surrounding areas. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Delivery charges apply. Call 1300 157 882 to confirm delivery availability and pricing for your specific suburb.", category: "Delivery & Logistics" },
+  { slug: "excavator-hire-sutherland-shire", question: "Does BuildHire deliver excavators to the Sutherland Shire?", answer: "Yes, BuildHire delivers excavators to the Sutherland Shire including Sutherland, Cronulla, Miranda, Caringbah, and Engadine. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
+  { slug: "excavator-hire-hills-district", question: "Does BuildHire deliver excavators to the Hills District?", answer: "Yes, BuildHire delivers excavators to the Hills District including Castle Hill, Baulkham Hills, Kellyville, Rouse Hill, and surrounding areas. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 to confirm delivery availability for your suburb.", category: "Delivery & Logistics" },
+  { slug: "excavator-hire-south-western-sydney", question: "Does BuildHire deliver excavators to South Western Sydney?", answer: "Yes, BuildHire delivers excavators to South Western Sydney including Liverpool, Campbelltown, Narellan, Camden, Oran Park, Leppington, and surrounding growth corridor suburbs. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
   { slug: "excavator-hire-wollongong", question: "Does BuildHire deliver excavators to Wollongong?", answer: "Yes, BuildHire delivers excavators to Wollongong and the Illawarra region including Shellharbour, Kiama, and surrounding areas. Delivery charges apply for regional locations. Call 1300 157 882 to confirm delivery availability and pricing.", category: "Delivery & Logistics" },
 
   // Industry Specific
