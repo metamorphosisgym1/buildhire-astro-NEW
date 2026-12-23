@@ -322,7 +322,7 @@ If the machine develops a fault, makes unusual noises, or you're unsure about an
     shortAnswer: "Yes. BuildHire offers same-day excavator delivery in Sydney subject to fleet availability. Call 1300 157 882 as early as possible for same-day hire.",
     fullAnswer: `## Same-Day Excavator Hire in Sydney
 
-When your project can't wait, BuildHire offers same-day excavator delivery across Greater Sydney subject to fleet availability. It depends on which machines are free that day, so call with the size you need, from the 0.8T to the 14.5T.
+When your project can't wait, BuildHire offers same-day excavator delivery across Greater Sydney subject to fleet availability. It depends on which machines are free that day, so call with the size you need.
 
 ### How to Book Same-Day Excavator Hire
 
@@ -431,7 +431,7 @@ The hire vs buy decision for an excavator comes down to one question: how many d
 
 ### The True Cost of Buying an Excavator
 
-The purchase price is only the first cost. Get a current quote for each of these before you decide:
+The purchase price is only the first cost. Price up each of these before you decide:
 
 - The machine itself, new or used
 - Insurance for the machine
@@ -742,7 +742,7 @@ BuildHire's weekend hire works exactly the same as weekday hire: same rates, sam
 
 **Weekend hire duration options:**
 - Saturday only (1 day)
-- Sunday only (1 day). Check the hours further down first: the NSW guideline recommends no construction work on Sundays
+- Sunday only (1 day). The NSW EPA guideline recommends no construction work on Sundays, so check your council's rules before you book
 - Saturday to Sunday (2 days, booked as a 2-day hire)
 - Friday to Monday (4 days, good value for longer weekend projects)
 
@@ -852,7 +852,7 @@ BuildHire carries insurance on the machines themselves, covering the physical as
 
 ### What Insurance Do You Need as the Hirer?
 
-**Public Liability Insurance (mandatory):**
+**Public Liability Insurance (listed in our hire terms):**
 Public liability insurance covers third-party bodily injury or property damage caused by the excavator during your hire period. If the machine damages a neighbour's fence, strikes an underground service, or injures a bystander, your public liability insurance covers the claim.
 
 BuildHire recommends a minimum of $10 million public liability cover. Most home and contents policies do not cover commercial equipment hire. Check your policy before hiring.
@@ -861,7 +861,7 @@ BuildHire recommends a minimum of $10 million public liability cover. Most home 
 
 **Contractors and tradies:** Your existing public liability policy (typically $5 to 20 million) should cover hired plant. Check your policy wording. Some policies exclude hired-in plant or require a specific endorsement.
 
-**Hired-in Plant Insurance (optional but recommended):**
+**Hired-in Plant Insurance (listed in our hire terms):**
 Hired-in plant insurance covers damage to the excavator itself while it's in your care. If the machine is damaged during your hire period (struck by another vehicle, rolled on a slope, or damaged by operator error) hired-in plant insurance covers the repair cost.
 
 Without hired-in plant insurance, you pay for repairs yourself. BuildHire's [hire terms](/terms/#schedule) list what you are responsible for.
@@ -1243,7 +1243,7 @@ Solar installers and electricians often combine solar cable trenching with other
 Call BuildHire on 1300 157 882 or book online at buildhire.com.au to arrange your solar trenching hire.`,
     relatedQuestions: [
       { q: "How deep does a solar cable trench need to be in NSW?", a: "Solar cable in conduit must be a minimum of 300mm deep. Direct burial cable requires 500mm minimum depth under AS/NZS 3000." },
-      { q: "What excavator is best for solar battery storage cable trenching?", a: "The 0.8T or 1T mini excavator is ideal, compact enough for residential sites, no licence required, and fast enough to complete a standard solar trench in 1 to 2 hours." }
+      { q: "What excavator is best for solar battery storage cable trenching?", a: "The 0.8T or 1T mini excavator is ideal. It is compact enough for residential sites, needs no licence and can complete a standard solar trench in 1 to 2 hours." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
@@ -1397,7 +1397,7 @@ For subdivision projects, BuildHire recommends hiring the excavator for the full
 
 Call BuildHire on 1300 157 882 to discuss your subdivision project and arrange a hire quote.`,
     relatedQuestions: [
-      { q: "What excavator is best for service trenching in a residential subdivision?", a: "The 1.7T mini excavator is the standard choice for subdivision service trenching, fast, accurate, and compact enough to work between services." },
+      { q: "What excavator is best for service trenching in a residential subdivision?", a: "The 1.7T mini excavator is the standard choice for subdivision service trenching. It is fast, accurate and compact enough to work between services." },
       { q: "Does BuildHire offer weekly rates for subdivision projects?", a: "Yes. BuildHire offers a weekly rate that costs less than seven daily rates. Call 1300 157 882 for a quote." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -1557,7 +1557,7 @@ BuildHire's Northern Beaches customers commonly hire excavators for:
 See the suburbs we cover on our [excavator hire Northern Beaches](/service-areas/northern-beaches/) page, or call 1300 157 882.`,
     relatedQuestions: [
       { q: "Does BuildHire deliver to Manly and the Northern Beaches?", a: "Yes. BuildHire delivers to Manly and all Northern Beaches locations. Delivery and collection are quoted for your site and hire dates." },
-      { q: "What excavator is best for sandy soil on the Northern Beaches?", a: "The 1.7T mini excavator is ideal for Northern Beaches sandy soil, fast, efficient, and fits through most residential gates." },
+      { q: "What excavator is best for sandy soil on the Northern Beaches?", a: "The 1.7T mini excavator is ideal for Northern Beaches sandy soil. It is fast, efficient and fits through most residential gates." },
       { q: "Are Northern Beaches sites typically easy or difficult for excavator access?", a: "Northern Beaches properties often have steep driveways, narrow passages, and established gardens. BuildHire's 0.8T and 1T mini excavators are ideal for tight access sites." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -1981,7 +1981,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     fullAnswer: `## How to Choose an Excavator Hire Company in NSW\n\nWith dozens of equipment hire companies in NSW, here's what separates a good hire experience from a bad one.\n\n### 1. Machine Condition\n\nAsk how old the fleet is. Late-model machines (under 5 years) are more reliable, have better safety features, and are easier to operate. Most of BuildHire's excavators are Yanmar machines.\n\n### 2. Delivery Included or Extra?\n\nMany hire companies charge extra for delivery, or require you to self-collect. Delivery and collection are quoted for your site and hire dates.\n\n### 3. Online Booking\n\nCan you book online in minutes, or do you need to call and wait for a quote? BuildHire offers online booking in 60 seconds.\n\n### 4. Transparent Pricing\n\nAre prices published online, or do you need to request a quote? BuildHire publishes all hire rates online.\n\n### 5. Operator Support\n\nWhat happens if you have a problem on site? BuildHire provides 24/7 phone support for customers.\n\n### 6. Insurance\n\nIs the machine covered by the hire company's insurance, or do you need your own? BuildHire's machines are covered by our fleet insurance.\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "What questions should I ask an excavator hire company?", a: "Ask about machine age, delivery cost, insurance coverage, operator support, and cancellation policy." },
-      { q: "Is it better to hire from a specialist or a general hire company?", a: "Specialist earthmoving hire companies like BuildHire typically have newer machines, better operator support, and more competitive pricing for excavation work." }
+      { q: "Is it better to hire from a specialist or a general hire company?", a: "For excavation work, a specialist makes sense. BuildHire hires excavators from 0.8T to 14.5T and publishes its day rates online." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },

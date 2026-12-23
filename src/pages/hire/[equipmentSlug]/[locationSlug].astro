@@ -23,6 +23,7 @@ const title = `${item.name} Hire in ${location.name} | From ${item.price} | Buil
 // Will has not confirmed (portal d1f0c703) stay subject to availability.
 const regionalNextDay = ['wollongong', 'blue-mountains'].includes(location.slug) && item.slug !== '14-5t-excavator';
 const nextDay = regionalNextDay || !['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'].includes(location.region);
+const brand = item.slug === '1t-mini-excavator' ? 'Kubota' : item.slug === '14-5t-excavator' ? 'Case' : 'Yanmar';
 const deliveryAnswer = nextDay
   ? `Yes. Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed. Delivery and collection are quoted for your site.`
   : `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`;
@@ -209,7 +210,7 @@ const faqSchema = {
               ? { icon: "🚛", title: "Guaranteed Next-Day Delivery", desc: `Book before 12pm and it is on your ${location.name} site the next day.` }
               : { icon: "🚛", title: "Delivery Subject to Availability", desc: `Share your site and hire details so BuildHire can confirm transport to ${location.name}.` },
             { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
+            { icon: "🔧", title: "Well-Maintained Fleet", desc: `Low-hour ${brand} machines serviced to the highest standards.` },
             { icon: "📞", title: "24/7 Support", desc: "Round-the-clock support if anything comes up on site." }
           ].map(item => (
             <div class="text-center p-6 bg-[var(--color-bg)] rounded-xl">
