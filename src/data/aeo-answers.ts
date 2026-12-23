@@ -123,69 +123,6 @@ BuildHire can deliver an excavator and a mini dumper for pool excavation project
     schema: { type: "FAQPage", speakable: true }
   },
   {
-    slug: "what-is-dry-hire-excavator",
-    question: "What is dry hire for an excavator?",
-    shortAnswer: "Dry hire means hiring an excavator without an operator. You operate the machine yourself. BuildHire is a dry hire only service. We deliver the machine to your site and you operate it.",
-    fullAnswer: `## What Is Dry Hire for an Excavator?
-
-Dry hire is a term used in the construction equipment industry to describe hiring a machine without an operator. When you dry hire an excavator, the hire company delivers the machine to your site, and you, or someone on your team, operate it for the duration of the hire period.
-
-BuildHire is a dry hire only service. We do not provide operators. We deliver the machine, hand it over with a full operating briefing, and collect it when you're done.
-
-### Dry Hire vs Wet Hire: What's the Difference?
-
-**Dry hire:** Machine only. You operate it. You are responsible for safe operation, meeting your site's safety rules, and any damage caused by operator error.
-
-**Wet hire:** Machine plus an operator provided by the hire company. The operator drives the machine; you direct the work. The hire company retains responsibility for the operator's conduct.
-
-BuildHire does not offer wet hire. If you need an operator, you'll need to source one separately, either through a labour hire company or by engaging a licensed subcontractor.
-
-### Why Dry Hire Is Better for Most Projects
-
-**Cost:** Dry hire is significantly cheaper than wet hire. A wet hire excavator with operator typically costs $600 to $1,200/day in Sydney. BuildHire's dry hire rates start from $200/day for the same machine: a saving of $400 to $1,000 per day.
-
-**Flexibility:** With dry hire, you control the pace, the method, and the schedule. You're not waiting for an operator to arrive, coordinating around their availability, or paying for idle time while you prepare the site.
-
-**Autonomy:** For experienced operators, dry hire is simply more efficient. You know your site, your project, and your requirements better than any operator who's never been there before.
-
-**No licence needed:** In NSW, no licence is needed to operate an excavator. That covers BuildHire's 0.8T, 1T, and 1.7T mini excavators and every larger machine we hire out. You must be able to run the machine safely, and on a construction site you need a White Card.
-
-### Who Uses Dry Hire Excavators?
-
-**Owner builders:** Dry hiring a mini excavator for pool excavation, footing work, or service trenching is one of the most cost-effective decisions an owner builder can make. A 2-day hire at $205/day saves $790 to $1,990 compared to wet hire.
-
-**Landscapers:** Professional landscapers hire mini excavators for retaining walls, drainage, turf preparation, and garden reshaping. Dry hire gives them the machine when they need it, for as long as they need it.
-
-**Builders and contractors:** Experienced operators hire BuildHire's 3.5T and 5.5T excavators for commercial projects, site preparation, and civil works.
-
-**Tradies:** Plumbers, electricians, and NBN installers hire mini excavators for service trenching. The 0.8T and 1T are compact enough for residential properties and don't require a licence.
-
-### What BuildHire Provides with Every Dry Hire
-
-When you hire an excavator from BuildHire, you receive:
-- The machine delivered to your site on a low-loader trailer
-- A full operating handover from the delivery driver (controls, safety checks, operating tips)
-- Contact number for BuildHire's team during your hire period
-- Collection from your site at the end of hire
-
-BuildHire does not provide a safety officer, a site supervisor, or an operator. Safe operation of the machine is your responsibility.
-
-### Is Dry Hire Right for You?
-
-If you have some experience operating excavators or similar plant, can run the machine safely, and want to control your own schedule and costs, dry hire from BuildHire is the right choice.
-
-If you have no experience operating excavators and are uncomfortable operating the machine yourself, consider hiring an experienced operator separately to work alongside your BuildHire machine.
-
-Call BuildHire on 1300 157 882 to discuss your project and confirm the right machine for your needs.`,
-    relatedQuestions: [
-      { q: "Does BuildHire offer wet hire (with operator)?", a: "No. BuildHire is a dry hire only service. We deliver the machine to your site and you operate it. We do not provide operators." },
-      { q: "Is dry hire cheaper than wet hire?", a: "Yes, significantly. Wet hire rates for an excavator with operator typically range from $600 to $1,200/day in Sydney. BuildHire's dry hire rates start from $200/day for the same machine." },
-      { q: "Do I need experience to dry hire an excavator?", a: "Some experience is helpful but not required for smaller machines. BuildHire provides full operating instructions with every hire. Our 0.8T and 1T mini excavators are straightforward to operate." },
-      { q: "Who is responsible for safe operation in a dry hire arrangement?", a: "In a dry hire arrangement, the hirer is responsible for safe operation of the machine. BuildHire provides operating instructions and a handover briefing, but safe operation is the hirer's responsibility." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
     slug: "how-to-book-excavator-hire-online",
     question: "How do I book an excavator hire online?",
     shortAnswer: "Book an excavator online at buildhire.com.au in under 2 minutes. Select your machine, choose your hire dates, enter your delivery address, and pay securely online. Available 24/7.",
@@ -1675,56 +1612,6 @@ Book online at buildhire.com.au or call 1300 157 882 for Inner West excavator hi
       { q: "Is there sandstone rock in the Inner West of Sydney?", a: "Yes. Hawkesbury Sandstone is common in the Inner West. Rock depth varies by property. It can be encountered at 300 to 500mm in some areas. A hydraulic rock breaker attachment is required for rock excavation." },
       { q: "Does BuildHire offer hydraulic rock breaker hire for Inner West projects?", a: "Contact BuildHire on 1300 157 882 about hydraulic rock breaker attachment availability for Inner West excavation projects." },
       { q: "Does BuildHire deliver to Marrickville and Leichhardt?", a: "Yes. BuildHire delivers to Marrickville, Leichhardt, and all Inner West locations. Delivery and collection are quoted for your site and hire dates." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "what-is-dry-hire",
-    question: "What is dry hire and how is it different from wet hire?",
-    shortAnswer: "Dry hire means you hire the equipment without an operator. You or your team operate the machine. BuildHire is a dry hire only platform. Wet hire includes an operator provided by the hire company.",
-    fullAnswer: `## What Is Dry Hire?
-
-Dry hire is the hire of equipment without an operator. When you hire an excavator on a dry hire basis from BuildHire, you receive the machine, delivered to your site, and you (or your team) operate it. The hire company provides the machine; you provide the labour.
-
-### Dry Hire vs Wet Hire: The Key Differences
-
-| Feature | Dry Hire | Wet Hire |
-|---|---|---|
-| Operator | Provided by hirer | Provided by hire company |
-| Cost | Lower (machine only) | Higher (machine + operator) |
-| Flexibility | Hirer controls schedule | Operator's schedule applies |
-| Responsibility | Hirer responsible for operation | Hire company responsible |
-| NSW excavator licence | Not needed | Not needed |
-
-### Why BuildHire Is Dry Hire Only
-
-BuildHire only dry hires, for several reasons:
-
-**Pricing transparency:** Dry hire rates are straightforward: machine cost only. Wet hire rates vary based on operator experience, award rates, and overtime, making transparent comparison difficult.
-
-**Flexibility:** Dry hire gives you complete control over your schedule. You can start early, work late, and take breaks when you choose, without coordinating with an operator.
-
-**Cost efficiency:** For hirers who can operate the equipment themselves (or have qualified operators on their team), dry hire is significantly cheaper than wet hire.
-
-### Do I Need a Licence for Dry Hire Equipment?
-
-No. There is no NSW licence for operating an excavator, whatever its size. That covers BuildHire's 0.8T, 1T and 1.7T mini excavators, the 3.5T and 5.5T excavators, and the 14.5T.
-
-Whoever runs the machine must be able to operate it safely, and anyone doing construction work needs a White Card. Commercial sites may also ask for an excavator ticket or a verification of competency as their own site rule. If you are unsure, call us on 1300 157 882 before you book.
-
-### Who Uses Dry Hire?
-
-Dry hire is ideal for:
-- **Experienced operators** who need a machine without the cost of wet hire
-- **Owner builders** running their own projects
-- **Contractors** who have qualified operators on their team
-- **Landscapers and trades** hiring mini excavators for residential jobs
-
-Call BuildHire on 1300 157 882 to discuss whether dry hire is right for your project.`,
-    relatedQuestions: [
-      { q: "Does BuildHire offer wet hire (with operator)?", a: "No. BuildHire is a dry hire only platform. All equipment is hired without an operator." },
-      { q: "Do I need a licence to hire a 1.7T mini excavator from BuildHire?", a: "No. No licence is needed to operate an excavator in NSW, including BuildHire's 0.8T, 1T, and 1.7T mini excavators. You must be able to run it safely, and on a construction site you need a White Card." },
-      { q: "What licence do I need to operate a 3.5T excavator in NSW?", a: "None. There is no NSW licence for operating an excavator, including the 3.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
