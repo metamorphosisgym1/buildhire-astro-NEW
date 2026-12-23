@@ -1,20 +1,20 @@
 import { pickMachine } from "../lib/pickMachine";
 import { useState } from "react";
-const sv08Img = "/assets/sv08-excavator.png";
-const kubotaU10Img = "/assets/kubota-u10-5-branded.webp";
-const vio17Img = "/assets/vio17-excavator.png";
+const sv08Img = "/assets/sv08-excavator-800.webp";
+const kubotaU10Img = "/assets/kubota-u10-5-branded-800.webp";
+const vio17Img = "/assets/vio17-excavator-800.webp";
 
-const vio35Img = "/assets/vio35-excavator.png";
-const vio55Img = "/assets/vio55-excavator.png";
-const vio80Img = "/assets/vio80-excavator.png";
+const vio35Img = "/assets/vio35-excavator-800.webp";
+const vio55Img = "/assets/vio55-excavator-800.webp";
+const vio80Img = "/assets/vio80-excavator-800.webp";
 const loaderImg = "/assets/wheel-loader.webp";
 const skidsteerImg = "/assets/skidsteer-lilac.webp";
 const backhoeImg = "/assets/backhoe-loader.webp";
 const miniDumperImg = "/assets/mini-dumper.webp";
-const cormidiC7xImg = "/assets/cormidi-c7x.jpg";
+const cormidiC7xImg = "/assets/cormidi-c7x-800.webp";
 const cormidiC85Img = "/assets/cormidi-c85.webp";
 const rockBreakerImg = "/assets/rock-breaker-buildhire.webp";
-const sieveBucketImg = "/assets/sieve-bucket-tiger.png";
+const sieveBucketImg = "/assets/sieve-bucket-tiger-800.webp";
 const augerImg = "/assets/auger-drive.jpg";
 const rockGrabImg = "/assets/rock-grab.webp";
 

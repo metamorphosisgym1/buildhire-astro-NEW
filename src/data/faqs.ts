@@ -205,7 +205,7 @@ export const faqs: FAQ[] = [
   {
     slug: "what-happens-if-equipment-breaks-down-on-site",
     question: "What happens if equipment breaks down on site?",
-    answer: "BuildHire provides 24/7 support for all active hires. If a machine breaks down on site, call 1300 157 882 immediately. We will arrange a replacement machine or technician as quickly as possible. You will not be charged for downtime caused by a mechanical fault.",
+    answer: "If a machine breaks down on site, call 1300 157 882 straight away. We answer 5am to 8pm, 7 days, and have diesel mechanics on call. We will arrange a replacement machine or technician as quickly as possible. You will not be charged for downtime caused by a mechanical fault.",
     category: "General"
   },
   {

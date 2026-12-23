@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+import { googleProfileUrl, googleReviewCount } from '../../data/googleReviews';
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -98,7 +99,6 @@ const faqSchema = {
     <section class="bg-[var(--color-bg)] pt-28 pb-16">
       <div class="max-w-5xl mx-auto px-6">
         <div class="text-center mb-10">
-          <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Sydney's Top-Rated Mini Excavator Hire</span>
           <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">
             Mini Excavator Hire Sydney
           </h1>
@@ -113,6 +113,7 @@ const faqSchema = {
               Call 1300 157 882
             </a>
           </div>
+          <p class="mt-4"><a href={googleProfileUrl} target="_blank" rel="noopener" class="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-4 text-[var(--color-text)]">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
         </div>
       </div>
     </section>
@@ -163,9 +164,8 @@ const faqSchema = {
                 <div class="flex justify-between"><span class="text-[var(--color-text-muted)]">Max Dig Depth</span><span class="font-semibold">{m.depth}</span></div>
               </div>
               <p class="text-xs text-[var(--color-text-muted)] mb-6"><strong>Best for:</strong> {m.best}</p>
-              <a href={m.href} class="block text-center bg-[var(--color-primary)] text-white font-bold py-3 rounded-lg hover:opacity-90 transition">
-                View Details →
-              </a>
+              <a href={`${m.href}#form`} class="block text-center bg-[var(--color-primary)] text-white font-bold py-3 rounded-lg hover:opacity-90 transition">Check Dates</a>
+              <a href={m.href} class="mt-2 flex min-h-[44px] items-center justify-center text-sm font-semibold underline underline-offset-4 text-[var(--color-text)]">View {m.name} details</a>
             </div>
           ))}
         </div>
@@ -202,7 +202,7 @@ const faqSchema = {
             { icon: "🚛", title: "Next-Day Delivery", desc: "Book before 12pm for next-day on-site arrival across Sydney." },
             { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
             { icon: "🔧", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
-            { icon: "📞", title: "24/7 Support", desc: "Round-the-clock support if anything comes up on site." }
+            { icon: "📞", title: "Support 7 Days", desc: "Something come up on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
           ].map(item => (
             <div class="text-center p-6 bg-white rounded-xl shadow-sm">
               <div class="text-4xl mb-3">{item.icon}</div>

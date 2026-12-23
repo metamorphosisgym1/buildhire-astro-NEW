@@ -32,20 +32,20 @@ const MiniDumperIcon = ({ size = 28, className = "" }: { size?: number; classNam
   </svg>
 );
 
-const sv08Img = "/assets/sv08-excavator.png";
-const kubotaU10Img = "/assets/kubota-u10-5-branded.webp";
-const vio17Img = "/assets/vio17-excavator.png";
-const vio35Img = "/assets/vio35-excavator.png";
-const vio55Img = "/assets/vio55-excavator.png";
-const vio80Img = "/assets/vio80-excavator.png";
-const cormidiC7xImg = "/assets/cormidi-c7x.jpg";
-const cormidiC85Img = "/assets/cormidi-c85.webp";
-const loaderImg = "/assets/loader-lilac.jpg";
-const bookingBg = "/assets/bg-excavator-1.webp";
-const rockBreakerImg = "/assets/rock-breaker-buildhire.webp";
-const sieveBucketImg = "/assets/sieve-bucket-tiger.png";
-const augerImg = "/assets/auger-drive.jpg";
-const rockGrabImg = "/assets/rock-grab.webp";
+const sv08Img = "/assets/sv08-excavator-160.webp";
+const kubotaU10Img = "/assets/kubota-u10-5-branded-160.webp";
+const vio17Img = "/assets/vio17-excavator-160.webp";
+const vio35Img = "/assets/vio35-excavator-160.webp";
+const vio55Img = "/assets/vio55-excavator-160.webp";
+const vio80Img = "/assets/vio80-excavator-160.webp";
+const cormidiC7xImg = "/assets/cormidi-c7x-160.webp";
+const cormidiC85Img = "/assets/cormidi-c85-160.webp";
+const loaderImg = "/assets/loader-lilac-160.webp";
+const bookingBg = "/assets/bg-excavator-1-900.webp";
+const rockBreakerImg = "/assets/rock-breaker-buildhire-160.webp";
+const sieveBucketImg = "/assets/sieve-bucket-tiger-160.webp";
+const augerImg = "/assets/auger-drive-160.webp";
+const rockGrabImg = "/assets/rock-grab-160.webp";
 
 const categoryIcons: Record<string, React.ComponentType<any>> = {
   Excavators: ExcavatorIcon,
@@ -296,7 +296,7 @@ export default function BookingCalculator() {
 
   return (
     <section id="booking" className="relative py-12 md:py-24 px-4 md:px-6 overflow-hidden">
-      <img src={bookingBg} alt="" className="absolute inset-0 w-full h-full object-cover" aria-hidden="true" />
+      <img src={bookingBg} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" aria-hidden="true" />
       <div className="absolute inset-0 bg-black/45" />
       <div className="container mx-auto max-w-4xl relative z-10">
         <p className="label-text text-primary text-center mb-3 text-sm">Get Started</p>
