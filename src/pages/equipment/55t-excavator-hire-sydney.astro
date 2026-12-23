@@ -4,7 +4,7 @@ import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import MachineHero from '../../components/MachineHero.astro';
-import { googleTextReviews } from '../../data/googleReviews';
+import { machinePageReviews } from '../../data/googleReviews';
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -46,7 +46,7 @@ const faqSchema = {
     "name": "How much does it cost to hire a 5.5T excavator in Sydney?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "BuildHire's 5.5T excavator starts from $370/day (incl GST). Weekly rate is $1,650/week (incl GST). Delivery & collection is via third party transport, priced on enquiry. Auger $200/day (one drill). Hydraulic Hammer $190/day. Rock Grab $150/day. Sieve Bucket $50/day."
+      "text": "BuildHire's 5.5T excavator starts from $370/day (incl GST). Weekly rate is $1,650/week (incl GST). Delivery is via third party transport, priced on enquiry. Auger $200/day (one drill), Hydraulic Hammer $190/day, Rock Grab $150/day, Sieve Bucket $50/day."
     }
   },
   {
@@ -88,7 +88,7 @@ const faqSchema = {
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <div class="min-h-screen pb-20">
     <Header client:load bookHref="#form" />
-    <MachineHero h1="5.5 Tonne Excavator Hire Sydney" machine="5.5T Excavator (ViO55 Yanmar)" review={googleTextReviews[0]}>
+    <MachineHero h1="5.5 Tonne Excavator Hire Sydney" machine="5.5T Excavator (ViO55 Yanmar)" review={machinePageReviews.larger}>
       5.5 tonne excavator hire in Sydney for cut and fill, deeper footings and drainage trenching, from <strong class="text-[var(--color-primary)]">$370/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney. It comes by third party transport, and we quote delivery for your site.
     </MachineHero>
     <section class="bg-white py-16">

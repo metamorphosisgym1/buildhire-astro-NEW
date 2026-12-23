@@ -4,7 +4,7 @@ import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import MachineHero from '../../components/MachineHero.astro';
-import { googleTextReviews } from '../../data/googleReviews';
+import { machinePageReviews } from '../../data/googleReviews';
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -46,7 +46,7 @@ const faqSchema = {
     "name": "How much does it cost to hire a 14.5T excavator in Sydney?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "BuildHire's 14.5T excavator starts from $490/day. Delivery is via third-party transport, call 1300 157 882 for a delivery quote to your location. Weekly rates are available for ongoing projects."
+      "text": "BuildHire's 14.5T excavator starts from $490/day. Weekly rate is $2,000/week (incl GST). Delivery is via third-party transport, call 1300 157 882 for a delivery quote. Auger $250/day (one drill). Hydraulic Hammer $230/day. Rock Grab $150/day. Sieve Bucket $50/day."
     }
   },
   {
@@ -88,7 +88,7 @@ const faqSchema = {
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <div class="min-h-screen pb-20">
     <Header client:load bookHref="#form" />
-    <MachineHero h1="14.5T Excavator Hire Sydney" machine="14.5T Excavator (Case CX145C)" review={googleTextReviews[0]}>
+    <MachineHero h1="14.5T Excavator Hire Sydney" machine="14.5T Excavator (Case CX145C)" review={machinePageReviews.larger}>
       14.5 tonne excavator hire in Sydney for large commercial earthworks and civil sites, from <strong class="text-[var(--color-primary)]">$490/day</strong>. Book before 12pm for guaranteed next-day delivery across Sydney. It comes by third-party transport, and we quote delivery for your site.
     </MachineHero>
     <section class="bg-white py-16">

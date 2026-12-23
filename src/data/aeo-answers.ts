@@ -108,7 +108,7 @@ BuildHire's full-size option is the 14.5T Case CX145C, for bulk earthworks and c
 |---|---|---|
 | Operating weight | Under 6 tonnes | 6 tonnes and above |
 | Machine width | About 680mm to 1,990mm | Our 8T about 2,270mm, our 14.5T about 2,490mm |
-| Gate access | 0.8T to 1.7T fit most side gates; the 3.5T and 5.5T need a gate wider than about 1,740mm or 1,990mm | Requires large access |
+| Gate access | Tracks pull in to about 680mm (0.8T), 750mm (1T) or 950mm (1.7T), and the gate must be wider than that; the 3.5T and 5.5T need a gate wider than about 1,740mm or 1,990mm | Requires large access |
 | Ground pressure | Low, rubber tracks | High, can damage surfaces |
 | Licence (NSW) | None needed (White Card on a construction site) | None needed (White Card on a construction site) |
 | Hire cost | $200 to $370/day | Our 14.5T is $490/day |

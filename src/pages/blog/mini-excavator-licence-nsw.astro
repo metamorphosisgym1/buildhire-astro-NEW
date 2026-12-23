@@ -58,7 +58,7 @@ const faqSchema = {
       "name": "Can I operate a mini excavator in my backyard without a licence in NSW?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. No licence is needed to operate a mini excavator in NSW, including in a residential backyard. You must be able to run it safely, and you should always call Dial Before You Dig (1100) before any excavation to identify underground services."
+        "text": "Yes. No licence is needed to operate a mini excavator in NSW, including in a residential backyard. You must be able to run it safely, and you should always ask Before You Dig Australia (1100) for the plans before any excavation to identify underground services."
       }
     }
   ]
@@ -133,8 +133,8 @@ const faqSchema = {
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Lifting Loads With an Excavator</h2>
         <p class="text-[var(--color-text-muted)] mb-8">If you plan to use an excavator to lift and move loads (crane mode), check with SafeWork NSW on 13 10 50 first.</p>
 
-        <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Always Call Dial Before You Dig</h2>
-        <p class="text-[var(--color-text-muted)] mb-4">Whatever the job, <strong class="text-[var(--color-text)]">always call Dial Before You Dig (1100)</strong> before any excavation work. This is a free service that identifies underground services (gas, water, electricity, telecommunications) in your area.</p>
+        <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Always Check Before You Dig</h2>
+        <p class="text-[var(--color-text-muted)] mb-4">Whatever the job, <strong class="text-[var(--color-text)]">always ask Before You Dig Australia (1100) for the plans</strong> before any excavation work. This is a free service that identifies underground services (gas, water, electricity, telecommunications) in your area.</p>
         <p class="text-[var(--color-text-muted)] mb-8">Striking an underground service can be extremely dangerous and costly. It takes just a few minutes to submit a request online at <a href="https://www.1100.com.au" target="_blank" rel="noopener" class="text-[var(--color-primary)]">1100.com.au</a> and is mandatory before any excavation in NSW.</p>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Summary: What You Need at a Glance</h2>
@@ -166,6 +166,14 @@ const faqSchema = {
             </tbody>
           </table>
         </div>
+
+        <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Common Questions</h2>
+        {faqSchema.mainEntity.map((item) => (
+          <>
+            <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">{item.name}</h3>
+            <p class="text-[var(--color-text-muted)] mb-6">{item.acceptedAnswer.text}</p>
+          </>
+        ))}
 
         <div class="bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 rounded-xl p-6 mb-8">
           <h3 class="font-bold text-[var(--color-text)] mb-2">⚠️ Disclaimer</h3>

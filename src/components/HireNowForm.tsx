@@ -223,7 +223,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
             </p>
           )}
           <p className="text-sm mt-3">
-            Rather talk? Call <a href="tel:1300157882" className="underline font-semibold">1300 157 882</a>.
+            {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk? Call"}{" "}<a href="tel:1300157882" className="underline font-semibold">1300 157 882</a>.
           </p>
         </div>
       )}
