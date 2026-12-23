@@ -1,3 +1,4 @@
+import { pickMachine } from "../lib/pickMachine";
 import { useState } from "react";
 const sv08Img = "/assets/sv08-excavator.png";
 const kubotaU10Img = "/assets/kubota-u10-5-branded.webp";
@@ -340,6 +341,7 @@ function EquipmentCard({
               <div className="flex items-center gap-3">
                 <a
                   href="#booking"
+                  onClick={() => pickMachine(item.name, item.category)}
                   className="flex-1 text-center bg-primary text-primary-foreground py-2.5 rounded-md font-medium text-sm hover:scale-105 transition-transform"
                 >
                   Book Now
@@ -471,7 +473,10 @@ export default function EquipmentGrid() {
                   <div className="flex flex-col gap-2">
                     <a
                       href="#booking"
-                      onClick={() => setSelectedItem(null)}
+                      onClick={() => {
+                        pickMachine(selectedItem.name, selectedItem.category);
+                        setSelectedItem(null);
+                      }}
                       className="inline-block text-center bg-primary text-primary-foreground px-6 py-3 rounded-md font-semibold text-sm hover:scale-105 transition-transform"
                     >
                       Book This Machine

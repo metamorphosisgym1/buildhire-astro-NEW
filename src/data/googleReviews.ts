@@ -22,6 +22,13 @@ export const googleTextReviews = [
   { name: 'France Millo', date: '23 Nov 2026', text: 'Excellent service. Simple process, transparent and good pricing, clean and perfect machine, no hassles. Would hire again no question.' },
 ];
 
+// One review per machine page, as text. Words exactly as on Google, spelling included.
+// Enhanced Plumbing Solutions: from its screenshot (review-03.webp, 10 Nov 2026, "4 months ago"), so only the year is sure.
+export const machinePageReviews = {
+  '1.7T': { name: 'Enhanced Plumbing Solutions', date: '2026', text: 'Required an excavator late notice William had his 1.7 delivered too site the next day, great service prompt and professional. Definitely recommended for future equipment hire. Thanks again legend !' },
+  '3.5T': googleTextReviews[0],
+};
+
 // Total reviews on the Google listing (not the number of screenshots above).
 // Read 24 Dec 2026 by Local Falcon API: 15 reviews, average 5.0. Update when Google's count changes.
 export const googleReviewCount = 15;

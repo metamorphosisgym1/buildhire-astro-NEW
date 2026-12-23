@@ -1,0 +1,33 @@
+---
+// First screen of a machine page: the offer on the left, the booking form with that machine already picked on the right.
+import HireNowForm from './HireNowForm';
+import GoogleTextReviewCard from './GoogleTextReviewCard.astro';
+import { googleProfileUrl, googleReviewCount } from '../data/googleReviews';
+interface Props {
+  h1: string;
+  machine: string; // equipmentData name, sent with the lead
+  review: { name: string; date: string; text: string };
+  image?: { src: string; alt: string; w: number; h: number };
+}
+const { h1, machine, review, image } = Astro.props;
+---
+<section class="bg-[var(--color-bg)] pt-32 pb-16">
+  <div class="max-w-6xl mx-auto px-6 grid gap-8 lg:gap-12 lg:grid-cols-2 items-start">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">{h1}</h1>
+      <p class="text-lg md:text-xl text-[var(--color-text-muted)]"><slot /></p>
+      <div class="flex flex-col sm:flex-row gap-3 mt-6">
+        <a href="#form" class="text-center bg-[var(--color-primary)] text-white font-bold px-6 py-3.5 rounded-lg hover:opacity-90 transition text-lg">Check Dates and Price</a>
+        <a href="tel:1300157882" class="text-center border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-6 py-3 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
+      </div>
+      <p class="mt-3"><a href={googleProfileUrl} target="_blank" rel="noopener" class="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-4 text-[var(--color-text)]">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
+      {image && <img src={image.src} alt={image.alt} width={image.w} height={image.h} fetchpriority="high" class="mt-4 w-full h-48 sm:h-72 lg:h-auto object-cover rounded-xl" />}
+    </div>
+    <div>
+      <div id="form" class="scroll-mt-32">
+        <HireNowForm client:load machine={machine} cta="Check Dates and Price" formName="machine_page" />
+      </div>
+      <div class="mt-6"><GoogleTextReviewCard {...review} /></div>
+    </div>
+  </div>
+</section>

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
+import { PICK_EVENT, takePick } from "../lib/pickMachine";
 import { isAustralianMobile, newEventId, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 // Custom SVG icon components
@@ -178,12 +179,48 @@ export default function BookingCalculator() {
     });
   }, [step, category, machine]);
 
+  // A machine tapped on a fleet card or in the size guide opens the form with it already picked.
+  // Attachment cards cover several sizes, so those only open the right group.
+  const busy = useRef({ sent, sending });
+  busy.current = { sent, sending };
+  useEffect(() => {
+    const applyPick = () => {
+      if (busy.current.sending) return;
+      const pick = takePick();
+      if (!pick) return;
+      const group = Object.keys(equipmentData).find((g) => equipmentData[g].some((m) => m.name === pick.name && !m.comingSoon));
+      const openGroup = group ?? (pick.category && equipmentData[pick.category] ? pick.category : "");
+      if (!openGroup) return;
+      if (busy.current.sent) {
+        // A new booking after one was sent needs its own event ID.
+        leadEventId.current = "";
+        setSent(false);
+      }
+      setSendFailed(false);
+      setCategory(openGroup);
+      setMachine(group ? pick.name : "");
+      setStep(group ? 2 : 1);
+    };
+    applyPick();
+    window.addEventListener(PICK_EVENT, applyPick);
+    return () => window.removeEventListener(PICK_EVENT, applyPick);
+  }, []);
+
+  // Today in Sydney, set after load so the built page never carries an old date.
+  const [today, setToday] = useState("");
+  useEffect(() => {
+    setToday(new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" }));
+  }, []);
+  const startInPast = Boolean(startDate && today && startDate < today);
+  const endBeforeStart = Boolean(startDate && endDate && endDate < startDate);
+  const datesOk = Boolean(startDate && endDate) && !startInPast && !endBeforeStart;
+
   const selectedMachine = Object.values(equipmentData)
     .flat()
     .find((m) => m.name === machine);
 
   const days =
-    startDate && endDate
+    datesOk
       ? Math.max(
           1,
           Math.ceil(
@@ -413,6 +450,9 @@ export default function BookingCalculator() {
                     id="booking-start"
                     type="date"
                     value={startDate}
+                    min={today || undefined}
+                    aria-invalid={startInPast}
+                    aria-describedby={startInPast ? "booking-date-error" : undefined}
                     onChange={(e) => setStartDate(e.target.value)}
                     className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
@@ -423,11 +463,20 @@ export default function BookingCalculator() {
                     id="booking-end"
                     type="date"
                     value={endDate}
+                    min={startDate || today || undefined}
+                    aria-invalid={endBeforeStart}
+                    aria-describedby={endBeforeStart ? "booking-date-error" : undefined}
                     onChange={(e) => setEndDate(e.target.value)}
                     className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
                 </div>
               </div>
+
+              {(startInPast || endBeforeStart) && (
+                <p id="booking-date-error" role="alert" className="text-sm text-destructive -mt-2 mb-4">
+                  {startInPast ? "Pick a start date from today on." : "Pick an end date on or after your start date."}
+                </p>
+              )}
 
               <div className="mb-4">
                 <label htmlFor="booking-suburb" className="label-text text-xs text-muted-foreground mb-2 block">Delivery Suburb</label>
@@ -498,10 +547,10 @@ export default function BookingCalculator() {
                 Delivery & Collection: Price on request. Our team will confirm pricing when we get in touch.
               </p>
 
-              <div className="flex gap-4">
+              <div className="flex gap-3 sm:gap-4">
                 <button
                   onClick={() => setStep(1)}
-                  className="border border-secondary text-foreground px-6 py-3 rounded-md font-medium hover:border-primary transition-colors"
+                  className="border border-secondary text-foreground px-4 sm:px-6 py-3 rounded-md font-medium hover:border-primary transition-colors"
                 >
                   Back
                 </button>
@@ -518,8 +567,8 @@ export default function BookingCalculator() {
                     });
                     setStep(3);
                   }}
-                  disabled={!startDate || !endDate || !suburb}
-                  className="flex-1 bg-primary text-primary-foreground h-12 md:h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
+                  disabled={!datesOk || !suburb}
+                  className="flex-1 min-w-0 px-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
                 >
                   Next: Your Details →
                 </button>
@@ -627,17 +676,17 @@ export default function BookingCalculator() {
                 )}
               </div>
 
-              <div className="flex gap-4">
+              <div className="flex gap-3 sm:gap-4">
                 <button
                   onClick={() => setStep(2)} disabled={sending}
-                  className="border border-secondary text-foreground px-6 py-3 rounded-md font-medium hover:border-primary transition-colors"
+                  className="border border-secondary text-foreground px-4 sm:px-6 py-3 rounded-md font-medium hover:border-primary transition-colors"
                 >
                   Back
                 </button>
                 <button
                   onClick={handleSendBooking}
                   disabled={!name || !phone || sending}
-                  className="flex-1 bg-primary text-primary-foreground h-12 md:h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
+                  className="flex-1 min-w-0 px-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
                 >
                   {sending ? "Sending..." : "Check Dates and Book"}
                 </button>

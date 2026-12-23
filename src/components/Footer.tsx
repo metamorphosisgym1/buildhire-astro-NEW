@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Facebook, Instagram, Linkedin, ArrowRight, Shield } from "lucide-react";
+import { Facebook, Instagram, ArrowRight, Shield } from "lucide-react";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -16,7 +16,7 @@ export default function Footer() {
             <div className="flex items-center gap-2 mb-4">
               <span className="text-xl font-bold text-white">BuildHire</span>
             </div>
-            <p className="text-white/60 text-sm leading-relaxed mb-4">
+            <p className="text-white/80 text-sm leading-relaxed mb-4">
               Sydney excavator hire and construction equipment rental. Dry hire across Sydney, with delivery quoted for your job.
             </p>
             {/* Accreditation */}
@@ -26,10 +26,10 @@ export default function Footer() {
                   key={acc.name}
                   className="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-white/10 bg-white/5"
                 >
-                  <acc.icon size={14} className="text-white/30" />
+                  <acc.icon size={14} className="text-white/80" />
                   <div>
-                    <span className="text-white/40 text-xs font-bold block">{acc.name}</span>
-                    <span className="text-white/20 text-[10px]">{acc.subtitle}</span>
+                    <span className="text-white/80 text-xs font-bold block">{acc.name}</span>
+                    <span className="text-white/80 text-[10px]">{acc.subtitle}</span>
                   </div>
                 </div>
               ))}
@@ -38,7 +38,7 @@ export default function Footer() {
 
           {/* Equipment Directory */}
           <div>
-            <h4 className="label-text text-xs text-primary mb-4">Equipment</h4>
+            <h4 className="label-text text-xs text-white mb-4">Equipment</h4>
             <ul className="space-y-2 text-sm">
               <li><a href="/equipment/08t-mini-excavator-hire-sydney/" className="text-white/70 hover:text-white transition-colors">0.8T Mini Excavator</a></li>
               <li><a href="/equipment/1t-mini-excavator-hire-sydney/" className="text-white/70 hover:text-white transition-colors">1T Mini Excavator</a></li>
@@ -54,7 +54,7 @@ export default function Footer() {
 
           {/* Industries Directory */}
           <div>
-            <h4 className="label-text text-xs text-primary mb-4">Industries</h4>
+            <h4 className="label-text text-xs text-white mb-4">Industries</h4>
             <ul className="space-y-2 text-sm">
               <li><a href="/industries/pool-builders/" className="text-white/70 hover:text-white transition-colors">Pool Builders</a></li>
               <li><a href="/industries/landscapers/" className="text-white/70 hover:text-white transition-colors">Landscapers</a></li>
@@ -69,7 +69,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="label-text text-xs text-primary mb-4">Contact</h4>
+            <h4 className="label-text text-xs text-white mb-4">Contact</h4>
             <ul className="space-y-3 text-sm text-white/70">
               <li><a href="mailto:info@buildhire.com.au" className="hover:text-white transition-colors">info@buildhire.com.au</a></li>
               <li><a href="tel:1300157882" className="hover:text-white transition-colors">1300 157 882</a></li>
@@ -99,14 +99,14 @@ export default function Footer() {
 
           {/* Newsletter */}
           <div>
-            <h4 className="label-text text-xs text-primary mb-4">Get Exclusive Offers & Fleet Updates</h4>
+            <h4 className="label-text text-xs text-white mb-4">Get Exclusive Offers & Fleet Updates</h4>
             <div className="flex gap-2">
               <input
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter your work email"
-                className="flex-1 min-w-0 bg-transparent border-b border-white/30 pb-2 text-white text-sm focus:border-primary focus:outline-none transition-colors placeholder:text-white/40"
+                className="flex-1 min-w-0 bg-transparent border-b border-white/30 pb-2 text-white text-sm focus:border-primary focus:outline-none transition-colors placeholder:text-white/80"
                 aria-label="Email address for fleet updates"
               />
               <a
@@ -122,7 +122,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="container mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-white/40 text-xs">
+          <p className="text-white/80 text-xs">
             © 2026 Build Hire Pty Ltd (BuildHire). ABN 88 690 624 429. All rights reserved.{" "}
             <a href="/terms/" className="underline hover:text-white transition-colors">Hire terms</a>{" "}
             <a href="/privacy/" className="underline hover:text-white transition-colors">Privacy</a>
@@ -131,14 +131,13 @@ export default function Footer() {
             {[
               { Icon: Facebook, href: "https://www.facebook.com/people/Build-Hire/61586999393373/", label: "Facebook" },
               { Icon: Instagram, href: "https://www.instagram.com/buildhiresydney/", label: "Instagram" },
-              { Icon: Linkedin, href: "#", label: "LinkedIn" },
             ].map(({ Icon, href, label }, i) => (
               <a
                 key={i}
                 href={href}
                 target={href !== "#" ? "_blank" : undefined}
                 rel={href !== "#" ? "noopener noreferrer" : undefined}
-                className="text-white/40 hover:text-primary transition-colors"
+                className="text-white/80 hover:text-primary transition-colors"
                 aria-label={label}
               >
                 <Icon size={18} />
@@ -148,7 +147,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="mt-6 pt-4 border-t border-white/10 text-center">
-        <p className="text-xs text-white/30">Powered by <a href="https://www.presciaiq.com.au" target="_blank" rel="noopener nofollow" className="text-white/50 hover:text-white transition-colors">PresciaIQ</a></p>
+        <p className="text-xs text-white/80">Powered by <a href="https://www.presciaiq.com.au" target="_blank" rel="noopener nofollow" className="text-white/80 hover:text-white transition-colors">PresciaIQ</a></p>
       </div>
     </footer>
   );

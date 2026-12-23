@@ -1,13 +1,14 @@
 import { useState, useEffect } from "react";
 import { Phone } from "lucide-react";
 
-export default function StickyBottomBar() {
+// bookHref: the booking form on this page ("#form" on machine pages with their own form).
+export default function StickyBottomBar({ bookHref = "/#booking" }: { bookHref?: string } = {}) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     const onScroll = () => {
       // Out of the way while the booking form is on screen.
-      const form = document.getElementById("booking")?.getBoundingClientRect();
+      const form = (document.getElementById("booking") ?? document.getElementById("form"))?.getBoundingClientRect();
       const formOnScreen = !!form && form.top < window.innerHeight && form.bottom > 0;
       setVisible(window.scrollY > window.innerHeight && !formOnScreen);
     };
@@ -29,7 +30,7 @@ export default function StickyBottomBar() {
         </a>
         <div className="flex flex-1 sm:flex-none justify-end">
           <a
-            href="/#booking"
+            href={bookHref}
             className="flex-1 sm:flex-none text-center bg-primary text-primary-foreground px-2 sm:px-4 py-3 min-h-[44px] whitespace-nowrap rounded-md text-sm font-semibold hover:scale-105 transition-transform"
           >
             Book Equipment Now

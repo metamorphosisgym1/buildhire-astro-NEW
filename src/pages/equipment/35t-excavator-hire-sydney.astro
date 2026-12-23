@@ -3,6 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+import MachineHero from '../../components/MachineHero.astro';
+import { machinePageReviews } from '../../data/googleReviews';
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -92,27 +94,9 @@ const faqSchema = {
     <Header client:load />
 
     <!-- Hero -->
-    <section class="bg-[var(--color-bg)] pt-28 pb-16">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="text-center mb-10">
-          <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Available Now</span>
-          <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">
-            3.5 Tonne Excavator Hire Sydney
-          </h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
-            Yanmar ViO35-7 excavator. From <strong class="text-[var(--color-primary)]">$340/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney.
-          </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-            <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">
-              Book Now, Instant Pricing →
-            </a>
-            <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">
-              Call 1300 157 882
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <MachineHero h1="3.5 Tonne Excavator Hire Sydney" machine="3.5T Excavator (ViO35-7 Yanmar)" review={machinePageReviews['3.5T']}>
+      Yanmar ViO35-7 excavator. From <strong class="text-[var(--color-primary)]">$340/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney.
+    </MachineHero>
 
     <!-- Specs & Pricing -->
     <section class="bg-white py-16">
@@ -249,7 +233,7 @@ const faqSchema = {
         <h2 class="text-3xl font-bold text-white mb-4">Ready to Book Your 3.5T Excavator?</h2>
         <p class="text-white/80 mb-8 text-lg">Book online in 60 seconds or call us for an instant quote. Book before 12pm for guaranteed next-day delivery across Sydney.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">
+          <a href="#form" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">
             Book Online Now →
           </a>
           <a href="tel:1300157882" class="border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-[var(--color-primary)] transition text-lg">
@@ -260,6 +244,6 @@ const faqSchema = {
     </section>
 
     <Footer client:visible />
-    <StickyBottomBar client:load />
+    <StickyBottomBar client:load bookHref="#form" />
   </div>
 </Layout>
