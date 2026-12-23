@@ -176,7 +176,7 @@ export const faqs: FAQ[] = [
   {
     slug: "is-dry-hire-cheaper-than-wet-hire",
     question: "Is dry hire cheaper than wet hire?",
-    answer: "Yes, dry hire is significantly cheaper than wet hire. Wet hire (machine plus operator) typically costs $800 to $1,500 per day for a mini excavator in Sydney. BuildHire's dry hire rates start from $200/day. If you are an experienced operator or owner-builder, dry hire offers exceptional value.",
+    answer: "Yes. With dry hire you do not pay for an operator. BuildHire's dry hire rates start from $200/day. If you are an experienced operator or owner-builder, dry hire offers exceptional value. For wet hire, ask a local earthmoving contractor for a quote.",
     category: "Dry Hire vs Wet Hire"
   },
   // Site Clearing & Demolition
@@ -228,7 +228,7 @@ export const faqs: FAQ[] = [
   },
 
   // Pool Builders
-  { slug: "how-long-does-it-take-to-excavate-a-pool", question: "How long does it take to excavate a pool?", answer: "A standard residential pool excavation (8 to 10m x 4m) typically takes 4 to 8 hours with a 1.7T or 3.5T excavator. Harder ground, rock, or restricted access can extend this to 1 to 2 days. Using a mini dumper alongside the excavator to move spoil significantly speeds up the process.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg"] },
+  { slug: "how-long-does-it-take-to-excavate-a-pool", question: "How long does it take to excavate a pool?", answer: "A standard residential pool excavation (8 to 10m x 4m) typically takes 1 to 2 days with a 1.7T or 3.5T excavator. Harder ground, rock, or restricted access can take longer. Using a mini dumper alongside the excavator to move spoil significantly speeds up the process.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg"] },
   { slug: "what-size-excavator-for-a-fibreglass-pool", question: "What size excavator do I need for a fibreglass pool?", answer: "A 1.7T mini excavator is ideal for most fibreglass pool excavations. Fibreglass pools are typically 3 to 4m wide, which fits within the reach of a 1.7T machine. For larger fibreglass pools or harder ground conditions, a 3.5T excavator provides more power and bucket capacity.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "what-size-excavator-for-a-concrete-pool", question: "What size excavator do I need for a concrete pool?", answer: "Concrete pools require more precise excavation and are typically larger than fibreglass pools. A 3.5T excavator is the most common choice for concrete pool excavation, offering the reach, bucket capacity, and precision needed for larger pool shapes.", category: "Pool Excavation", relatedEquipment: ["3-5t-excavator", "1-7t-mini-excavator"] },
   { slug: "how-many-tonnes-of-soil-does-a-pool-excavation-produce", question: "How many tonnes of soil does a pool excavation produce?", answer: "A standard 8m x 4m x 1.5m pool excavation produces approximately 48 cubic metres of spoil, which equates to roughly 70 to 80 tonnes of soil depending on soil density. This typically requires 12 to 15 tipper truck loads to remove from site.", category: "Pool Excavation", relatedEquipment: ["mini-dumper-700kg"] },

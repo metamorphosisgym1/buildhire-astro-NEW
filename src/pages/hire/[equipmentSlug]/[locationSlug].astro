@@ -27,7 +27,7 @@ const brand = item.slug === '1t-mini-excavator' ? 'Kubota' : item.slug === '14-5
 const deliveryAnswer = nextDay
   ? `Yes. Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed. Delivery and collection are quoted for your site.`
   : `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`;
-const description = `Looking for ${item.shortName.toLowerCase()} hire in ${location.name}? BuildHire offers late-model ${item.shortName.toLowerCase()} from ${item.price}, with availability and delivery confirmed for your site and hire dates.`;
+const description = `Looking for ${item.shortName.toLowerCase()} hire in ${location.name}? BuildHire offers late-model ${item.shortName.toLowerCase()} from ${item.price}${nextDay ? '. Book before 12pm for guaranteed next-day delivery.' : ', with availability and delivery confirmed for your site and hire dates.'}`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/`;
 const relatedEquipment = equipment
   .filter((candidate) => candidate.category === item.category && candidate.slug !== item.slug)
