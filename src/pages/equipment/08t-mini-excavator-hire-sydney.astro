@@ -90,7 +90,7 @@ const faqSchema = {
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
   <div class="min-h-screen pb-20">
-    <Header client:load />
+    <Header client:load bookHref="#form" />
 
     <!-- Hero -->
     <MachineHero h1="Tight Access Mini Excavator Hire Sydney (0.8T)" machine="0.8T Mini Excavator (SV08 Yanmar)" review={googleTextReviews[0]}>
@@ -227,7 +227,7 @@ const faqSchema = {
       </div>
     </section>
 
-    <Footer client:visible />
+    <Footer client:visible bookHref="#form" />
     <StickyBottomBar client:load bookHref="#form" />
   </div>
 </Layout>

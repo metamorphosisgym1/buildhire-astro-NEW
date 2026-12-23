@@ -32,7 +32,8 @@ const mobileLinks = [
   { label: "About Us", href: "/about-us/" },
 ];
 
-export default function Header({ overHero = false }: { overHero?: boolean }) {
+// bookHref: "#form" on machine pages that carry their own booking form.
+export default function Header({ overHero = false, bookHref = "/#booking" }: { overHero?: boolean; bookHref?: string }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [showBanner, setShowBanner] = useState(true);
@@ -162,7 +163,7 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
               About
             </a>
             <a
-              href="/#booking"
+              href={bookHref}
               className="bg-primary text-primary-foreground px-6 py-2.5 rounded-md font-semibold text-sm hover:scale-105 transition-transform"
             >
               Book Now
@@ -209,7 +210,7 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
             </a>
           ))}
           <a
-            href="/#booking"
+            href={bookHref}
             className="bg-primary text-primary-foreground px-8 py-3 rounded-md font-semibold text-lg mt-4"
             onClick={() => setMobileOpen(false)}
           >

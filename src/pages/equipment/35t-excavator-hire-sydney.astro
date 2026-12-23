@@ -91,11 +91,11 @@ const faqSchema = {
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
   <div class="min-h-screen pb-20">
-    <Header client:load />
+    <Header client:load bookHref="#form" />
 
     <!-- Hero -->
     <MachineHero h1="3.5 Tonne Excavator Hire Sydney" machine="3.5T Excavator (ViO35-7 Yanmar)" review={machinePageReviews['3.5T']}>
-      Yanmar ViO35-7 excavator. From <strong class="text-[var(--color-primary)]">$340/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney.
+      3.5 tonne excavator hire in Sydney with the Yanmar ViO35-7, from <strong class="text-[var(--color-primary)]">$340/day</strong> incl GST. Book before 12pm for guaranteed next-day delivery across Sydney.
     </MachineHero>
 
     <!-- Specs & Pricing -->
@@ -243,7 +243,7 @@ const faqSchema = {
       </div>
     </section>
 
-    <Footer client:visible />
+    <Footer client:visible bookHref="#form" />
     <StickyBottomBar client:load bookHref="#form" />
   </div>
 </Layout>

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Facebook, Instagram, ArrowRight, Shield } from "lucide-react";
 
-export default function Footer() {
+export default function Footer({ bookHref = "/#booking" }: { bookHref?: string } = {}) {
   const [email, setEmail] = useState("");
   const accreditations: { name: string; icon: typeof Shield; subtitle: string }[] = [
     // Add only accreditations Will can show proof of (removed "SafeWork NSW Safety Certified" 10 Oct 2026 until confirmed)
@@ -93,7 +93,7 @@ export default function Footer() {
               <li><a href="/about-us/" className="hover:text-white transition-colors">About Us</a></li>
               <li><a href="/contact/" className="hover:text-white transition-colors">Contact</a></li>
               <li><a href="/trade-partners/" className="hover:text-white transition-colors">Trade Partners</a></li>
-              <li><a href="/#booking" className="hover:text-white transition-colors">Book Now</a></li>
+              <li><a href={bookHref} className="hover:text-white transition-colors">Book Now</a></li>
             </ul>
           </div>
 

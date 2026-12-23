@@ -474,7 +474,7 @@ export default function BookingCalculator() {
 
               {(startInPast || endBeforeStart) && (
                 <p id="booking-date-error" role="alert" className="text-sm text-destructive -mt-2 mb-4">
-                  {startInPast ? "Pick a start date from today on." : "Pick an end date on or after your start date."}
+                  {startInPast ? "Pick today or a later date." : "Pick an end date on or after your start date."}
                 </p>
               )}
 
@@ -568,7 +568,7 @@ export default function BookingCalculator() {
                     setStep(3);
                   }}
                   disabled={!datesOk || !suburb}
-                  className="flex-1 min-w-0 px-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
+                  className="flex-1 min-w-0 px-2 py-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
                 >
                   Next: Your Details →
                 </button>
@@ -686,7 +686,7 @@ export default function BookingCalculator() {
                 <button
                   onClick={handleSendBooking}
                   disabled={!name || !phone || sending}
-                  className="flex-1 min-w-0 px-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
+                  className="flex-1 min-w-0 px-2 py-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
                 >
                   {sending ? "Sending..." : "Check Dates and Book"}
                 </button>
