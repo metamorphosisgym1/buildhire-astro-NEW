@@ -250,6 +250,7 @@ https://www.buildhire.com.au/*  https://buildhire.com.au/:splat   301!
 /faq/does-buildhire-hire-to-homeowners    /404.html  410
 /faq/does-buildhire-hire-to-homeowners/   /404.html  410
 
-# 24 Dec 2026: mini dumper suburb and job pages folded into the mini dumper money page (redirect map 6 Oct 2026, O-2026-12-08-5).
+# 24 Dec 2026: mini dumper suburb and job pages folded into the mini dumper money page (O-2026-12-08-5).
+# This replaces the 6 Oct 2026 redirect map for the mini dumper rows: 42 rows went to /service-areas/ and Penrith, Marsden Park and Riverstone were on hold.
 /hire/mini-dumper-700kg     /equipment/mini-dumper-hire-sydney/  301
 /hire/mini-dumper-700kg/*   /equipment/mini-dumper-hire-sydney/  301
