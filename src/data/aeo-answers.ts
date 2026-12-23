@@ -1361,7 +1361,7 @@ Call BuildHire on 1300 157 882 to discuss your plumbing project and confirm the 
     shortAnswer: "BuildHire delivers excavators to all Western Sydney locations: Parramatta, Penrith, Blacktown, Liverpool, Campbelltown, and surrounding suburbs. Delivery and collection are quoted for your site and hire dates.",
     fullAnswer: `## Excavator Hire in Western Sydney
 
-BuildHire delivers excavators to all Western Sydney locations, including Parramatta, Penrith, Blacktown, Liverpool, Campbelltown, Fairfield, Auburn, Bankstown, and all surrounding suburbs. Delivery and collection are quoted for your site and hire dates.
+BuildHire delivers excavators to all Western Sydney locations, including Parramatta, Penrith, Blacktown, Liverpool, Campbelltown, Fairfield, Auburn, Bankstown, and all surrounding suburbs. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Delivery and collection are quoted for your site and hire dates.
 
 ### Western Sydney Coverage
 
