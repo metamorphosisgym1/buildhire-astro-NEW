@@ -214,22 +214,8 @@ export default function BookingCalculator() {
     const firstTry = !leadEventId.current;
     if (firstTry) leadEventId.current = newEventId();
     const eventId = leadEventId.current;
-    if (firstTry) trackBuildHireEvent(
-      "generate_lead",
-      {
-        lead_channel: "form",
-        booking_form: "booking_calculator",
-        equipment_category: category,
-        equipment_name: machine,
-        hire_days: days,
-        delivery_suburb_provided: Boolean(suburb),
-        job_type: jobType || "not_provided",
-        site_access: siteAccess || "not_provided",
-        found_us: foundUs || "not_provided",
-      },
-      eventId
-    );
-    const ok = await sendLead(
+    // Send first, so a tracking tag that throws can never stop a lead.
+    const sendResult = sendLead(
       {
         form: "booking_calculator",
         name: name.trim(),
@@ -246,6 +232,26 @@ export default function BookingCalculator() {
       },
       eventId
     );
+    try {
+      if (firstTry) trackBuildHireEvent(
+        "generate_lead",
+        {
+          lead_channel: "form",
+          booking_form: "booking_calculator",
+          equipment_category: category,
+          equipment_name: machine,
+          hire_days: days,
+          delivery_suburb_provided: Boolean(suburb),
+          job_type: jobType || "not_provided",
+          site_access: siteAccess || "not_provided",
+          found_us: foundUs || "not_provided",
+        },
+        eventId
+      );
+    } catch {
+      // Tracking must not affect the booking.
+    }
+    const ok = await sendResult;
     setSending(false);
     if (ok) setSent(true);
     else setSendFailed(true);
@@ -614,7 +620,7 @@ export default function BookingCalculator() {
 
               <div className="flex gap-4">
                 <button
-                  onClick={() => setStep(2)}
+                  onClick={() => setStep(2)} disabled={sending}
                   className="border border-secondary text-foreground px-6 py-3 rounded-md font-medium hover:border-primary transition-colors"
                 >
                   Back

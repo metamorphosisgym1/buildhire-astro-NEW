@@ -73,23 +73,28 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
     const firstTry = !leadEventId.current;
     if (firstTry) leadEventId.current = newEventId();
     const eventId = leadEventId.current;
-    if (firstTry) trackBuildHireEvent(
-      "generate_lead",
-      {
-        lead_channel: "form",
-        equipment_category: "Excavators",
-        equipment_name: answers.machine,
-        customer_type: answers.who,
-        hire_length: answers.length,
-        booking_form: "hire_now",
-      },
-      eventId
-    );
-
-    const ok = await sendLead(
+    // Send first, so a tracking tag that throws can never stop a lead.
+    const sendResult = sendLead(
       { form: "hire_now", ...answers, name: name.trim(), phone: phone.trim(), email: email.trim() },
       eventId
     );
+    try {
+      if (firstTry) trackBuildHireEvent(
+        "generate_lead",
+        {
+          lead_channel: "form",
+          equipment_category: "Excavators",
+          equipment_name: answers.machine,
+          customer_type: answers.who,
+          hire_length: answers.length,
+          booking_form: "hire_now",
+        },
+        eventId
+      );
+    } catch {
+      // Tracking must not affect the booking.
+    }
+    const ok = await sendResult;
     setSending(false);
     if (ok) setStep(THANKS_STEP);
     else setSendFailed(true);
@@ -185,7 +190,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
       )}
 
       {step > 0 && step < THANKS_STEP && (
-        <button type="button" onClick={() => setStep(step - 1)} className="mt-3 inline-flex items-center gap-1 text-sm text-muted-foreground">
+        <button type="button" onClick={() => setStep(step - 1)} disabled={sending} className="mt-3 inline-flex items-center gap-1 text-sm text-muted-foreground">
           <ArrowLeft size={15} aria-hidden="true" /> Back
         </button>
       )}

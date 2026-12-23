@@ -45,7 +45,7 @@ export type LeadFields = {
 export const SEND_FAILED = "That did not send. Please call 1300 157 882.";
 
 // Resolves true only when the function answers 200. An error reply, no network or no answer in
-// 20 seconds (the function itself stops sooner) resolves false, so the form can say so and stay filled in.
+// 30 seconds (the function can take up to 24: two tries at GoHighLevel, then the backup email) resolves false, so the form can say so and stay filled in.
 export async function sendLead(fields: LeadFields, eventId: string): Promise<boolean> {
   try {
     const request = fetch("/.netlify/functions/hire-now-lead", {
@@ -59,7 +59,7 @@ export async function sendLead(fields: LeadFields, eventId: string): Promise<boo
         event_id: eventId,
       }),
     }).then((response) => response.ok, () => false);
-    const noAnswer = new Promise<boolean>((resolve) => setTimeout(() => resolve(false), 20000));
+    const noAnswer = new Promise<boolean>((resolve) => setTimeout(() => resolve(false), 30000));
     return await Promise.race([request, noAnswer]);
   } catch {
     return false;
