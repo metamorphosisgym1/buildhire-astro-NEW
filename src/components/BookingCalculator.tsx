@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { isAustralianMobile, newEventId, sendLead } from "../lib/sendLead";
@@ -136,6 +136,19 @@ function formatDate(dateStr: string): string {
 
 export default function BookingCalculator() {
   const [step, setStep] = useState(1);
+  // Each step has a different height, so without this the next step opened above the screen
+  // (532px on a phone). Bring the form card back under the fixed header on every step change.
+  const cardRef = useRef<HTMLDivElement>(null);
+  const lastStep = useRef(1);
+  useEffect(() => {
+    if (lastStep.current === step) return;
+    lastStep.current = step;
+    const card = cardRef.current;
+    if (!card) return;
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    card.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    card.focus({ preventScroll: true });
+  }, [step]);
   const [category, setCategory] = useState<string>("Excavators");
   const [machine, setMachine] = useState<string>("");
   const [startDate, setStartDate] = useState("");
@@ -258,7 +271,7 @@ export default function BookingCalculator() {
           ))}
         </div>
 
-        <div className="bg-background border border-secondary rounded-2xl p-4 md:p-8">
+        <div ref={cardRef} tabIndex={-1} className="bg-background border border-secondary rounded-2xl p-4 md:p-8 scroll-mt-32 outline-none">
 
           {/* ── Step 1: Choose equipment ── */}
           {step === 1 && (
