@@ -204,7 +204,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
       )}
 
       {step > 0 && step < THANKS_STEP && (
-        <button type="button" onClick={() => setStep(step - 1)} disabled={sending} className="mt-3 inline-flex items-center gap-1 text-sm text-muted-foreground">
+        <button type="button" onClick={() => setStep(step - 1)} disabled={sending} className="mt-3 inline-flex min-h-[44px] items-center gap-1 text-sm text-muted-foreground">
           <ArrowLeft size={15} aria-hidden="true" /> Back
         </button>
       )}
