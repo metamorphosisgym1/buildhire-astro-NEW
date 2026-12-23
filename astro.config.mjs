@@ -80,7 +80,13 @@ function deliveryCopyGuard() {
             || /\/equipment\/(08t-mini|1t-mini|17t-mini|35t|55t|145t|mini)-excavator-hire-sydney\/index\.html$/.test(unixPath)
             // Home, blog, FAQ and answer pages keep it from 24 Dec 2026: every line there now matches Will's cover (PL-011).
             || /\/(blog|faq|answers)\/([^/]+\/)?index\.html$/.test(unixPath)
+            // Industry pages, the shared header bar and the Sydney /hire/<machine>/<suburb>/ pages keep it from 24 Dec 2026
+            // (0.8T to 14.5T, Murphy 20 Dec 2026). The /hire/ template itself leaves it off for regional towns.
+            || /\/industries\/([^/]+\/)?index\.html$/.test(unixPath)
+            || /\/hire\/[^/]+\/[^/]+\/index\.html$/.test(unixPath)
             || unixPath === join(fileURLToPath(dir), 'index.html').replace(/\\/g, '/');
+          // 'Book by 12pm for next-day delivery to <suburb>' stays on the area pages, bar the four outer towns Will has not confirmed.
+          const keepDeadline = /\/service-areas\/(?!appin|picton|richmond|windsor)[^/]+\/index\.html$/.test(unixPath);
           const html = await readFile(file, 'utf8');
           // Phrase swaps are safe anywhere. The sentence rewrites only run on
           // visible body text, never on <head> (titles, meta) or <script>
@@ -90,7 +96,7 @@ function deliveryCopyGuard() {
             .replace(/next-day delivery/gi, (m) => (keepNextDay ? m : m[0] === 'N' ? 'Delivery subject to availability' : 'delivery subject to availability'))
             .replace(/for an instant price/gi, 'to start a quote request');
           const sentenceRewrites = (text) => text
-            .replace(bookingDeadline, 'Share your equipment, dates and site details to confirm availability and a delivery quote.')
+            .replace(bookingDeadline, (m) => (keepDeadline ? m : 'Share your equipment, dates and site details to confirm availability and a delivery quote.'))
             .replace(legacyDeliverVerbPrice, replacement)
             .replace(legacyDeliveryPrice, replacement)
             .replace(instantPriceClaim, 'Use the online booking flow to share your equipment and hire details, then confirm availability and delivery with BuildHire.');

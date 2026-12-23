@@ -28,7 +28,7 @@ export async function getStaticPaths() {
 const { item, location, industry } = Astro.props;
 
 const title = `${item.shortName} Hire for ${industry.name} in ${location.name} | BuildHire`;
-const description = `Hire a ${item.shortName.toLowerCase()} for ${industry.name.toLowerCase()} in ${location.name}, NSW. BuildHire delivers late-model equipment next day across ${location.region}. From ${item.price} inc GST.`;
+const description = `Hire a ${item.shortName.toLowerCase()} for ${industry.name.toLowerCase()} in ${location.name}, NSW. Delivery is quoted for your site. From ${item.price} inc GST.`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/${industry.slug}/`;
 const parentPath = `/hire/${item.slug}/${location.slug}/`;
 
@@ -112,7 +112,7 @@ const faqSchema = {
           {item.shortName} Hire for {industry.name} in {location.name}
         </h1>
         <p class="text-white/70 text-xl mb-8 max-w-2xl">
-          {industry.longDescription} Next-day delivery to {location.name} and across {location.region}.
+          {industry.longDescription} Delivery to {location.name} is quoted for your site.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
@@ -157,7 +157,7 @@ const faqSchema = {
         </p>
         <div class="grid sm:grid-cols-2 gap-6">
           {[
-            { icon: "🚛", title: `Next-Day Delivery to ${location.name}`, desc: `Book before 12pm for next-day delivery to ${location.name} and surrounding ${location.region} areas.` },
+            { icon: "🚛", title: `Delivery to ${location.name}`, desc: `Delivery to ${location.name} is quoted for your site.` },
             { icon: "💰", title: `From ${item.price}`, desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
             { icon: "🔧", title: "Late-Model Fleet", desc: `Late-model ${item.shortName} machines, regularly serviced and maintained to the highest standards.` },
             { icon: "📞", title: "7-Day Support", desc: "Our team is available 7 days a week to help with bookings, site questions, and on-site support." }
@@ -196,7 +196,7 @@ const faqSchema = {
           Ready to Hire a {item.shortName} in {location.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg">
-          Book online in 60 seconds or call us for an instant quote. Next-day delivery to {location.name} available.
+          Book online in 60 seconds or call us for an instant quote. Delivery to {location.name} is quoted for your site.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">

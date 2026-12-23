@@ -12,13 +12,13 @@ export const industries: Industry[] = [
     slug: "pool-builders",
     name: "Pool Builders",
     headline: "Equipment Hire for Pool Builders",
-    description: "Dry hire excavators and mini dumpers for pool builders across Sydney. Next-day delivery, transparent pricing.",
-    longDescription: "Pool builders across Sydney rely on BuildHire for fast, reliable equipment hire. Whether you're excavating a concrete pool, fibreglass shell, or plunge pool, our fleet of mini excavators and tracked mini dumpers are purpose-built for residential pool work: tight access, low ground pressure, and next-day delivery to your site.",
+    description: "Dry hire excavators and mini dumpers for pool builders across Sydney. Delivery quoted for your site.",
+    longDescription: "Pool builders across Sydney rely on BuildHire for fast, reliable equipment hire. Whether you're excavating a concrete pool, fibreglass shell, or plunge pool, our fleet of mini excavators and tracked mini dumpers are purpose-built for residential pool work: tight access and low ground pressure.",
     equipmentRecommendations: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg", "0-8t-mini-excavator"],
     faqs: [
       { q: "What size excavator do pool builders typically use?", a: "Most residential pool excavations use a 1.7T or 3.5T excavator depending on pool size and access. A 1.7T fits through standard residential gates and is ideal for pools up to 8m. Larger pools or commercial projects typically require a 3.5T." },
       { q: "Do I need a licence to operate an excavator for pool work?", a: "No. No licence is needed to operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card." },
-      { q: "Can BuildHire deliver to pool construction sites across Sydney?", a: "Yes. BuildHire delivers to all major Sydney suburbs. Book before 12pm for next-day delivery." }
+      { q: "Can BuildHire deliver to pool construction sites across Sydney?", a: "Yes. BuildHire delivers to all major Sydney suburbs. Delivery is quoted for your site." }
     ]
   },
   {
@@ -87,7 +87,7 @@ export const industries: Industry[] = [
     slug: "demolition-contractors",
     name: "Demolition Contractors",
     headline: "Equipment Hire for Demolition Contractors",
-    description: "Excavators for demolition and site clearing across Sydney. Heavy-duty fleet, next-day delivery.",
+    description: "Excavators for demolition and site clearing across Sydney. Heavy-duty fleet, delivery quoted for your site.",
     longDescription: "Demolition contractors across Sydney use BuildHire's excavators for structure demolition, site clearing, and debris removal. Our 3.5T and 5.5T excavators are well-suited for residential demolition work, with hydraulic hammers available for slabs and footings.",
     equipmentRecommendations: ["3-5t-excavator", "5-5t-excavator"],
     faqs: [

@@ -15,6 +15,11 @@ export async function getStaticPaths() {
 const { area } = Astro.props;
 
 const title = `Excavator Hire ${area.name} | Next-Day Delivery | BuildHire`;
+// Guarantee cover: 0.8T to 14.5T across Sydney (Murphy, 20 Dec 2026), 0.8T to 5.5T in Wollongong (Will, 6 Dec 2026).
+// The four outer towns keep the older sizes until Will confirms them (portal d1f0c703).
+const nextDaySizes = ['appin', 'picton', 'richmond', 'windsor'].includes(area.slug)
+  ? '1.7T, 3.5T or 5.5T'
+  : area.slug === 'wollongong' ? '0.8T to 5.5T excavator' : '0.8T to 14.5T excavator';
 const description = `BuildHire delivers excavators and construction equipment to ${area.name} and surrounding suburbs. Next-day delivery, transparent pricing, late-model Yanmar fleet. Call 1300 157 882.`;
 const canonicalPath = `/service-areas/${area.slug}/`;
 
@@ -168,7 +173,7 @@ const breadcrumbSchema = {
         </h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { icon: "🚛", title: "Next-Day Delivery", desc: `Book a 1.7T, 3.5T or 5.5T before 12pm for guaranteed next-day delivery to ${area.name}.` },
+            { icon: "🚛", title: "Next-Day Delivery", desc: `Book a ${nextDaySizes} before 12pm for guaranteed next-day delivery to ${area.name}.` },
             { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
             { icon: "🔧", title: "Late-Model Fleet", desc: "Low-hour Yanmar and Case machines serviced to the highest standards." },
             { icon: "📱", title: "Phone Support", desc: "Call our team on 1300 157 882 for same-day enquiries and booking changes." }
@@ -255,7 +260,7 @@ const breadcrumbSchema = {
           Ready to Book Excavator Hire in {area.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg leading-relaxed">
-          Book online in 60 seconds or call us for an instant quote. {!['appin', 'picton', 'richmond', 'windsor'].includes(area.slug) && `Book before 12pm for guaranteed next-day delivery to ${area.name}.`}
+          Book online in 60 seconds or call us for an instant quote. {!['appin', 'picton', 'richmond', 'windsor'].includes(area.slug) && `Book ${area.slug === "wollongong" ? "a 0.8T to 5.5T excavator " : ""}before 12pm for guaranteed next-day delivery to ${area.name}.`}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a

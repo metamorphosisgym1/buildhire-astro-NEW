@@ -94,6 +94,11 @@ const categories = [
   },
 ];
 
+// Any answer missing from the lists above still gets a link here, so no answer page is an orphan.
+const listed = new Set(categories.flatMap((c) => c.slugs));
+const unlisted = aeoAnswers.map((a) => a.slug).filter((slug) => !listed.has(slug));
+if (unlisted.length) categories.push({ name: "More Hire Guides", icon: "📌", slugs: unlisted });
+
 // Build a lookup map
 const answerMap = Object.fromEntries(aeoAnswers.map(a => [a.slug, a]));
 ---

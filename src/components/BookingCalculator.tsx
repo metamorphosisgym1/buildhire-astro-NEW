@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
-import { isAustralianMobile, newEventId, sendLead } from "../lib/sendLead";
+import { isAustralianMobile, newEventId, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 // Custom SVG icon components
 const ExcavatorIcon = ({ size = 28, className = "" }: { size?: number; className?: string }) => (
@@ -149,6 +149,10 @@ export default function BookingCalculator() {
   const [aiAsked, setAiAsked] = useState("");
   const [phoneError, setPhoneError] = useState(false);
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
+  // One event per booking: a second try after a failed send reuses the same ID.
+  const leadEventId = useRef("");
 
   // Each step has a different height, so without this the next step opened above the screen
   // (532px on a phone). Bring the form card back under the fixed header on every step change and on the sent message.
@@ -199,30 +203,19 @@ export default function BookingCalculator() {
       : (selectedMachine?.rate ?? 0) * days;
 
   // Sends the booking to GHL through the same route as the /hire-now/ form (WhatsApp retired 28 Nov 2026).
-  const handleSendBooking = () => {
+  const handleSendBooking = async () => {
     if (!isAustralianMobile(phone)) {
       setPhoneError(true);
       return;
     }
-    if (sent) return;
-    setSent(true);
-    const eventId = newEventId();
-    trackBuildHireEvent(
-      "generate_lead",
-      {
-        lead_channel: "form",
-        booking_form: "booking_calculator",
-        equipment_category: category,
-        equipment_name: machine,
-        hire_days: days,
-        delivery_suburb_provided: Boolean(suburb),
-        job_type: jobType || "not_provided",
-        site_access: siteAccess || "not_provided",
-        found_us: foundUs || "not_provided",
-      },
-      eventId
-    );
-    sendLead(
+    if (sent || sending) return;
+    setSending(true);
+    setSendFailed(false);
+    const firstTry = !leadEventId.current;
+    if (firstTry) leadEventId.current = newEventId();
+    const eventId = leadEventId.current;
+    // Send first, so a tracking tag that throws can never stop a lead.
+    const sendResult = sendLead(
       {
         form: "booking_calculator",
         name: name.trim(),
@@ -239,6 +232,29 @@ export default function BookingCalculator() {
       },
       eventId
     );
+    try {
+      if (firstTry) trackBuildHireEvent(
+        "generate_lead",
+        {
+          lead_channel: "form",
+          booking_form: "booking_calculator",
+          equipment_category: category,
+          equipment_name: machine,
+          hire_days: days,
+          delivery_suburb_provided: Boolean(suburb),
+          job_type: jobType || "not_provided",
+          site_access: siteAccess || "not_provided",
+          found_us: foundUs || "not_provided",
+        },
+        eventId
+      );
+    } catch {
+      // Tracking must not affect the booking.
+    }
+    const ok = await sendResult;
+    setSending(false);
+    if (ok) setSent(true);
+    else setSendFailed(true);
   };
 
   return (
@@ -604,19 +620,24 @@ export default function BookingCalculator() {
 
               <div className="flex gap-4">
                 <button
-                  onClick={() => setStep(2)}
+                  onClick={() => setStep(2)} disabled={sending}
                   className="border border-secondary text-foreground px-6 py-3 rounded-md font-medium hover:border-primary transition-colors"
                 >
                   Back
                 </button>
                 <button
                   onClick={handleSendBooking}
-                  disabled={!name || !phone}
+                  disabled={!name || !phone || sending}
                   className="flex-1 bg-primary text-primary-foreground h-12 md:h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
                 >
-                  Check Dates and Book
+                  {sending ? "Sending..." : "Check Dates and Book"}
                 </button>
               </div>
+              {sendFailed && (
+                <p role="alert" className="text-sm text-destructive mt-3 text-center">
+                  <a href="tel:1300157882" className="underline font-semibold">{SEND_FAILED}</a>
+                </p>
+              )}
 
               <p className="text-xs text-muted-foreground mt-4 text-center">
                 By sending, you're OK with Build Hire calling and texting you about your hire and machine availability.{" "}
