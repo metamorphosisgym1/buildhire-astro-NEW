@@ -1957,7 +1957,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     slug: "excavator-hire-parramatta",
     question: "Where can I hire an excavator in Parramatta?",
     category: "Location",
-    shortAnswer: "BuildHire delivers excavators directly to Parramatta and all Western Sydney suburbs. Book online for next-day delivery — no depot pickup required.",
+    shortAnswer: "BuildHire delivers excavators directly to Parramatta and all Western Sydney suburbs. Book online for next-day delivery, no depot pickup needed.",
     fullAnswer: `## Excavator Hire in Parramatta\n\nParramatta is one of BuildHire's busiest delivery zones. We service all of Western Sydney including Parramatta, Westmead, Granville, Harris Park, Merrylands, and Woodville.\n\n### Available Equipment\n\n- **0.8T Mini Excavator:** tight residential blocks, garden work, footings\n- **1.7T Mini Excavator:** most popular for Parramatta residential projects\n- **3.5T Excavator:** commercial and civil work in Parramatta CBD surrounds\n- **5.5T and 14.5T Excavators:** larger projects\n\n### Delivery to Parramatta\n\nDelivery and collection are quoted for your site and hire dates. Next-day delivery available for bookings placed before 12pm. Call 1300 157 882 or book online at buildhire.com.au.`,
     relatedQuestions: [
       { q: "How much does excavator hire cost in Parramatta?", a: "From $205/day for a 1.7T mini excavator, plus delivery and collection quoted for your site." },
