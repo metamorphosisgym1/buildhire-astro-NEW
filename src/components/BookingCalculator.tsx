@@ -136,19 +136,6 @@ function formatDate(dateStr: string): string {
 
 export default function BookingCalculator() {
   const [step, setStep] = useState(1);
-  // Each step has a different height, so without this the next step opened above the screen
-  // (532px on a phone). Bring the form card back under the fixed header on every step change.
-  const cardRef = useRef<HTMLDivElement>(null);
-  const lastStep = useRef(1);
-  useEffect(() => {
-    if (lastStep.current === step) return;
-    lastStep.current = step;
-    const card = cardRef.current;
-    if (!card) return;
-    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    card.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
-    card.focus({ preventScroll: true });
-  }, [step]);
   const [category, setCategory] = useState<string>("Excavators");
   const [machine, setMachine] = useState<string>("");
   const [startDate, setStartDate] = useState("");
@@ -162,6 +149,22 @@ export default function BookingCalculator() {
   const [aiAsked, setAiAsked] = useState("");
   const [phoneError, setPhoneError] = useState(false);
   const [sent, setSent] = useState(false);
+
+  // Each step has a different height, so without this the next step opened above the screen
+  // (532px on a phone). Bring the form card back under the fixed header on every step change and on the sent message.
+  const cardRef = useRef<HTMLDivElement>(null);
+  const lastView = useRef("1");
+  useEffect(() => {
+    const view = sent ? "sent" : String(step);
+    if (lastView.current === view) return;
+    lastView.current = view;
+    // Instant and after layout: a smooth scroll is cancelled when the card changes height under it.
+    const frame = requestAnimationFrame(() => {
+      cardRef.current?.scrollIntoView({ behavior: "instant", block: "start" });
+      cardRef.current?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [step, sent]);
 
   useEffect(() => {
     trackBuildHireEvent("booking_step_view", {
