@@ -63,7 +63,7 @@ const availableEquipment: EquipmentItem[] = [
       "Dig Depth": "1,460 mm",
       "Bucket Capacity": "0.02 m³",
       "Engine Power": "7.7 kW",
-      "Tail Swing": "Zero",
+      "Tail Swing": "Conventional",
       "Transport Width": "680 mm",
     },
   },

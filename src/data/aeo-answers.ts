@@ -496,7 +496,7 @@ A zero tail swing (ZTS) excavator is a mini excavator designed so that the count
 
 On a standard mini excavator, the counterweight extends beyond the tracks by 200 to 400mm when swinging. This means you need clearance behind and beside the machine for safe operation. In a standard residential backyard, this is rarely an issue.
 
-On a zero tail swing excavator, the counterweight stays within the track width. This allows the machine to work right up against a wall, fence, or structure without risk of collision.
+On a zero tail swing excavator, the counterweight stays within the track width. That holds with the tracks out. With the tracks pulled in, the rear can swing past them, so leave room beside a wall, fence or structure.
 
 ### When Do You Need a Zero Tail Swing Excavator?
 
