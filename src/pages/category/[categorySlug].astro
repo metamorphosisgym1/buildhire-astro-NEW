@@ -142,7 +142,7 @@ const itemListSchema = {
           </h2>
           <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
             {relevantUseCases.map(uc => (
-              <a href={`/hire/${categoryEquipment[0]?.slug}/use-case/${uc.slug}/`} class="bg-white rounded-xl px-5 py-4 hover:shadow-md transition group flex justify-between items-center">
+              <a href={`/hire/${categoryEquipment.find(e => uc.equipmentRecommendations.includes(e.slug))?.slug}/use-case/${uc.slug}/`} class="bg-white rounded-xl px-5 py-4 hover:shadow-md transition group flex justify-between items-center">
                 <span class="font-medium text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition">{uc.name}</span>
                 <span class="text-[var(--color-primary)] ml-2">→</span>
               </a>

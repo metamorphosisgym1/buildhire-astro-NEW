@@ -1,19 +1,20 @@
+import { pickMachine } from "../lib/pickMachine";
 import { useState } from "react";
-const sv08Img = "/assets/sv08-excavator.png";
-const kubotaU10Img = "/assets/kubota-u10-5-branded.webp";
-const vio17Img = "/assets/vio17-excavator.png";
+const sv08Img = "/assets/sv08-excavator-800.webp";
+const kubotaU10Img = "/assets/kubota-u10-5-branded-800.webp";
+const vio17Img = "/assets/vio17-excavator-800.webp";
 
-const vio35Img = "/assets/vio35-excavator.png";
-const vio55Img = "/assets/vio55-excavator.png";
-const vio80Img = "/assets/vio80-excavator.png";
+const vio35Img = "/assets/vio35-excavator-800.webp";
+const vio55Img = "/assets/vio55-excavator-800.webp";
+const vio80Img = "/assets/vio80-excavator-800.webp";
 const loaderImg = "/assets/wheel-loader.webp";
 const skidsteerImg = "/assets/skidsteer-lilac.webp";
 const backhoeImg = "/assets/backhoe-loader.webp";
 const miniDumperImg = "/assets/mini-dumper.webp";
-const cormidiC7xImg = "/assets/cormidi-c7x.jpg";
+const cormidiC7xImg = "/assets/cormidi-c7x-800.webp";
 const cormidiC85Img = "/assets/cormidi-c85.webp";
 const rockBreakerImg = "/assets/rock-breaker-buildhire.webp";
-const sieveBucketImg = "/assets/sieve-bucket-tiger.png";
+const sieveBucketImg = "/assets/sieve-bucket-tiger-800.webp";
 const augerImg = "/assets/auger-drive.jpg";
 const rockGrabImg = "/assets/rock-grab.webp";
 
@@ -62,7 +63,7 @@ const availableEquipment: EquipmentItem[] = [
       "Dig Depth": "1,460 mm",
       "Bucket Capacity": "0.02 m³",
       "Engine Power": "7.7 kW",
-      "Tail Swing": "Zero",
+      "Tail Swing": "Conventional",
       "Transport Width": "680 mm",
     },
   },
@@ -340,6 +341,7 @@ function EquipmentCard({
               <div className="flex items-center gap-3">
                 <a
                   href="#booking"
+                  onClick={() => pickMachine(item.name, item.category)}
                   className="flex-1 text-center bg-primary text-primary-foreground py-2.5 rounded-md font-medium text-sm hover:scale-105 transition-transform"
                 >
                   Book Now
@@ -471,7 +473,10 @@ export default function EquipmentGrid() {
                   <div className="flex flex-col gap-2">
                     <a
                       href="#booking"
-                      onClick={() => setSelectedItem(null)}
+                      onClick={() => {
+                        pickMachine(selectedItem.name, selectedItem.category);
+                        setSelectedItem(null);
+                      }}
                       className="inline-block text-center bg-primary text-primary-foreground px-6 py-3 rounded-md font-semibold text-sm hover:scale-105 transition-transform"
                     >
                       Book This Machine

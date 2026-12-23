@@ -51,7 +51,7 @@ const equipmentCatalog: Equipment[] = [
     shortName: "1T Mini Excavator",
     category: "Excavators",
     description: "Versatile 1-tonne mini excavator offering excellent digging power in confined spaces. Zero tail swing design.",
-    longDescription: "The Kubota U10-5 combines compact dimensions with impressive digging capability. Its zero tail swing design means the rear of the machine stays within the track width, making it perfect for working in tight spaces.",
+    longDescription: "The Kubota U10-5 combines compact dimensions with impressive digging capability. Its zero tail swing design means the rear of the machine stays within the track width with the tracks out, making it perfect for working in tight spaces.",
     price: "$200/day",
     priceNum: "200",
     weeklyPrice: "$1,000/week",
@@ -71,7 +71,7 @@ const equipmentCatalog: Equipment[] = [
     ],
     faqs: [
       { q: "How much does it cost to hire a 1T mini excavator?", a: "BuildHire's 1T Kubota U10-5 starts from $200/day (incl GST). Weekly rate is $1,000/week (incl GST). Delivery and collection are quoted for your site and hire dates." },
-      { q: "What is zero tail swing?", a: "Zero tail swing means the rear counterweight of the excavator does not extend beyond the track width when rotating. This allows you to work safely right up against walls, fences, and other obstacles." },
+      { q: "What is zero tail swing?", a: "Zero tail swing means the rear counterweight of the excavator does not extend beyond the track width when rotating. That holds with the tracks out. With the tracks pulled in, the rear can swing past them, so leave room beside walls and fences." },
       { q: "Do I need a licence to operate a 1T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." }
     ]
   },

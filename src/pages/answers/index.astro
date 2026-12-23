@@ -14,7 +14,6 @@ const categories = [
     name: "Licences & Compliance",
     icon: "📋",
     slugs: [
-      "do-i-need-a-licence-to-hire-an-excavator-in-nsw",
       "nsw-whs-excavation-compliance",
       "owner-builder-excavator-hire-nsw",
       "excavator-hire-insurance",
@@ -65,7 +64,6 @@ const categories = [
     name: "Booking & Delivery",
     icon: "📦",
     slugs: [
-      "how-to-book-excavator-hire-online",
       "excavator-hire-same-day-sydney",
       "excavator-hire-weekend",
       "excavator-hire-booking-tips",
@@ -78,9 +76,6 @@ const categories = [
     icon: "📍",
     slugs: [
       "excavator-hire-western-sydney",
-      "excavator-hire-northern-beaches",
-      "excavator-hire-inner-west-sydney",
-      "excavator-hire-wollongong",
     ]
   },
   {
@@ -173,6 +168,18 @@ const answerMap = Object.fromEntries(aeoAnswers.map(a => [a.slug, a]));
             </div>
           );
         })}
+
+        <div>
+          <h2 class="text-xl font-bold text-[var(--color-text)] mb-5">Licences and Booking Guides</h2>
+          <div class="grid gap-3">
+            {[
+              { q: "Do you need a licence to operate a mini excavator in NSW?", href: "/blog/mini-excavator-licence-nsw/" },
+              { q: "How do I hire an excavator in Sydney?", href: "/blog/how-to-hire-an-excavator-in-sydney/" },
+            ].map(g => (
+              <a href={g.href} class="block p-5 bg-[var(--color-surface)] rounded-xl border border-[var(--color-border)] hover:border-[var(--color-primary)]/40 transition-all font-semibold text-[var(--color-text)]">{g.q}</a>
+            ))}
+          </div>
+        </div>
 
       </div>
     </section>

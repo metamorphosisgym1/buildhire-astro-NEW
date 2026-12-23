@@ -26,7 +26,7 @@ export function visitTracking(): Record<string, string> {
 }
 
 export type LeadFields = {
-  form: "hire_now" | "booking_calculator";
+  form: "hire_now" | "booking_calculator" | "machine_page";
   name: string;
   phone: string;
   email?: string;

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { trackBuildHireEvent } from "../lib/analytics";
+import { pickMachine } from "../lib/pickMachine";
 
 type JobKey = "landscaping" | "trenching" | "pool" | "demolition" | "civil";
 type AccessKey = "tight" | "standard" | "open";
@@ -22,6 +23,7 @@ function recommendationFor(job: JobKey, access: AccessKey) {
   if (access === "tight") {
     return {
       machine: "0.8T or 1T Mini Excavator",
+      formMachine: "0.8T Mini Excavator (SV08 Yanmar)",
       reason: "A compact machine is a practical starting point where gate width and turning space are the main constraints.",
     };
   }
@@ -29,6 +31,7 @@ function recommendationFor(job: JobKey, access: AccessKey) {
   if (job === "trenching") {
     return {
       machine: "1.7T Mini Excavator",
+      formMachine: "1.7T Mini Excavator (ViO17 Yanmar)",
       reason: "A 1.7T machine is often a suitable starting point for residential trenching while remaining manageable on typical sites.",
     };
   }
@@ -36,6 +39,7 @@ function recommendationFor(job: JobKey, access: AccessKey) {
   if (job === "pool" || job === "demolition") {
     return {
       machine: "3.5T Excavator",
+      formMachine: "3.5T Excavator (ViO35-7 Yanmar)",
       reason: "For larger digs, removal work and heavier material, a 3.5T machine may offer more reach and capacity than a mini excavator.",
     };
   }
@@ -43,12 +47,14 @@ function recommendationFor(job: JobKey, access: AccessKey) {
   if (job === "civil") {
     return {
       machine: "5.5T+ Excavator, request a tailored quote",
+      formMachine: "5.5T Excavator (ViO55 Yanmar)",
       reason: "Commercial and civil requirements vary by access, ground conditions, attachment needs and transport. The BuildHire team can confirm an appropriate option.",
     };
   }
 
   return {
     machine: "1T or 1.7T Mini Excavator",
+    formMachine: "1.7T Mini Excavator (ViO17 Yanmar)",
     reason: "For general landscaping and residential site work, start by comparing a compact 1T and a more capable 1.7T option.",
   };
 }
@@ -59,6 +65,7 @@ export default function ProjectPlanner() {
   const recommendation = recommendationFor(job, access);
 
   const handleQuoteStart = () => {
+    pickMachine(recommendation.formMachine, "Excavators");
     trackBuildHireEvent("equipment_planner_quote_start", {
       planner_job_type: job,
       planner_site_access: access,
@@ -114,6 +121,9 @@ export default function ProjectPlanner() {
             <a href="#booking" onClick={handleQuoteStart} className="flex items-center justify-center bg-primary text-primary-foreground h-12 rounded-md font-semibold hover:scale-[1.02] transition-transform">
               Get availability & delivery quote →
             </a>
+            <p className="text-sm text-muted-foreground text-center">
+              The form opens with the {recommendation.formMachine.split(" ")[0]} picked. You can change it there.
+            </p>
           </div>
         </div>
       </div>

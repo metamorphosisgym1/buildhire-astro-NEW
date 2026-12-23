@@ -32,7 +32,8 @@ const mobileLinks = [
   { label: "About Us", href: "/about-us/" },
 ];
 
-export default function Header({ overHero = false }: { overHero?: boolean }) {
+// bookHref: "#form" on machine pages that carry their own booking form.
+export default function Header({ overHero = false, bookHref = "/#booking" }: { overHero?: boolean; bookHref?: string }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [showBanner, setShowBanner] = useState(true);
@@ -72,15 +73,17 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
 
   return (
     <>
+      {/* Bar and header stack in one fixed box, so a bar of any height never covers the menu. */}
+      <div className="fixed top-0 left-0 right-0 z-50">
       {/* Announcement bar */}
       {showBanner && (
-        <div className="fixed top-0 left-0 right-0 z-[60] bg-primary text-primary-foreground text-center text-sm py-2 px-6">
+        <div className="relative bg-primary text-primary-foreground text-center text-xs leading-4 py-1.5 pl-4 pr-10 sm:text-sm sm:leading-5 sm:py-2 sm:px-10">
           <span className="font-medium">
-            🚛 Book a 0.8T to 14.5T excavator before 12pm: on your Sydney site the next day, guaranteed
+            <span className="hidden sm:inline" aria-hidden="true">🚛 </span>Book a 0.8T to 14.5T excavator before 12pm: on your Sydney site the next day, guaranteed
           </span>
           <button
             onClick={() => setShowBanner(false)}
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-primary-foreground/70 hover:text-primary-foreground"
+            className="absolute right-0 top-0 h-full w-10 flex items-center justify-center text-primary-foreground/70 hover:text-primary-foreground"
             aria-label="Close announcement"
           >
             <X size={16} />
@@ -88,9 +91,7 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
         </div>
       )}
       <header
-        className={`fixed left-0 right-0 z-50 transition-all duration-500 ${
-          showBanner ? "top-[40px]" : "top-0"
-        } ${
+        className={`transition-all duration-500 ${
           solid
             ? "glass-header py-3 shadow-sm"
             : "bg-transparent py-5"
@@ -162,7 +163,7 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
               About
             </a>
             <a
-              href="/#booking"
+              href={bookHref}
               className="bg-primary text-primary-foreground px-6 py-2.5 rounded-md font-semibold text-sm hover:scale-105 transition-transform"
             >
               Book Now
@@ -187,6 +188,7 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
           </button>
         </div>
       </header>
+      </div>
       {/* Mobile overlay */}
       {mobileOpen && (
         <div className="fixed inset-0 z-[55] bg-background flex flex-col items-center justify-center gap-6 animate-scale-in overflow-y-auto py-16">
@@ -208,7 +210,7 @@ export default function Header({ overHero = false }: { overHero?: boolean }) {
             </a>
           ))}
           <a
-            href="/#booking"
+            href={bookHref}
             className="bg-primary text-primary-foreground px-8 py-3 rounded-md font-semibold text-lg mt-4"
             onClick={() => setMobileOpen(false)}
           >

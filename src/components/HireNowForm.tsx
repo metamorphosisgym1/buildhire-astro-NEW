@@ -35,7 +35,8 @@ const inputClass =
   "w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[hsl(var(--emerald))] focus:outline-none transition-colors";
 
 // machine: set on a machine landing page, so the machine question is skipped.
-export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { machine?: string; cta?: string } = {}) {
+// formName: tells leads and GA4 which form was used ("machine_page" on the /equipment/ pages).
+export default function HireNowForm({ machine, cta = "Send to Build Hire", formName = "hire_now" }: { machine?: string; cta?: string; formName?: "hire_now" | "machine_page" } = {}) {
   const questions = machine ? QUESTIONS.filter((q) => q.key !== "machine") : QUESTIONS;
   const CONTACT_STEP = questions.length;
   const THANKS_STEP = CONTACT_STEP + 1;
@@ -51,8 +52,8 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
   const [sendFailed, setSendFailed] = useState(false);
 
   useEffect(() => {
-    trackBuildHireEvent("booking_step_view", { booking_step: step + 1, booking_form: "hire_now" });
-  }, [step]);
+    trackBuildHireEvent("booking_step_view", { booking_step: step + 1, booking_form: formName });
+  }, [step, formName]);
 
   const choose = (key: AnswerKey, value: string) => {
     setAnswers((current) => ({ ...current, [key]: value }));
@@ -75,7 +76,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
     const eventId = leadEventId.current;
     // Send first, so a tracking tag that throws can never stop a lead.
     const sendResult = sendLead(
-      { form: "hire_now", ...answers, name: name.trim(), phone: phone.trim(), email: email.trim() },
+      { form: formName, ...answers, name: name.trim(), phone: phone.trim(), email: email.trim() },
       eventId
     );
     try {
@@ -87,7 +88,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
           equipment_name: answers.machine,
           customer_type: answers.who,
           hire_length: answers.length,
-          booking_form: "hire_now",
+          booking_form: formName,
         },
         eventId
       );

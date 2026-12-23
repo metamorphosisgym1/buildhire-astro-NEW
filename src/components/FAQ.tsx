@@ -38,7 +38,7 @@ function FaqItem({ faq }: { faq: typeof faqs[0] }) {
 export default function FAQ() {
   return (
     <section className="relative py-24 px-6 overflow-hidden" aria-labelledby="faq-heading">
-      <img src="/assets/bg-excavator-2.webp" alt="" className="absolute inset-0 w-full h-full object-cover" aria-hidden="true" />
+      <img src="/assets/bg-excavator-2-1100.webp" loading="lazy" alt="" className="absolute inset-0 w-full h-full object-cover" aria-hidden="true" />
       <div className="absolute inset-0 bg-black/45" />
       <div className="container mx-auto max-w-3xl relative z-10">
         <p className="label-text text-primary text-center mb-3 text-sm">

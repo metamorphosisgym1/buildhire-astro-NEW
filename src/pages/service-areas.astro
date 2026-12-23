@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import StickyBottomBar from '../components/StickyBottomBar';
+import { googleProfileUrl, googleReviewCount } from '../data/googleReviews';
 import { serviceAreaContent } from '../data/serviceAreaContent';
 
 const title = "Excavator Hire Service Areas | Sydney & NSW | BuildHire";
@@ -48,7 +49,7 @@ const breadcrumbSchema = {
     <Header client:load />
 
     <!-- Hero -->
-    <section class="bg-[hsl(var(--background))] pt-28 pb-16">
+    <section class="bg-[hsl(var(--background))] pt-32 pb-16">
       <div class="max-w-5xl mx-auto px-6">
         <nav class="text-sm text-[hsl(var(--muted-foreground))] mb-6 flex items-center gap-2">
           <a href="/" class="hover:text-[var(--color-primary)] transition-colors">Home</a>
@@ -64,7 +65,7 @@ const breadcrumbSchema = {
           Excavator Hire Service Areas
         </h1>
         <p class="text-xl text-[hsl(var(--muted-foreground))] mb-8 max-w-3xl leading-relaxed">
-          BuildHire delivers late-model Yanmar and Case excavators across Sydney. Find your area below for local pricing, availability, and next-day delivery.
+          Dry hire from $200 a day, incl GST. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Find your area below.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
@@ -74,6 +75,7 @@ const breadcrumbSchema = {
             📞 1300 157 882
           </a>
         </div>
+        <p class="mt-4"><a href={googleProfileUrl} target="_blank" rel="noopener" class="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-4 text-[hsl(var(--foreground))]">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
       </div>
     </section>
 

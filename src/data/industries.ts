@@ -56,7 +56,7 @@ export const industries: Industry[] = [
     equipmentRecommendations: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"],
     faqs: [
       { q: "What size excavator is best for plumbing trenches?", a: "For standard residential plumbing trenches (300-600mm wide), the 0.8T or 1T mini excavator is ideal. For deeper service trenches or larger diameter pipes, the 1.7T provides more digging depth and power." },
-      { q: "Can mini excavators dig next to existing structures?", a: "Yes. Our mini excavators have a zero-tail-swing design, allowing them to work safely within 200mm of walls, fences, and structures without risk of damage." }
+      { q: "Can mini excavators dig next to existing structures?", a: "Yes, with care. The 1T and 1.7T have zero tail swing with the tracks out. With the tracks pulled in, the rear can swing past them, so leave room beside the wall or fence. The boom and bucket still need room, and digging close to a footing can weaken it, so check with your builder or engineer first." }
     ]
   },
   {
