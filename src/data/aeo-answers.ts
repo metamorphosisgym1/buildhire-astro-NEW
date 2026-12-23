@@ -152,7 +152,7 @@ BuildHire does not offer wet hire. If you need an operator, you'll need to sourc
 
 ### Who Uses Dry Hire Excavators?
 
-**Owner builders:** Dry hiring a mini excavator for pool excavation, footing work, or service trenching is one of the most cost-effective decisions an owner builder can make. A 2-day hire at $205/day saves $800–$1,600 compared to wet hire.
+**Owner builders:** Dry hiring a mini excavator for pool excavation, footing work, or service trenching is one of the most cost-effective decisions an owner builder can make. A 2-day hire at $205/day saves $790 to $1,990 compared to wet hire.
 
 **Landscapers:** Professional landscapers hire mini excavators for retaining walls, drainage, turf preparation, and garden reshaping. Dry hire gives them the machine when they need it, for as long as they need it.
 
@@ -274,7 +274,7 @@ BuildHire's full-size option is the 14.5T Case CX145C, for bulk earthworks and c
 | Gate access | 0.8T to 1.7T fit most side gates; the 3.5T and 5.5T need a gate wider than about 1,740mm or 1,990mm | Requires large access |
 | Ground pressure | Low — rubber tracks | High — can damage surfaces |
 | Licence (NSW) | None needed (White Card on a construction site) | None needed (White Card on a construction site) |
-| Hire cost | $200–$490/day | $600–$1,500+/day |
+| Hire cost | $200 to $370/day | Our 14.5T is $490/day |
 | Best for | Residential, landscaping, light commercial | Commercial, civil, bulk earthmoving |
 
 ### Which Is Right for Your Project?
@@ -516,9 +516,9 @@ The purchase price of a mini excavator is just the beginning. The true cost of o
 
 At BuildHire's daily rate of $205/day for a 1.7T mini excavator:
 
-- 30 days of hire = $8,400
-- 50 days of hire = $14,000
-- 100 days of hire = $28,000
+- 30 days of hire = $6,150
+- 50 days of hire = $10,250
+- 100 days of hire = $20,500
 
 When you factor in the full cost of ownership (not just purchase price), the break-even point is approximately **150–200 days of use per year**. If you use an excavator fewer than 150 days per year, hiring is cheaper.
 

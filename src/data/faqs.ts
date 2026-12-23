@@ -46,7 +46,7 @@ export const faqs: FAQ[] = [
   {
     slug: "does-buildhire-offer-next-day-delivery",
     question: "Does BuildHire offer next-day delivery?",
-    answer: "Yes. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney, Wollongong and the Blue Mountains. For anywhere else in NSW, call 1300 157 882 to confirm timing.",
+    answer: "Yes. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. The 0.8T to 5.5T are also guaranteed next day to Wollongong and the Blue Mountains. For anywhere else in NSW, call 1300 157 882 to confirm timing.",
     category: "Delivery & Logistics"
   },
   {
@@ -199,7 +199,7 @@ export const faqs: FAQ[] = [
   {
     slug: "how-far-in-advance-do-i-need-to-book",
     question: "How far in advance do I need to book equipment?",
-    answer: "Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. For weekend hires, we recommend booking by Thursday. In spring and summer, we recommend booking 2 to 3 days ahead. Call 1300 157 882 to check current availability.",
+    answer: "Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. For Saturday delivery, book before 12pm Friday. In spring and summer, booking a few days ahead helps you get the machine you want. Call 1300 157 882 to check current availability.",
     category: "General"
   },
   {
@@ -253,7 +253,7 @@ export const faqs: FAQ[] = [
   { slug: "what-areas-does-buildhire-deliver-to", question: "What areas does BuildHire deliver to?", answer: "BuildHire delivers to all major Sydney suburbs and nearby areas including Wollongong and the Blue Mountains, and beyond. Delivery charges may vary for regional locations. Call 1300 157 882 to confirm delivery availability and pricing for your area.", category: "Delivery & Logistics" },
   { slug: "how-long-does-delivery-take", question: "How long does equipment delivery take?", answer: "For next-day delivery, book before 12pm the day prior. Delivery is typically completed in the morning between 7am and 12pm, though exact times depend on the delivery schedule. You will receive a call from the driver with an estimated arrival time on the morning of delivery.", category: "Delivery & Logistics" },
   { slug: "can-buildhire-deliver-to-a-construction-site", question: "Can BuildHire deliver to a construction site?", answer: "Yes, BuildHire regularly delivers to active construction sites. Please ensure there is a clear, safe area for the delivery truck to unload. If the site has restricted access or specific delivery requirements, contact us when booking to discuss logistics.", category: "Delivery & Logistics" },
-  { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "BuildHire is primarily a delivery service and does not operate a customer pick-up depot. All equipment is delivered and collected by our team. This ensures the machine is transported safely and correctly, and that you receive a full briefing on operation at the time of delivery.", category: "Delivery & Logistics" },
+  { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "Yes, by arrangement. Excavators and the mini dumper can be collected from our Arncliffe yard, and a plant trailer for the 1.7T is $50/day incl GST. Most customers have the machine delivered. Call 1300 157 882 to arrange a pick-up time.", category: "Delivery & Logistics" },
   { slug: "what-do-i-need-to-prepare-for-equipment-delivery", question: "What do I need to prepare for equipment delivery?", answer: "Ensure there is a clear, level area for the delivery truck to park and unload. The driveway or street access should accommodate a large tilt-tray truck. Remove any obstacles from the delivery path. Have a valid ID ready for the driver. Ensure someone is on site at the time of delivery to receive the machine and sign the hire agreement.", category: "Delivery & Logistics" },
 
   // Plumbing & Trenching
