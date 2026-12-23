@@ -3,7 +3,7 @@ import { googleProfileUrl, googleReviewCount } from "../data/googleReviews";
 
 export default function Hero() {
   return (
-    <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
+    <section className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
       {/* Video Background */}
       <video
         autoPlay
@@ -20,7 +20,7 @@ export default function Hero() {
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/50" />
       {/* Content */}
-      <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div className="relative z-10 text-center px-6 pt-28 pb-20 md:py-0 max-w-4xl mx-auto">
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight mb-6 animate-fade-in-up">
           Excavator Hire <span className="text-primary">Sydney</span>
         </h1>

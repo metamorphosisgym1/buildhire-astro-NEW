@@ -132,13 +132,13 @@ const faqSchema = {
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Cost Comparison</h2>
         <p class="text-[var(--color-text-muted)] mb-6">Cost is the most significant difference between the two options:</p>
-        <div class="bg-[var(--color-bg)] rounded-xl overflow-hidden mb-8">
+        <div class="bg-[var(--color-bg)] rounded-xl overflow-x-auto mb-8">
           <table class="w-full text-sm">
             <thead>
               <tr class="bg-[var(--color-primary)] text-white">
-                <th class="text-left px-6 py-4 font-semibold"></th>
-                <th class="text-left px-6 py-4 font-semibold">Dry Hire</th>
-                <th class="text-left px-6 py-4 font-semibold">Wet Hire</th>
+                <th class="text-left px-3 sm:px-6 py-4 font-semibold"></th>
+                <th class="text-left px-3 sm:px-6 py-4 font-semibold">Dry Hire</th>
+                <th class="text-left px-3 sm:px-6 py-4 font-semibold">Wet Hire</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-gray-200">
@@ -150,9 +150,9 @@ const faqSchema = {
                 { label: "Flexibility", dry: "High, work at your own pace", wet: "Lower, operator sets pace" },
               ].map(row => (
                 <tr class="hover:bg-gray-50">
-                  <td class="px-6 py-4 font-medium text-[var(--color-text)]">{row.label}</td>
-                  <td class="px-6 py-4 text-green-600 font-semibold">{row.dry}</td>
-                  <td class="px-6 py-4 text-[var(--color-text-muted)]">{row.wet}</td>
+                  <td class="px-3 sm:px-6 py-4 font-medium text-[var(--color-text)]">{row.label}</td>
+                  <td class="px-3 sm:px-6 py-4 text-[var(--color-primary)] font-semibold">{row.dry}</td>
+                  <td class="px-3 sm:px-6 py-4 text-[var(--color-text-muted)]">{row.wet}</td>
                 </tr>
               ))}
             </tbody>
