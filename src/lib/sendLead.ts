@@ -42,9 +42,13 @@ export type LeadFields = {
   estimate?: string;
 };
 
-export function sendLead(fields: LeadFields, eventId: string) {
+export const SEND_FAILED = "That did not send. Please call 1300 157 882.";
+
+// Resolves true only when the function answers 200. An error reply, no network or no answer in
+// 20 seconds (the function itself stops sooner) resolves false, so the form can say so and stay filled in.
+export async function sendLead(fields: LeadFields, eventId: string): Promise<boolean> {
   try {
-    fetch("/.netlify/functions/hire-now-lead", {
+    const request = fetch("/.netlify/functions/hire-now-lead", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       keepalive: true,
@@ -54,9 +58,11 @@ export function sendLead(fields: LeadFields, eventId: string) {
         page_url: window.location.href,
         event_id: eventId,
       }),
-    }).catch(() => {});
+    }).then((response) => response.ok, () => false);
+    const noAnswer = new Promise<boolean>((resolve) => setTimeout(() => resolve(false), 20000));
+    return await Promise.race([request, noAnswer]);
   } catch {
-    // Never let the CRM call stop the thank-you message showing.
+    return false;
   }
 }
 

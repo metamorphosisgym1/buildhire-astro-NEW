@@ -17,7 +17,7 @@ export default function Footer() {
               <span className="text-xl font-bold text-white">BuildHire</span>
             </div>
             <p className="text-white/60 text-sm leading-relaxed mb-4">
-              Sydney excavator hire and construction equipment rental. Dry hire across Sydney, with availability and delivery quoted for your job.
+              Sydney excavator hire and construction equipment rental. Dry hire across Sydney, with delivery quoted for your job.
             </p>
             {/* Accreditation */}
             <div className="flex flex-wrap items-center gap-3 mt-2">
@@ -88,6 +88,8 @@ export default function Footer() {
               <li className="pt-2 border-t border-white/10">
                 <a href="/blog/" className="hover:text-white transition-colors">Blog</a>
               </li>
+              <li><a href="/faq/" className="hover:text-white transition-colors">Hire FAQs</a></li>
+              <li><a href="/answers/" className="hover:text-white transition-colors">Hire Answers</a></li>
               <li><a href="/about-us/" className="hover:text-white transition-colors">About Us</a></li>
               <li><a href="/contact/" className="hover:text-white transition-colors">Contact</a></li>
               <li><a href="/trade-partners/" className="hover:text-white transition-colors">Trade Partners</a></li>

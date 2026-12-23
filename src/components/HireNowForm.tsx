@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { equipmentData } from "./BookingCalculator";
-import { isAustralianMobile, newEventId, sendLead } from "../lib/sendLead";
+import { isAustralianMobile, newEventId, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 const NOT_SURE = "Not sure yet";
 
@@ -46,7 +46,9 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
   const [email, setEmail] = useState("");
   const [phoneError, setPhoneError] = useState(false);
   // The Lead event must fire once per booking, even on a double tap.
-  const leadSent = useRef(false);
+  const leadEventId = useRef("");
+  const [sending, setSending] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
 
   useEffect(() => {
     trackBuildHireEvent("booking_step_view", { booking_step: step + 1, booking_form: "hire_now" });
@@ -57,17 +59,21 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
     setStep((current) => current + 1);
   };
 
-  const handleSubmit = (event: FormEvent) => {
+  const handleSubmit = async (event: FormEvent) => {
     event.preventDefault();
     if (!isAustralianMobile(phone)) {
       setPhoneError(true);
       return;
     }
-    if (leadSent.current) return;
-    leadSent.current = true;
+    if (sending) return;
+    setSending(true);
+    setSendFailed(false);
 
-    const eventId = newEventId();
-    trackBuildHireEvent(
+    // A second try after a failed send reuses the same event ID and does not count twice.
+    const firstTry = !leadEventId.current;
+    if (firstTry) leadEventId.current = newEventId();
+    const eventId = leadEventId.current;
+    if (firstTry) trackBuildHireEvent(
       "generate_lead",
       {
         lead_channel: "form",
@@ -80,11 +86,13 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
       eventId
     );
 
-    sendLead(
+    const ok = await sendLead(
       { form: "hire_now", ...answers, name: name.trim(), phone: phone.trim(), email: email.trim() },
       eventId
     );
-    setStep(THANKS_STEP);
+    setSending(false);
+    if (ok) setStep(THANKS_STEP);
+    else setSendFailed(true);
   };
 
   const question = questions[step];
@@ -161,9 +169,14 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire" }: { m
               <input id="hn-email" name="email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} className={inputClass} />
             </div>
           </div>
-          <button type="submit" className="mt-4 w-full h-14 rounded-xl bg-[hsl(var(--emerald))] text-white font-bold text-lg">
-            {cta}
+          <button type="submit" disabled={sending} className="mt-4 w-full h-14 rounded-xl bg-[hsl(var(--emerald))] text-white font-bold text-lg disabled:opacity-60">
+            {sending ? "Sending..." : cta}
           </button>
+          {sendFailed && (
+            <p role="alert" className="text-sm text-destructive mt-2 text-center">
+              <a href="tel:1300157882" className="underline font-semibold">{SEND_FAILED}</a>
+            </p>
+          )}
           <p className="text-xs text-muted-foreground mt-2 text-center">
             By sending, you're OK with Build Hire calling and texting you about your hire and machine availability.{" "}
             <a href="/privacy/" target="_blank" rel="noopener" className="underline">Privacy policy</a>

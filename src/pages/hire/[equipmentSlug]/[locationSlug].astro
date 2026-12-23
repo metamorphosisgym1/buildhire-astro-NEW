@@ -18,6 +18,12 @@ export async function getStaticPaths() {
 const { item, location } = Astro.props;
 
 const title = `${item.name} Hire in ${location.name} | From ${item.price} | BuildHire`;
+// Next-day guarantee: every excavator, 0.8T to 14.5T, across Sydney (Murphy, 20 Dec 2026). Regional towns and
+// the four outer towns Will has not confirmed (portal d1f0c703) stay subject to availability.
+const nextDay = !['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'].includes(location.region);
+const deliveryAnswer = nextDay
+  ? `Yes. Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed. Delivery and collection are quoted for your site.`
+  : `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`;
 const description = `Looking for ${item.shortName.toLowerCase()} hire in ${location.name}? BuildHire offers late-model ${item.shortName.toLowerCase()} from ${item.price}, with availability and delivery confirmed for your site and hire dates.`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/`;
 const relatedEquipment = equipment
@@ -87,7 +93,7 @@ const faqSchema = {
       "name": `Do you deliver ${item.shortName.toLowerCase()}s to ${location.name}?`,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`
+        "text": deliveryAnswer
       }
     }
   ]
@@ -197,7 +203,9 @@ const faqSchema = {
         </h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { icon: "🚛", title: "Delivery Subject to Availability", desc: `Share your site and hire details so BuildHire can confirm transport to ${location.name}.` },
+            nextDay
+              ? { icon: "🚛", title: "Guaranteed Next-Day Delivery", desc: `Book before 12pm and it is on your ${location.name} site the next day.` }
+              : { icon: "🚛", title: "Delivery Subject to Availability", desc: `Share your site and hire details so BuildHire can confirm transport to ${location.name}.` },
             { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
             { icon: "🔧", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
             { icon: "📞", title: "24/7 Support", desc: "Round-the-clock support if anything comes up on site." }
@@ -218,7 +226,7 @@ const faqSchema = {
         <div>
           <h2 class="text-3xl font-bold text-[var(--color-text)] mb-4">Before You Request a {item.shortName} Quote</h2>
           <p class="text-[var(--color-text-muted)] leading-relaxed mb-6">
-            To confirm availability and transport for your {location.name} site, have your preferred dates, delivery suburb, job type and any access constraints ready. This helps the team confirm the right machine and delivery arrangement without guessing.
+            {nextDay ? `For your ${location.name} quote, have` : `To confirm availability and transport for your ${location.name} site, have`} your preferred dates, delivery suburb, job type and any access constraints ready. This helps the team confirm the right machine and delivery arrangement without guessing.
           </p>
           <a href="/#booking" class="inline-flex items-center justify-center bg-[var(--color-primary)] text-white font-bold px-6 py-3 rounded-lg hover:bg-[var(--color-primary)]/90 transition">
             Start a Quote Request →
@@ -267,7 +275,7 @@ const faqSchema = {
             ...item.faqs,
             {
               q: `Do you deliver ${item.shortName.toLowerCase()}s to ${location.name}?`,
-              a: `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`
+              a: deliveryAnswer
             }
           ].map(faq => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
@@ -286,7 +294,7 @@ const faqSchema = {
           Ready to Book Your {item.shortName} in {location.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg">
-          Send your dates and site details for availability, hire pricing and a delivery quote. Delivery is subject to availability across {location.region}.
+          {nextDay ? "Send your dates and site details for hire pricing and a delivery quote." : "Send your dates and site details for availability, hire pricing and a delivery quote."} {nextDay ? `Book before 12pm for guaranteed next-day delivery to ${location.name}.` : `Delivery is subject to availability across ${location.region}.`}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">

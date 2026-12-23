@@ -24,7 +24,7 @@ const articleSchema = {
     "logo": { "@type": "ImageObject", "url": "https://buildhire.com.au/og-image.png" }
   },
   "datePublished": "2026-04-01",
-  "dateModified": "2026-12-15",
+  "dateModified": "2026-12-24",
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buildhire.com.au/blog/excavator-hire-cost-sydney" },
   "relatedLink": [
     { "@type": "WebPage", "url": "https://buildhire.com.au/industries/builders/", "name": "Excavator Hire for Builders Sydney" },
@@ -63,7 +63,7 @@ const faqSchema = {
   title="Excavator Hire Cost Sydney: Daily and Weekly Rates | BuildHire"
   description="How much does excavator hire cost in Sydney? Price guide covering daily and weekly rates, delivery and collection quotes, and what affects the price."
   canonicalPath="/blog/excavator-hire-cost-sydney"
-  dateModified="2026-12-15"
+  dateModified="2026-12-24"
   ogImage="/og-image.png"
 >
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
@@ -110,7 +110,8 @@ const faqSchema = {
               <tr class="bg-[var(--color-primary)] text-white">
                 <th class="text-left px-4 sm:px-6 py-4 font-semibold">Machine</th>
                 <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per day</th>
-                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per week</th>
+                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per week (7 days)</th>
+                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Weekly hire, per day</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-gray-200">
@@ -118,13 +119,14 @@ const faqSchema = {
                 <tr class="hover:bg-gray-50">
                   <td class="px-4 sm:px-6 py-4 font-medium text-[var(--color-text)]"><a href={row.href} class="hover:underline">{row.machine}</a></td>
                   <td class="px-4 sm:px-6 py-4 font-bold text-[var(--color-primary)]">{money(row.daily)}</td>
-                  <td class="px-4 sm:px-6 py-4 text-[var(--color-text)]">{row.weekly ? money(row.weekly) : "Ask us"}</td>
+                  <td class="px-4 sm:px-6 py-4 text-[var(--color-text)]">{money(row.weekly)}</td>
+                  <td class="px-4 sm:px-6 py-4 text-[var(--color-text)]">{money(Math.round(row.weekly / 7))}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p class="text-xs text-[var(--color-text-muted)] mb-8">All prices include GST. Fuel not included. Delivery and collection are quoted for your site.</p>
+        <p class="text-xs text-[var(--color-text-muted)] mb-8">All prices include GST. Fuel not included. Delivery and collection are quoted for your site. Source: BuildHire's own hire rates, checked 24 December 2026. Weekly hire per day is the week price divided by 7, rounded to the dollar.</p>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">What's Included in the Hire Rate?</h2>
         <p class="text-[var(--color-text-muted)] mb-4">BuildHire's dry hire rates include:</p>
@@ -167,7 +169,7 @@ const faqSchema = {
           ))}
         </div>
 
-        <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Sample Project Cost Estimates</h2>
+        <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Excavator Hire Cost by Job</h2>
         <p class="text-[var(--color-text-muted)] mb-6">Rough machine hire costs for common jobs, worked out from the daily rates above. Your job may take more or less time.</p>
         <div class="bg-[var(--color-bg)] rounded-xl overflow-hidden mb-8">
           <table class="w-full text-sm">
