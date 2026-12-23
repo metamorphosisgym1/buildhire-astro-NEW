@@ -5,7 +5,7 @@ const faqs = [
   },
   {
     q: "How quickly can you deliver & collect equipment?",
-    a: "Availability and delivery are confirmed after we receive your equipment, hire-date, suburb and access details. For urgent requirements, call 1300 157 882 to discuss options.",
+    a: "Book a 0.8T to 5.5T excavator before 12pm and it is on your Sydney site the next day, guaranteed. For the 14.5T, dumpers or an urgent job, call 1300 157 882.",
   },
   {
     q: "What is your minimum hire period?",

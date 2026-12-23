@@ -33,7 +33,7 @@ export const faqs: FAQ[] = [
   {
     slug: "how-do-i-book-equipment-hire-with-buildhire",
     question: "How do I book equipment hire with BuildHire?",
-    answer: "You can book with BuildHire by calling 1300 157 882 or submitting an enquiry through the website. Delivery across Greater Sydney is subject to availability. You will need to provide your delivery address, hire dates, and a valid ID.",
+    answer: "You can book with BuildHire by calling 1300 157 882 or submitting an enquiry through the website. Book a 0.8T to 5.5T excavator before 12pm for guaranteed next-day delivery across Sydney. You will need to provide your delivery address, hire dates, and a valid ID.",
     category: "Pricing & Booking"
   },
   {
@@ -46,7 +46,7 @@ export const faqs: FAQ[] = [
   {
     slug: "does-buildhire-offer-next-day-delivery",
     question: "Does BuildHire offer next-day delivery?",
-    answer: "Yes. BuildHire offers next-day delivery for all bookings placed before 12pm Monday to Friday. We deliver across Greater Sydney and most of NSW. Call 1300 157 882 to confirm availability for your specific location.",
+    answer: "Yes. Book a 0.8T, 1T, 1.7T, 3.5T or 5.5T excavator before 12pm for guaranteed next-day delivery across Sydney, Wollongong and the Blue Mountains. For the 14.5T, or anywhere else in NSW, call 1300 157 882 to confirm timing.",
     category: "Delivery & Logistics"
   },
   {

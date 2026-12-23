@@ -4,6 +4,7 @@ import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import { aeoAnswers } from '../../data/aeo-answers';
+import pageDates from '../../data/page-dates.json';
 
 export async function getStaticPaths() {
   return aeoAnswers.map(answer => ({
@@ -30,6 +31,8 @@ const relatedQuestions = (answer.relatedQuestions ?? []).map((question) => ({
 const title = `${answer.question} | BuildHire Answer`;
 const description = shortAnswer;
 const canonicalPath = `/answers/${answer.slug}/`;
+// Real dates from git history (scripts/page-dates.mjs)
+const dates = (pageDates.answers as Record<string, { published: string; modified: string }>)[answer.slug];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -56,6 +59,7 @@ const articleSchema = {
   "@type": "Article",
   "headline": answer.question,
   "description": shortAnswer,
+  ...(dates ? { "datePublished": dates.published, "dateModified": dates.modified } : {}),
   "author": {
     "@type": "Organization",
     "name": "BuildHire",
@@ -67,12 +71,12 @@ const articleSchema = {
     "url": "https://buildhire.com.au",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://buildhire.com.au/logo.png"
+      "url": "https://buildhire.com.au/favicon.png"
     }
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": `https://www.buildhire.com.au${canonicalPath}`
+    "@id": `https://buildhire.com.au${canonicalPath}`
   }
 };
 
@@ -91,13 +95,13 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buildhire.com.au" },
-    { "@type": "ListItem", "position": 2, "name": "Answers", "item": "https://www.buildhire.com.au/answers/" },
-    { "@type": "ListItem", "position": 3, "name": answer.question, "item": `https://www.buildhire.com.au${canonicalPath}` }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildhire.com.au/" },
+    { "@type": "ListItem", "position": 2, "name": "Answers", "item": "https://buildhire.com.au/answers/" },
+    { "@type": "ListItem", "position": 3, "name": answer.question, "item": `https://buildhire.com.au${canonicalPath}` }
   ]
 };
 ---
-<Layout title={title} description={description} canonicalPath={canonicalPath}>
+<Layout title={title} description={description} canonicalPath={canonicalPath} dateModified={dates?.modified}>
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(speakableSchema)} />
@@ -166,7 +170,7 @@ const breadcrumbSchema = {
           <h2 class="text-2xl font-bold text-[var(--color-text)] mb-3">Need Equipment for Your Project?</h2>
           <p class="text-[var(--color-text-muted)] mb-6">Send your equipment, dates and site details to BuildHire to confirm availability, hire pricing and a delivery quote.</p>
           <div class="flex flex-wrap gap-4 justify-center">
-            <a href="https://www.buildhire.com.au/#booking" class="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-primary)] text-white font-semibold rounded-lg hover:opacity-90 transition-opacity">
+            <a href="/#booking" class="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-primary)] text-white font-semibold rounded-lg hover:opacity-90 transition-opacity">
               Start a Quote Request
             </a>
             <a href="tel:1300157882" class="inline-flex items-center gap-2 px-6 py-3 border border-[var(--color-border)] text-[var(--color-text)] font-semibold rounded-lg hover:border-[var(--color-primary)] transition-colors">
