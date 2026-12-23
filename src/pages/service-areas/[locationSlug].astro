@@ -136,7 +136,7 @@ const breadcrumbSchema = {
       </div>
     </section>
 
-    <!-- Body Content + Case Study -->
+    <!-- Body Content -->
     <section class="bg-white py-16">
       <div class="max-w-5xl mx-auto px-6">
         <div class="max-w-3xl">
@@ -152,32 +152,6 @@ const breadcrumbSchema = {
           <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-8">
             {area.bodyParagraph2}
           </p>
-
-          <!-- Case Study Card -->
-          <div class="bg-[hsl(var(--background))] border border-[hsl(var(--border))] rounded-xl p-6 mb-8 relative overflow-hidden">
-            <div class="absolute left-0 top-0 bottom-0 w-1 bg-[hsl(var(--primary))] rounded-l-xl"></div>
-            <p class="text-xs font-bold uppercase tracking-widest text-[hsl(var(--primary))] mb-2">Real Project — {area.name}</p>
-            <h3 class="text-lg font-bold text-[hsl(var(--foreground))] mb-3">{area.caseStudy.client} — {area.caseStudy.projectType}</h3>
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span class="bg-white border border-[hsl(var(--border))] rounded-md px-3 py-1 text-xs font-semibold text-[hsl(var(--muted-foreground))]">
-                🚜 {area.caseStudy.equipment}
-              </span>
-              <span class="bg-white border border-[hsl(var(--border))] rounded-md px-3 py-1 text-xs font-semibold text-[hsl(var(--muted-foreground))]">
-                📍 {area.name}, {area.state}
-              </span>
-            </div>
-            <p class="text-sm text-[hsl(var(--muted-foreground))] leading-relaxed mb-4">
-              {area.caseStudy.outcome}
-            </p>
-            <blockquote class="bg-white rounded-lg p-4 border-l-0">
-              <p class="text-sm italic text-[hsl(var(--foreground))] leading-relaxed mb-2">
-                "{area.caseStudy.quote}"
-              </p>
-              <footer class="text-xs font-bold text-[hsl(var(--primary))]">
-                — {area.caseStudy.client}, {area.name} NSW ⭐⭐⭐⭐⭐
-              </footer>
-            </blockquote>
-          </div>
 
           <p class="text-[hsl(var(--muted-foreground))] leading-relaxed">
             {area.bodyParagraph3}
