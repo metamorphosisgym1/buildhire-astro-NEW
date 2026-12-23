@@ -48,7 +48,7 @@ export default function Hero() {
         {/* Call quick link */}
         <a
           href="tel:1300157882"
-          className="inline-flex items-center gap-2 text-white/70 hover:text-white text-sm transition-colors"
+          className="inline-flex min-h-[44px] items-center gap-2 text-white/90 hover:text-white text-sm transition-colors"
         >
           Or call 1300 157 882 for a delivery quote
         </a>

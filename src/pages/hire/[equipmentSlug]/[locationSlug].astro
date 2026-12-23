@@ -18,9 +18,11 @@ export async function getStaticPaths() {
 const { item, location } = Astro.props;
 
 const title = `${item.name} Hire in ${location.name} | From ${item.price} | BuildHire`;
-// Next-day guarantee: every excavator, 0.8T to 14.5T, across Sydney (Murphy, 20 Dec 2026). Regional towns and
-// the four outer towns Will has not confirmed (portal d1f0c703) stay subject to availability.
-const nextDay = !['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'].includes(location.region);
+// Next-day guarantee: every excavator, 0.8T to 14.5T, across Sydney (Murphy, 20 Dec 2026). Wollongong and the Blue Mountains
+// carry it for the 0.8T to 5.5T only (Will, 6 Dec 2026, portal 405c4ccf). Other regional towns and the four outer towns
+// Will has not confirmed (portal d1f0c703) stay subject to availability.
+const regionalNextDay = ['wollongong', 'blue-mountains'].includes(location.slug) && item.slug !== '14-5t-excavator';
+const nextDay = regionalNextDay || !['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'].includes(location.region);
 const deliveryAnswer = nextDay
   ? `Yes. Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed. Delivery and collection are quoted for your site.`
   : `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`;
