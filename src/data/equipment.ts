@@ -1,3 +1,4 @@
+import { hirePath } from "./foldedHirePages";
 export interface Equipment {
   slug: string;
   name: string;
@@ -249,4 +250,4 @@ export const equipment: Equipment[] = equipmentCatalog.map((item) => ({
 const MINI_DUMPER = "mini-dumper-700kg";
 export const hirePageEquipment: Equipment[] = equipment.filter((item) => item.slug !== MINI_DUMPER);
 export const sydneyHirePath = (slug: string) =>
-  slug === MINI_DUMPER ? "/equipment/mini-dumper-hire-sydney/" : `/hire/${slug}/sydney/`;
+  slug === MINI_DUMPER ? "/equipment/mini-dumper-hire-sydney/" : hirePath(slug, "sydney");

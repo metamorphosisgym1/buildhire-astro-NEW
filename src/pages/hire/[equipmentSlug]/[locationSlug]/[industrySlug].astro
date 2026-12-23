@@ -5,6 +5,7 @@ import Footer from '../../../../components/Footer';
 import StickyBottomBar from '../../../../components/StickyBottomBar';
 import { hirePageEquipment } from '../../../../data/equipment';
 import { locations } from '../../../../data/locations';
+import { hirePath } from '../../../../data/foldedHirePages';
 import { industries } from '../../../../data/industries';
 
 export async function getStaticPaths() {
@@ -30,7 +31,7 @@ const { item, location, industry } = Astro.props;
 const title = `${item.shortName} Hire for ${industry.name} in ${location.name} | BuildHire`;
 const description = `Hire a ${item.shortName.toLowerCase()} for ${industry.name.toLowerCase()} in ${location.name}, NSW. Delivery is quoted for your site. From ${item.price} inc GST.`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/${industry.slug}/`;
-const parentPath = `/hire/${item.slug}/${location.slug}/`;
+const parentPath = hirePath(item.slug, location.slug);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",

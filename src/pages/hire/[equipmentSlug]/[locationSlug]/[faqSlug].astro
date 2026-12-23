@@ -5,6 +5,7 @@ import Footer from '../../../../components/Footer';
 import StickyBottomBar from '../../../../components/StickyBottomBar';
 import { hirePageEquipment } from '../../../../data/equipment';
 import { locations } from '../../../../data/locations';
+import { hirePath } from '../../../../data/foldedHirePages';
 
 export function generateSlug(text: string) {
   return text
@@ -37,7 +38,7 @@ const cleanQuestion = faq.q.replace(/\?$/, '');
 const title = `${cleanQuestion} - ${item.shortName} in ${location.name} | BuildHire`;
 const description = `Answer: ${faq.a.substring(0, 150)}... Learn more about ${item.shortName.toLowerCase()} hire in ${location.name}.`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/${generateSlug(faq.q)}/`;
-const parentPath = `/hire/${item.slug}/${location.slug}/`;
+const parentPath = hirePath(item.slug, location.slug);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",

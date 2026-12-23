@@ -3,7 +3,7 @@ import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
 import StickyBottomBar from '../../../../components/StickyBottomBar';
-import { hirePageEquipment } from '../../../../data/equipment';
+import { hirePageEquipment, sydneyHirePath } from '../../../../data/equipment';
 import { useCases } from '../../../../data/use-cases';
 import { locations } from '../../../../data/locations';
 
@@ -32,7 +32,7 @@ const breadcrumbSchema = {
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buildhire.com.au" },
     { "@type": "ListItem", "position": 2, "name": "Equipment Hire", "item": "https://www.buildhire.com.au/equipment" },
-    { "@type": "ListItem", "position": 3, "name": `${item.shortName} Hire`, "item": `https://www.buildhire.com.au/hire/${item.slug}/sydney/` },
+    { "@type": "ListItem", "position": 3, "name": `${item.shortName} Hire`, "item": `https://buildhire.com.au${sydneyHirePath(item.slug)}` },
     { "@type": "ListItem", "position": 4, "name": useCase.name, "item": `https://www.buildhire.com.au${canonicalPath}` }
   ]
 };
@@ -88,7 +88,7 @@ const faqSchema = {
           <span class="mx-2">›</span>
           <a href="/equipment" class="hover:text-[var(--color-primary)]">Equipment Hire</a>
           <span class="mx-2">›</span>
-          <a href={`/hire/${item.slug}/sydney/`} class="hover:text-[var(--color-primary)]">{item.shortName} Hire</a>
+          <a href={sydneyHirePath(item.slug)} class="hover:text-[var(--color-primary)]">{item.shortName} Hire</a>
           <span class="mx-2">›</span>
           <span class="text-[var(--color-text)]">{useCase.name}</span>
         </nav>
