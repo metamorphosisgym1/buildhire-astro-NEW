@@ -27,6 +27,8 @@ export const googleTextReviews = [
 export const machinePageReviews = {
   '1.7T': { name: 'Enhanced Plumbing Solutions', date: '2026', text: 'Required an excavator late notice William had his 1.7 delivered too site the next day, great service prompt and professional.\n\nDefinitely recommended for future equipment hire\n\nThanks again legend !' },
   '3.5T': googleTextReviews[0],
+  // Read from the Google listing by Local Falcon API, 24 Dec 2026.
+  larger: { name: 'Lewis Edmonds', date: '21 Dec 2026', text: 'First time using Build Hire over the past weekend . Service is quick/ easy , float was cheap aswell no comparison to competitors ! Cost wise the best I’ve seen with over 15 years excavating.Overall service is above and beyond ! Machinery well looked after !! Let the team know I didn’t need Sunday just half of Monday and Saturday there was no issue whatsoever!\nIf there were more than 5stars I could give I would !!\n\nGreat buisness , great guys even the float driver was respectful and well mannered !! very easy to deal with !! Would be my go to for machine hire now !!! ⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️' },
 };
 
 // Total reviews on the Google listing (not the number of screenshots above).

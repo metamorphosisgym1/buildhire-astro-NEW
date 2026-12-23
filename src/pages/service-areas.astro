@@ -65,7 +65,7 @@ const breadcrumbSchema = {
           Excavator Hire Service Areas
         </h1>
         <p class="text-xl text-[hsl(var(--muted-foreground))] mb-8 max-w-3xl leading-relaxed">
-          Dry hire from $200 a day, incl GST. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Find your area below.
+          <a href="/" class="underline">Excavator hire in Sydney</a> from $200 a day, dry hire, incl GST. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Find your area below.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
@@ -99,7 +99,7 @@ const breadcrumbSchema = {
                     <div class="flex items-start justify-between gap-2">
                       <div>
                         <h3 class="font-bold text-[hsl(var(--foreground))] group-hover:text-[var(--color-primary)] transition-colors mb-1">
-                          Excavator Hire {area.name}
+                          Excavator Hire {area.slug === 'sydney' ? 'Sydney CBD and City Suburbs' : area.name}
                         </h3>
                         <p class="text-xs text-[hsl(var(--muted-foreground))]">
                           {area.suburbs.slice(0, 3).join(", ")}{area.suburbs.length > 3 ? ` + ${area.suburbs.length - 3} more` : ""}
