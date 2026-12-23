@@ -146,7 +146,7 @@ const equipmentCatalog: Equipment[] = [
     price: "$370/day",
     priceNum: "370",
     weeklyPrice: "$1,650/week",
-    delivery: "Delivery & Collection* (third party transport — pricing on enquiry)",
+    delivery: "Delivery & Collection* (third party transport, pricing on enquiry)",
     specs: [
       { label: "Included", value: "Mud bucket, GP bucket and ripper" },
       { label: "Operating Weight", value: "5,490 kg" },
@@ -161,7 +161,7 @@ const equipmentCatalog: Equipment[] = [
       { title: "Site Clearing", desc: "Large-scale site clearing and preparation for major construction." }
     ],
     faqs: [
-      { q: "How much does it cost to hire a 5.5T excavator?", a: "BuildHire's 5.5T Yanmar ViO55 starts from $370/day (incl GST). Weekly rate is $1,650/week (incl GST). Delivery is via third party transport — call 1300 157 882 for a quote." },
+      { q: "How much does it cost to hire a 5.5T excavator?", a: "BuildHire's 5.5T Yanmar ViO55 starts from $370/day (incl GST). Weekly rate is $1,650/week (incl GST). Delivery is via third party transport. Call 1300 157 882 for a quote." },
       { q: "What is the maximum digging depth of the 5.5T excavator?", a: "The Yanmar ViO55 has a maximum digging depth of about 3,900mm (3.9 metres), making it suitable for deep utility trenches and civil construction." },
       { q: "Do I need a licence to operate a 5.5T excavator in NSW?", a: "No. There is no NSW licence for operating an excavator, including the 5.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]
@@ -176,7 +176,7 @@ const equipmentCatalog: Equipment[] = [
     price: "$490/day",
     priceNum: "490",
     weeklyPrice: "$2,000/week",
-    delivery: "Delivery & Collection* (third party transport \u2014 pricing on enquiry)",
+    delivery: "Delivery & Collection* (third party transport, pricing on enquiry)",
     specs: [
       { label: "Included", value: "Mud bucket, GP bucket and ripper" },
       { label: "Operating Weight", value: "14,900 kg" },
@@ -238,7 +238,7 @@ export const equipment: Equipment[] = equipmentCatalog.map((item) => ({
         "Delivery and collection are quoted for your site and hire dates."
       )
       .replace(
-        /Delivery is via third party transport [—–-] call 1300 157 882 for (?:a delivery )?quote(?: to your site)?\./,
+        /Delivery is via third party transport[.,]? [Cc]all 1300 157 882 for (?:a (?:delivery )?)?quote(?: to your site)?\./,
         "Delivery and collection are quoted for your site and hire dates."
       ),
   })),
