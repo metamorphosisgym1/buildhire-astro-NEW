@@ -42,7 +42,7 @@ function recommendationFor(job: JobKey, access: AccessKey) {
 
   if (job === "civil") {
     return {
-      machine: "5.5T+ Excavator — request a tailored quote",
+      machine: "5.5T+ Excavator, request a tailored quote",
       reason: "Commercial and civil requirements vary by access, ground conditions, attachment needs and transport. The BuildHire team can confirm an appropriate option.",
     };
   }
@@ -75,7 +75,7 @@ export default function ProjectPlanner() {
             Not sure which machine suits the job?
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed max-w-xl">
-            Use this quick guide to prepare a clearer enquiry. It is a starting point only—BuildHire confirms suitability, availability and delivery after reviewing your site details.
+            Use this quick guide to prepare a clearer enquiry. It is a starting point only: BuildHire confirms suitability, availability and delivery after reviewing your site details.
           </p>
         </div>
 

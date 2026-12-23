@@ -540,7 +540,7 @@ export default function BookingCalculator() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Dates</span>
-                  <span className="font-medium text-foreground">{formatDate(startDate)} – {formatDate(endDate)}</span>
+                  <span className="font-medium text-foreground">{formatDate(startDate)} to {formatDate(endDate)}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Duration</span>
