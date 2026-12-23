@@ -1,9 +1,9 @@
 import { ChevronDown } from "lucide-react";
-import { googleReviewCount } from "../data/googleReviews";
+import { googleProfileUrl, googleReviewCount } from "../data/googleReviews";
 
 export default function Hero() {
   return (
-    <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
+    <section className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
       {/* Video Background */}
       <video
         autoPlay
@@ -20,7 +20,7 @@ export default function Hero() {
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/50" />
       {/* Content */}
-      <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div className="relative z-10 text-center px-6 pt-28 pb-20 md:py-0 max-w-4xl mx-auto">
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight mb-6 animate-fade-in-up">
           Excavator Hire <span className="text-primary">Sydney</span>
         </h1>
@@ -48,11 +48,11 @@ export default function Hero() {
         {/* Call quick link */}
         <a
           href="tel:1300157882"
-          className="inline-flex items-center gap-2 text-white/70 hover:text-white text-sm transition-colors"
+          className="inline-flex min-h-[44px] items-center gap-2 text-white/90 hover:text-white text-sm transition-colors"
         >
           Or call 1300 157 882 for a delivery quote
         </a>
-        <p className="mt-4 text-white/80 text-sm font-semibold">Rated 5.0 on Google from {googleReviewCount} reviews</p>
+        <p className="mt-2"><a href={googleProfileUrl} target="_blank" rel="noopener" className="inline-flex min-h-[44px] items-center text-white/90 hover:text-white text-sm font-semibold underline underline-offset-4">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
       </div>
       {/* Scroll arrow */}
       <a

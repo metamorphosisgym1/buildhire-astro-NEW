@@ -18,13 +18,16 @@ export async function getStaticPaths() {
 const { item, location } = Astro.props;
 
 const title = `${item.name} Hire in ${location.name} | From ${item.price} | BuildHire`;
-// Next-day guarantee: every excavator, 0.8T to 14.5T, across Sydney (Murphy, 20 Dec 2026). Regional towns and
-// the four outer towns Will has not confirmed (portal d1f0c703) stay subject to availability.
-const nextDay = !['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'].includes(location.region);
+// Next-day guarantee: every excavator, 0.8T to 14.5T, across Sydney (Murphy, 20 Dec 2026). Wollongong and the Blue Mountains
+// carry it for the 0.8T to 5.5T only (Will, 6 Dec 2026, portal 405c4ccf). Other regional towns and the four outer towns
+// Will has not confirmed (portal d1f0c703) stay subject to availability.
+const regionalNextDay = ['wollongong', 'blue-mountains'].includes(location.slug) && item.slug !== '14-5t-excavator';
+const nextDay = regionalNextDay || !['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'].includes(location.region);
+const brand = item.slug === '1t-mini-excavator' ? 'Kubota' : item.slug === '14-5t-excavator' ? 'Case' : 'Yanmar';
 const deliveryAnswer = nextDay
   ? `Yes. Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed. Delivery and collection are quoted for your site.`
   : `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`;
-const description = `Looking for ${item.shortName.toLowerCase()} hire in ${location.name}? BuildHire offers late-model ${item.shortName.toLowerCase()} from ${item.price}, with availability and delivery confirmed for your site and hire dates.`;
+const description = `${item.shortName} hire in ${location.name} from ${item.price}, late-model and dry hire. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : 'Availability and delivery confirmed for your site and hire dates.'}`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/`;
 const relatedEquipment = equipment
   .filter((candidate) => candidate.category === item.category && candidate.slug !== item.slug)
@@ -207,7 +210,7 @@ const faqSchema = {
               ? { icon: "🚛", title: "Guaranteed Next-Day Delivery", desc: `Book before 12pm and it is on your ${location.name} site the next day.` }
               : { icon: "🚛", title: "Delivery Subject to Availability", desc: `Share your site and hire details so BuildHire can confirm transport to ${location.name}.` },
             { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
+            { icon: "🔧", title: "Well-Maintained Fleet", desc: `Low-hour ${brand} machines serviced to the highest standards.` },
             { icon: "📞", title: "24/7 Support", desc: "Round-the-clock support if anything comes up on site." }
           ].map(item => (
             <div class="text-center p-6 bg-[var(--color-bg)] rounded-xl">

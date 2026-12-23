@@ -4,7 +4,7 @@ export default function DeliveryRegions() {
   return (
     <section id="delivery" className="bg-card py-24 px-6">
       <div className="container mx-auto">
-        <p className="label-text text-primary text-center mb-3 text-sm">
+        <p className="label-text text-[var(--color-primary)] text-center mb-3 text-sm">
           Coverage
         </p>
         <h2 className="text-3xl md:text-5xl font-bold text-foreground text-center mb-6">
@@ -64,8 +64,8 @@ export default function DeliveryRegions() {
             </svg>
             {/* Coverage badge */}
             <div className="absolute top-4 right-4 bg-primary/10 border border-primary/30 rounded-full px-4 py-2 flex items-center gap-2">
-              <Truck size={16} className="text-primary" />
-              <span className="text-sm font-semibold text-primary">Sydney</span>
+              <Truck size={16} className="text-[var(--color-primary)]" />
+              <span className="text-sm font-semibold text-[var(--color-primary)]">Sydney</span>
             </div>
           </div>
           {/* Key areas */}
@@ -79,7 +79,7 @@ export default function DeliveryRegions() {
                 key={area}
                 className="flex items-center gap-2 bg-muted/30 border border-secondary rounded-xl px-4 py-3"
               >
-                <MapPin size={14} className="text-primary flex-shrink-0" />
+                <MapPin size={14} className="text-[var(--color-primary)] flex-shrink-0" />
                 <span className="text-sm text-foreground font-medium">{area}</span>
               </div>
             ))}

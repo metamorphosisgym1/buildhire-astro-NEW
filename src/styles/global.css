@@ -12,13 +12,13 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
     --primary: 270 59% 77%;
-    --primary-foreground: 0 0% 100%;
+    --primary-foreground: 0 0% 0%; /* black on lilac; white was 2.2 to 1 */
     --secondary: 53 26% 75%;
     --secondary-foreground: 0 0% 0%;
     --muted: 50 33% 92%;
     --muted-foreground: 0 0% 35%;
     --accent: 270 59% 77%;
-    --accent-foreground: 0 0% 100%;
+    --accent-foreground: 0 0% 0%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
     --border: 53 26% 75%;

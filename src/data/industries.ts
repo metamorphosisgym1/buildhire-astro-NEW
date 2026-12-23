@@ -147,7 +147,7 @@ export const industries: Industry[] = [
     longDescription: "Tree surgeons and arborists across Sydney use BuildHire's mini excavators for stump removal, root excavation, and site preparation after tree removal. Our compact machines minimise ground disturbance and fit through residential gates.",
     equipmentRecommendations: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "mini-dumper-700kg"],
     faqs: [
-      { q: "Can a mini excavator remove tree stumps?", a: "Yes. Mini excavators are highly effective for stump removal — they can excavate around the stump, cut roots, and extract the entire root ball. The 1T or 1.7T is most commonly used for residential stump removal." }
+      { q: "Can a mini excavator remove tree stumps?", a: "Yes. Mini excavators are highly effective for stump removal. They can excavate around the stump, cut roots, and extract the entire root ball. The 1T or 1.7T is most commonly used for residential stump removal." }
     ]
   },
   {
@@ -191,7 +191,7 @@ export const industries: Industry[] = [
     longDescription: "NBN and telecommunications contractors across Sydney use BuildHire's mini excavators for cable trench excavation, pit construction, and conduit installation. Our compact machines minimise surface disruption in residential and commercial environments.",
     equipmentRecommendations: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"],
     faqs: [
-      { q: "What excavator is best for NBN cable trenching?", a: "The 0.8T mini excavator with a narrow trenching bucket is the preferred choice for NBN cable trenching — it fits through residential gates, causes minimal surface disruption, and digs precise trenches." }
+      { q: "What excavator is best for NBN cable trenching?", a: "The 0.8T mini excavator with a narrow trenching bucket is the preferred choice for NBN cable trenching. It fits through residential gates, causes minimal surface disruption, and digs precise trenches." }
     ]
   },
   {
@@ -224,7 +224,7 @@ export const industries: Industry[] = [
     longDescription: "Event organisers and entertainment contractors across Sydney use BuildHire's equipment for festival site preparation, temporary infrastructure installation, and post-event site restoration.",
     equipmentRecommendations: ["0-8t-mini-excavator", "1t-mini-excavator", "mini-dumper-700kg"],
     faqs: [
-      { q: "Can BuildHire supply equipment for festival and event site preparation?", a: "Yes. BuildHire's compact excavators and mini dumpers are ideal for event site preparation — cable trenching, temporary infrastructure installation, and site restoration after events." }
+      { q: "Can BuildHire supply equipment for festival and event site preparation?", a: "Yes. BuildHire's compact excavators and mini dumpers are ideal for event site preparation: cable trenching, temporary infrastructure installation, and site restoration after events." }
     ]
   },
   {

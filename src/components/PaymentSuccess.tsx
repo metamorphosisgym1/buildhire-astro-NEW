@@ -52,7 +52,7 @@ export default function PaymentSuccess() {
             <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
               <Check size={40} className="text-primary-foreground" />
             </div>
-            <h1 className="text-3xl font-bold text-foreground mb-4">Bond Paid — Booking Confirmed!</h1>
+            <h1 className="text-3xl font-bold text-foreground mb-4">Bond Paid: Booking Confirmed!</h1>
             {booking && (
               <div className="bg-card border border-secondary rounded-xl p-6 text-left mb-6">
                 <div className="space-y-3 text-sm">

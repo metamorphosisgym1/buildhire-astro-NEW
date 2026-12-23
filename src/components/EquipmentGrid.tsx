@@ -327,7 +327,7 @@ function EquipmentCard({
           <p className="text-muted-foreground text-sm mb-1">From {item.rate} <span className="text-xs">(incl GST)</span></p>
         )}
         {item.deliveryNote && (
-          <p className="text-xs text-primary/80 mb-4 font-medium">{item.deliveryNote}</p>
+          <p className="text-xs text-[var(--color-primary)] mb-4 font-medium">{item.deliveryNote}</p>
         )}
         {!item.deliveryNote && <div className="mb-4" />}
         <div className="flex flex-col gap-2">
@@ -346,7 +346,7 @@ function EquipmentCard({
                 </a>
                 <button
                   onClick={() => onViewSpecs(item)}
-                  className="flex-1 text-center text-sm font-medium text-foreground py-2.5 hover:text-primary transition-colors underline underline-offset-4"
+                  className="flex-1 text-center text-sm font-medium text-foreground py-2.5 hover:text-[var(--color-primary)] transition-colors underline underline-offset-4"
                 >
                   View Specs
                 </button>
@@ -385,12 +385,12 @@ export default function EquipmentGrid() {
           visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
         }`}
       >
-        <p className="label-text text-primary text-center mb-3 text-sm">Our Fleet</p>
+        <p className="label-text text-[var(--color-primary)] text-center mb-3 text-sm">Our Fleet</p>
         <h2 className="text-3xl md:text-5xl font-bold text-foreground text-center mb-4">
           Premium Excavator & Equipment Hire
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
-          Dry hire across Sydney, from <a href="/equipment/mini-excavator-hire-sydney/" className="text-primary underline underline-offset-2 hover:text-primary/80">mini excavator hire</a> to <a href="/equipment/mini-dumper-hire-sydney/" className="text-primary underline underline-offset-2 hover:text-primary/80">mini dumpers</a> and <a href="/equipment/excavator-attachment-hire-sydney/" className="text-primary underline underline-offset-2 hover:text-primary/80">excavator attachments</a>. See <a href="/blog/excavator-hire-cost-sydney/" className="text-primary underline underline-offset-2 hover:text-primary/80">what excavator hire costs in Sydney</a> before you book.
+          Dry hire across Sydney, from <a href="/equipment/mini-excavator-hire-sydney/" className="text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-primary)]">mini excavator hire</a> to <a href="/equipment/mini-dumper-hire-sydney/" className="text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-primary)]">mini dumpers</a> and <a href="/equipment/excavator-attachment-hire-sydney/" className="text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-primary)]">excavator attachments</a>. See <a href="/blog/excavator-hire-cost-sydney/" className="text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-primary)]">what excavator hire costs in Sydney</a> before you book.
         </p>
 
         {/* Filter */}
@@ -420,8 +420,8 @@ export default function EquipmentGrid() {
         <div className="mt-10 text-center bg-muted/30 border border-secondary rounded-xl px-6 py-4">
           <p className="text-sm text-muted-foreground">
             <span className="font-semibold text-foreground">Outside Sydney Metro?</span>{" "}
-            Delivery & collection outside the Sydney metropolitan area is available — please{" "}
-            <a href="#booking" className="text-primary underline underline-offset-2 hover:text-primary/80 transition-colors">
+            Delivery & collection outside the Sydney metropolitan area is available. Please{" "}
+            <a href="#booking" className="text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-primary)] transition-colors">
               contact us
             </a>{" "}
             to confirm delivery & collection pricing for your location.
@@ -463,9 +463,9 @@ export default function EquipmentGrid() {
                   </tbody>
                 </table>
                 <div className="mt-6">
-                  <p className="text-primary font-bold text-lg mb-1">From {selectedItem.rate} <span className="text-sm font-normal">(incl GST)</span></p>
+                  <p className="text-[var(--color-primary)] font-bold text-lg mb-1">From {selectedItem.rate} <span className="text-sm font-normal">(incl GST)</span></p>
                   {selectedItem.deliveryNote && (
-                    <p className="text-xs text-primary/80 mb-4 font-medium">{selectedItem.deliveryNote}</p>
+                    <p className="text-xs text-[var(--color-primary)] mb-4 font-medium">{selectedItem.deliveryNote}</p>
                   )}
                   {!selectedItem.deliveryNote && <div className="mb-4" />}
                   <div className="flex flex-col gap-2">

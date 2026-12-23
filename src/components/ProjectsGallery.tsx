@@ -29,7 +29,7 @@ export default function ProjectsGallery() {
   return (
     <section id="about" className="bg-card py-24 px-6">
       <div className="container mx-auto">
-        <p className="label-text text-primary text-center mb-3 text-sm">
+        <p className="label-text text-[var(--color-primary)] text-center mb-3 text-sm">
           Portfolio
         </p>
         <h2 className="text-3xl md:text-5xl font-bold text-foreground text-center mb-16">
@@ -54,7 +54,7 @@ export default function ProjectsGallery() {
               <div className="p-6">
                 <h3 className="text-lg font-bold text-foreground mb-2">{p.title}</h3>
                 <p className="text-muted-foreground text-sm mb-2">{p.description}</p>
-                <p className="text-xs text-primary font-medium">Equipment: {p.equipment}</p>
+                <p className="text-xs text-[var(--color-primary)] font-medium">Equipment: {p.equipment}</p>
               </div>
             </div>
           ))}

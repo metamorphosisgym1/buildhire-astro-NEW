@@ -42,7 +42,7 @@ function recommendationFor(job: JobKey, access: AccessKey) {
 
   if (job === "civil") {
     return {
-      machine: "5.5T+ Excavator — request a tailored quote",
+      machine: "5.5T+ Excavator, request a tailored quote",
       reason: "Commercial and civil requirements vary by access, ground conditions, attachment needs and transport. The BuildHire team can confirm an appropriate option.",
     };
   }
@@ -70,12 +70,12 @@ export default function ProjectPlanner() {
     <section aria-labelledby="project-planner-heading" className="bg-card py-14 md:py-20 px-4 md:px-6">
       <div className="container mx-auto max-w-5xl grid lg:grid-cols-[1.05fr_0.95fr] gap-8 lg:gap-12 items-start">
         <div>
-          <p className="label-text text-primary text-sm mb-3">Plan your hire</p>
+          <p className="label-text text-[var(--color-primary)] text-sm mb-3">Plan your hire</p>
           <h2 id="project-planner-heading" className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Not sure which machine suits the job?
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed max-w-xl">
-            Use this quick guide to prepare a clearer enquiry. It is a starting point only—BuildHire confirms suitability, availability and delivery after reviewing your site details.
+            Use this quick guide to prepare a clearer enquiry. It is a starting point only: BuildHire confirms suitability, availability and delivery after reviewing your site details.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export default function ProjectPlanner() {
             </fieldset>
 
             <div className="rounded-xl border border-primary/30 bg-primary/10 p-5">
-              <p className="text-xs uppercase tracking-wide text-primary font-semibold mb-2">Suggested starting point</p>
+              <p className="text-xs uppercase tracking-wide text-[var(--color-primary)] font-semibold mb-2">Suggested starting point</p>
               <h3 className="text-xl font-bold text-foreground mb-2">{recommendation.machine}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">{recommendation.reason}</p>
             </div>

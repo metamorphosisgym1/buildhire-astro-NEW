@@ -361,7 +361,7 @@ export default function BookingCalculator() {
                         Coming Soon
                       </span>
                     ) : (
-                      <span className="text-primary font-semibold whitespace-nowrap">
+                      <span className="text-[var(--color-primary)] font-semibold whitespace-nowrap">
                         ${m.rate}/day
                       </span>
                     )}
@@ -399,7 +399,7 @@ export default function BookingCalculator() {
                 />
                 <div>
                   <p className="text-sm font-semibold text-foreground">{renderEquipmentName(machine)}</p>
-                  <p className="text-xs text-primary font-medium">
+                  <p className="text-xs text-[var(--color-primary)] font-medium">
                     ${selectedMachine?.rate}/day incl GST
                     {selectedMachine?.weeklyRate ? ` · $${selectedMachine.weeklyRate}/week` : ""}
                   </p>
@@ -408,43 +408,47 @@ export default function BookingCalculator() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                 <div>
-                  <label className="label-text text-xs text-muted-foreground mb-2 block">Start Date</label>
+                  <label htmlFor="booking-start" className="label-text text-xs text-muted-foreground mb-2 block">Start Date</label>
                   <input
+                    id="booking-start"
                     type="date"
                     value={startDate}
                     onChange={(e) => setStartDate(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors appearance-none"
+                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
                 </div>
                 <div>
-                  <label className="label-text text-xs text-muted-foreground mb-2 block">End Date</label>
+                  <label htmlFor="booking-end" className="label-text text-xs text-muted-foreground mb-2 block">End Date</label>
                   <input
+                    id="booking-end"
                     type="date"
                     value={endDate}
                     onChange={(e) => setEndDate(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors appearance-none"
+                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
                 </div>
               </div>
 
               <div className="mb-4">
-                <label className="label-text text-xs text-muted-foreground mb-2 block">Delivery Suburb</label>
+                <label htmlFor="booking-suburb" className="label-text text-xs text-muted-foreground mb-2 block">Delivery Suburb</label>
                 <input
+                  id="booking-suburb"
                   type="text"
                   value={suburb}
                   onChange={(e) => setSuburb(e.target.value)}
                   placeholder="e.g. Parramatta 2150"
-                  className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                  className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                 <div>
-                  <label className="label-text text-xs text-muted-foreground mb-2 block">What is the job for? <span className="normal-case font-normal">(optional)</span></label>
+                  <label htmlFor="booking-job" className="label-text text-xs text-muted-foreground mb-2 block">What is the job for? <span className="normal-case font-normal">(optional)</span></label>
                   <select
+                    id="booking-job"
                     value={jobType}
                     onChange={(e) => setJobType(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors"
                   >
                     <option value="">Select a job type</option>
                     <option value="Landscaping or retaining">Landscaping or retaining</option>
@@ -456,17 +460,18 @@ export default function BookingCalculator() {
                   </select>
                 </div>
                 <div>
-                  <label className="label-text text-xs text-muted-foreground mb-2 block">Site access <span className="normal-case font-normal">(optional)</span></label>
+                  <label htmlFor="booking-access" className="label-text text-xs text-muted-foreground mb-2 block">Site access <span className="normal-case font-normal">(optional)</span></label>
                   <select
+                    id="booking-access"
                     value={siteAccess}
                     onChange={(e) => setSiteAccess(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors"
                   >
                     <option value="">Select site access</option>
                     <option value="Tight or narrow access">Tight or narrow access</option>
                     <option value="Standard residential access">Standard residential access</option>
                     <option value="Commercial or open site">Commercial or open site</option>
-                    <option value="Unsure — need advice">Unsure — need advice</option>
+                    <option value="Unsure — need advice">Unsure, need advice</option>
                   </select>
                 </div>
               </div>
@@ -480,7 +485,7 @@ export default function BookingCalculator() {
                   </div>
                   <div className="flex justify-between mb-1">
                     <span className="text-muted-foreground">Estimated Hire Cost</span>
-                    <span className="font-semibold text-primary">${effectiveEquipmentCost.toLocaleString()} incl GST</span>
+                    <span className="font-semibold text-[var(--color-primary)]">${effectiveEquipmentCost.toLocaleString()} incl GST</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Delivery & Collection</span>
@@ -490,7 +495,7 @@ export default function BookingCalculator() {
               )}
 
               <p className="text-xs text-muted-foreground mb-6">
-                Delivery & Collection: Price on request — our team will confirm pricing when we get in touch.
+                Delivery & Collection: Price on request. Our team will confirm pricing when we get in touch.
               </p>
 
               <div className="flex gap-4">
@@ -535,7 +540,7 @@ export default function BookingCalculator() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Dates</span>
-                  <span className="font-medium text-foreground">{formatDate(startDate)} – {formatDate(endDate)}</span>
+                  <span className="font-medium text-foreground">{formatDate(startDate)} to {formatDate(endDate)}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Duration</span>
@@ -543,7 +548,7 @@ export default function BookingCalculator() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Est. Hire Cost</span>
-                  <span className="font-semibold text-primary">${effectiveEquipmentCost.toLocaleString()} incl GST</span>
+                  <span className="font-semibold text-[var(--color-primary)]">${effectiveEquipmentCost.toLocaleString()} incl GST</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Delivery Suburb</span>
@@ -557,18 +562,22 @@ export default function BookingCalculator() {
 
               <div className="space-y-4 max-w-lg mb-6">
                 <div>
-                  <label className="label-text text-xs text-muted-foreground mb-2 block">Full Name</label>
+                  <label htmlFor="booking-name" className="label-text text-xs text-muted-foreground mb-2 block">Full Name</label>
                   <input
+                    id="booking-name"
+                    autoComplete="name"
                     type="text"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your full name"
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                   />
                 </div>
                 <div>
-                  <label className="label-text text-xs text-muted-foreground mb-2 block">Phone Number</label>
+                  <label htmlFor="booking-phone" className="label-text text-xs text-muted-foreground mb-2 block">Phone Number</label>
                   <input
+                    id="booking-phone"
+                    autoComplete="tel"
                     type="tel"
                     value={phone}
                     onChange={(e) => {
@@ -577,7 +586,7 @@ export default function BookingCalculator() {
                     }}
                     aria-invalid={phoneError}
                     placeholder="e.g. 0412 345 678"
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                   />
                   {phoneError && (
                     <p role="alert" className="text-sm text-destructive mt-1">
@@ -591,7 +600,7 @@ export default function BookingCalculator() {
                     id="found-us"
                     value={foundUs}
                     onChange={(e) => setFoundUs(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors"
+                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors"
                   >
                     <option value="">Choose one</option>
                     <option>Google search</option>
@@ -612,7 +621,7 @@ export default function BookingCalculator() {
                       value={aiAsked}
                       onChange={(e) => setAiAsked(e.target.value)}
                       placeholder="e.g. mini excavator hire near me"
-                      className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-sm text-foreground focus:border-primary focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                      className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                     />
                   </div>
                 )}

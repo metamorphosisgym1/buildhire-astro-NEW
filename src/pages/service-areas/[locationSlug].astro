@@ -92,14 +92,14 @@ const breadcrumbSchema = {
       <div class="max-w-5xl mx-auto px-6">
         <!-- Breadcrumb -->
         <nav class="text-sm text-[hsl(var(--muted-foreground))] mb-6 flex items-center gap-2 flex-wrap">
-          <a href="/" class="hover:text-[hsl(var(--primary))] transition-colors">Home</a>
+          <a href="/" class="hover:text-[var(--color-primary)] transition-colors">Home</a>
           <span>/</span>
-          <a href="/service-areas/" class="hover:text-[hsl(var(--primary))] transition-colors">Service Areas</a>
+          <a href="/service-areas/" class="hover:text-[var(--color-primary)] transition-colors">Service Areas</a>
           <span>/</span>
           <span class="text-[hsl(var(--foreground))]">{area.name}</span>
         </nav>
 
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[hsl(var(--primary))]/10 text-[hsl(var(--primary))] text-sm font-semibold mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[hsl(var(--primary))]/20 text-[var(--color-primary)] text-sm font-semibold mb-6">
           📍 Serving {area.name} &amp; Surrounding Suburbs
         </div>
 
@@ -115,13 +115,13 @@ const breadcrumbSchema = {
         <div class="flex flex-col sm:flex-row gap-4 mb-10">
           <a
             href="/#booking"
-            class="bg-[hsl(var(--primary))] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center"
+            class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center"
           >
             Book Online Now →
           </a>
           <a
             href="tel:1300157882"
-            class="border-2 border-[hsl(var(--primary))] text-[hsl(var(--primary))] font-bold px-8 py-4 rounded-lg hover:bg-[hsl(var(--primary))] hover:text-white transition text-lg text-center"
+            class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg text-center"
           >
             📞 1300 157 882
           </a>
@@ -145,7 +145,7 @@ const breadcrumbSchema = {
     <section class="bg-white py-16">
       <div class="max-w-5xl mx-auto px-6">
         <div class="max-w-3xl">
-          <p class="text-xs font-bold uppercase tracking-widest text-[hsl(var(--primary))] mb-3">About This Service Area</p>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-3">About This Service Area</p>
           <h2 class="text-3xl font-bold text-[hsl(var(--foreground))] mb-6 tracking-tight">
             Excavator Hire Across {area.name}
           </h2>
@@ -191,7 +191,7 @@ const breadcrumbSchema = {
     <!-- Suburbs Covered -->
     <section class="bg-white py-16">
       <div class="max-w-5xl mx-auto px-6">
-        <p class="text-xs font-bold uppercase tracking-widest text-[hsl(var(--primary))] mb-3">Coverage</p>
+        <p class="text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-3">Coverage</p>
         <h2 class="text-3xl font-bold text-[hsl(var(--foreground))] mb-4 tracking-tight">
           {area.name} Suburbs We Deliver To
         </h2>
@@ -211,7 +211,7 @@ const breadcrumbSchema = {
     <!-- FAQ -->
     <section class="bg-[hsl(var(--background))] py-16">
       <div class="max-w-3xl mx-auto px-6">
-        <p class="text-xs font-bold uppercase tracking-widest text-[hsl(var(--primary))] mb-3 text-center">Common Questions</p>
+        <p class="text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-3 text-center">Common Questions</p>
         <h2 class="text-3xl font-bold text-[hsl(var(--foreground))] mb-10 text-center tracking-tight">
           Frequently Asked Questions
         </h2>
@@ -229,7 +229,7 @@ const breadcrumbSchema = {
     <!-- Nearby Service Areas -->
     <section class="bg-white py-16">
       <div class="max-w-5xl mx-auto px-6">
-        <p class="text-xs font-bold uppercase tracking-widest text-[hsl(var(--primary))] mb-3">Explore Nearby</p>
+        <p class="text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-3">Explore Nearby</p>
         <h2 class="text-3xl font-bold text-[hsl(var(--foreground))] mb-4 tracking-tight">
           Other Service Areas Near {area.name}
         </h2>
@@ -239,7 +239,7 @@ const breadcrumbSchema = {
             getServiceAreaBySlug(area.nearbyAreaSlugs[i]) ? (
               <a
                 href={`/service-areas/${area.nearbyAreaSlugs[i]}/`}
-                class="bg-[hsl(var(--background))] border border-[hsl(var(--border))] rounded-lg px-5 py-2.5 text-sm font-semibold text-[hsl(var(--foreground))] hover:border-[hsl(var(--primary))] hover:text-[hsl(var(--primary))] transition-colors"
+                class="bg-[hsl(var(--background))] border border-[hsl(var(--border))] rounded-lg px-5 py-2.5 text-sm font-semibold text-[hsl(var(--foreground))] hover:border-[var(--color-primary)] hover:text-[var(--color-primary)] transition-colors"
               >
                 {nearby} →
               </a>
@@ -254,7 +254,7 @@ const breadcrumbSchema = {
     </section>
 
     <!-- Final CTA -->
-    <section class="bg-[hsl(var(--primary))] py-16">
+    <section class="bg-[var(--color-primary)] py-16">
       <div class="max-w-3xl mx-auto px-6 text-center">
         <h2 class="text-3xl font-bold text-white mb-4 tracking-tight">
           Ready to Book Excavator Hire in {area.name}?
@@ -265,13 +265,13 @@ const breadcrumbSchema = {
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a
             href="/#booking"
-            class="bg-white text-[hsl(var(--primary))] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg"
+            class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg"
           >
             Book Online Now →
           </a>
           <a
             href="tel:1300157882"
-            class="border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-[hsl(var(--primary))] transition text-lg"
+            class="border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white hover:text-[var(--color-primary)] transition text-lg"
           >
             Call 1300 157 882
           </a>
