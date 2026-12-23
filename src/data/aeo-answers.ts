@@ -13,51 +13,6 @@ export interface AeoAnswer {
 
 export const aeoAnswers: AeoAnswer[] = [
   {
-    slug: "do-i-need-a-licence-to-hire-an-excavator-in-nsw",
-    question: "Do I need a licence to hire an excavator in NSW?",
-    shortAnswer: "No. In NSW you do not need a licence to hire or operate any excavator BuildHire hires out, from the 0.8T mini to the 14.5T. None of the SafeWork NSW high risk work licence classes is for operating an excavator. You must be able to run the machine safely, and on a construction site you need a White Card.",
-    fullAnswer: `## Do You Need a Licence to Hire an Excavator in NSW?
-
-No. There is no NSW licence for operating an excavator, whatever its size. That covers every machine BuildHire hires out: the 0.8T, 1T and 1.7T minis, the 3.5T and 5.5T, and the 14.5T.
-
-### What SafeWork NSW Actually Licenses
-
-SafeWork NSW issues high risk work licences in 29 classes. They cover forklifts, hoists and elevating work platforms, dogging and rigging, cranes and concrete placing booms, scaffolding, and pressure equipment. None of them is for operating an excavator, and there is no 3 tonne excavator cut-off. The crane class itself says it does not include excavators and other earthmoving equipment set up for crane work.
-
-
-
-### What You Do Need
-
-1. **The skill to run it safely.** Whoever runs the machine must be able to operate it safely for the job.
-2. **A White Card on a construction site.** Anyone doing construction work in NSW needs a White Card (general construction induction).
-3. **Whatever the site asks for.** Commercial sites and head contractors may ask for an excavator ticket (a statement of attainment from a training provider) or a verification of competency as their own site rule. Check with the site before the machine arrives.
-
-**Lifting loads:** if you plan to lift and move loads with an excavator (crane mode), check with SafeWork NSW first.
-
-### Dry Hire and Your Responsibility
-
-Because BuildHire operates on a dry hire model (machines are delivered to your site and you operate them yourself), safe operation and meeting your site's rules rest with you as the hirer. BuildHire provides full operating instructions with every hire.
-
-If you are unsure, call us on 1300 157 882 before you book. For questions about the law, contact SafeWork NSW on 13 10 50 or visit safework.nsw.gov.au.
-
-### Practical Guidance for Common Users
-
-**Owner builders:** The 1.7T mini excavator is the most popular choice for owner builders in NSW. It needs no licence, fits through standard residential gates, and handles pool excavation, footing work, and service trenching efficiently.
-
-**Landscapers:** The 0.8T and 1T mini excavators are ideal for landscaping work. Neither needs a licence. They're compact enough for residential backyards and gentle enough for finished gardens.
-
-**Contractors:** The 3.5T and 5.5T excavators also need no licence in NSW, and they are much more productive for larger commercial and civil projects. Your head contractor may ask for an excavator ticket or verification of competency.
-
-For any questions about what you need or machine selection, call BuildHire on 1300 157 882.`,
-    relatedQuestions: [
-      { q: "What is a High Risk Work Licence for excavators in NSW?", a: "There isn't one. SafeWork NSW issues high risk work licences in 29 classes (forklifts, hoists and elevating work platforms, dogging and rigging, cranes and concrete placing booms, scaffolding and pressure equipment). None of them is for operating an excavator. If you plan to lift loads with an excavator, check with SafeWork NSW." },
-      { q: "Can I operate a 1.7T mini excavator without a licence in NSW?", a: "Yes. No licence is needed to operate a 1.7T mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card." },
-      { q: "How do I show I can run an excavator in NSW?", a: "There is no NSW licence for excavators. Commercial sites may ask for an excavator ticket (a statement of attainment from a training provider) or a verification of competency as their own site rule. Anyone doing construction work also needs a White Card." },
-      { q: "Do I need a licence to hire an excavator from BuildHire?", a: "No licence is needed in NSW to operate any excavator BuildHire hires out. If you are unsure whether you can run a machine safely, or what your site needs, call us on 1300 157 882 before you book." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
     slug: "what-size-excavator-do-i-need-for-a-pool",
     question: "What size excavator do I need for a pool?",
     shortAnswer: "Most residential pools use a 1.7T or 3.5T excavator. A 1.7T fits through standard gates and suits pools up to 8m. A 3.5T is faster for larger pools or difficult soil conditions.",
@@ -121,61 +76,6 @@ BuildHire can deliver an excavator and a mini dumper for pool excavation project
       { q: "How long does it take to excavate a pool with a 1.7T mini excavator?", a: "A standard residential pool (6 to 8m) in average soil conditions takes 1 to 2 days with a 1.7T mini excavator. Difficult soil (clay, rock) or larger pools may take longer." }
     ],
     schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "how-to-book-excavator-hire-online",
-    question: "How do I book an excavator hire online?",
-    shortAnswer: "Book an excavator online at buildhire.com.au in under 2 minutes. Select your machine, choose your hire dates, enter your delivery address, and pay securely online. Available 24/7.",
-    fullAnswer: `## How to Book an Excavator Hire Online with BuildHire
-
-Booking an excavator hire online with BuildHire is designed to be fast, transparent, and available at any time. The entire process takes under 2 minutes and can be completed from your phone, tablet, or computer.
-
-### Step-by-Step: How to Book Online
-
-**Step 1: Choose your machine**
-Visit buildhire.com.au and browse the equipment range. Each machine page includes full specifications (operating weight, dig depth, bucket capacity, machine width), photos, and recommended applications. If you're unsure which machine to choose, the equipment pages include a size guide for common applications: pools, footings, trenching, landscaping, and more.
-
-**Step 2: Select your hire dates**
-Choose your hire start date and end date. BuildHire's calendar shows real-time availability. For next-day delivery, book before 12pm the day before. For same-day delivery, call 1300 157 882 directly. Same-day is available subject to fleet availability.
-
-**Step 3: Enter your delivery address**
-Type in your site address. Delivery and collection are quoted for your site and hire dates. If you're in a regional area, the system will prompt you to contact BuildHire for a delivery quote.
-
-**Step 4: Review your order**
-Before payment, review your booking summary: machine, hire dates, delivery address, and total cost including GST.
-
-**Step 5: Pay securely online**
-BuildHire accepts all major credit cards and debit cards. Payment is processed securely at checkout. You'll receive an email confirmation immediately after payment with your booking reference, delivery details, and contact information.
-
-### What Happens After You Book
-
-Once your booking is confirmed:
-- You'll receive an email confirmation with your booking reference and delivery details
-- BuildHire will contact you the day before delivery to confirm the delivery window
-- On delivery day, a BuildHire driver will arrive with your machine on a low-loader trailer
-- The driver will unload the machine, confirm it's in working order, and provide a brief operating handover
-- At the end of your hire period, BuildHire will collect the machine from your site
-
-### Booking Tips
-
-**Book early for peak periods:** Spring and summer are the busiest periods for excavator hire in Sydney. If your project is time-sensitive, book at least 3 to 5 days in advance during October to March.
-
-**Extend your hire if needed:** If your project takes longer than expected, contact BuildHire to extend your hire. Extending is typically cheaper than returning and re-hiring, and avoids a gap in machine availability.
-
-**Combine machines:** BuildHire can deliver multiple machines to the same site. If you need both an excavator and a mini dumper, book both in a single order.
-
-**Online booking is available 24/7:** You can book at any time: evenings, weekends and public holidays. BuildHire's booking system is always open.
-
-### Prefer to Book by Phone?
-
-Call BuildHire on 1300 157 882 during business hours. Our team can help you choose the right machine, confirm availability, and process your booking over the phone.`,
-    relatedQuestions: [
-      { q: "Can I book an excavator hire online at night or on weekends?", a: "Yes. BuildHire's online booking is available 24/7. You can book at any time, including evenings, weekends, and public holidays." },
-      { q: "How far in advance do I need to book an excavator with BuildHire?", a: "For next-day delivery, book before 12pm the day before. For same-day delivery, call 1300 157 882. During peak periods (spring/summer), booking 3 to 5 days in advance is recommended." },
-      { q: "What payment methods does BuildHire accept for online booking?", a: "BuildHire accepts all major credit cards and debit cards. Payment is processed securely at the time of booking." },
-      { q: "Can I extend my excavator hire after booking?", a: "Yes. Contact BuildHire to extend your hire period. Extending is typically cheaper than returning and re-hiring." }
-    ],
-    schema: { type: "HowTo", speakable: true }
   },
   {
     slug: "mini-excavator-vs-full-size-excavator",
