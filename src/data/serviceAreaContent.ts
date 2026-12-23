@@ -46,7 +46,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     local: {
       heading: "Working Hours and Unloading in the City",
       paragraphs: [
-        "The City of Sydney's standard working hours in the city centre are 7am to 7pm Monday to Friday and 7am to 5pm Saturday. In most other City suburbs they are 7.30am to 5.30pm on weekdays and 7.30am to 3.30pm on Saturday. No work is allowed on Sundays or public holidays. Your development consent can set different hours, so check it first.",
+        "The City of Sydney's standard working hours in the city centre are 7am to 7pm Monday to Friday and 7am to 5pm Saturday. In Pyrmont they are 7.30am to 5pm on weekdays and 7am to 3.30pm on Saturday. In the other City suburbs they are 7.30am to 5.30pm on weekdays and 7.30am to 3.30pm on Saturday. No work is allowed on Sundays or public holidays. Your development consent can set different hours, so check it first.",
         "Tell us where the truck can stop when you book. If the only spot is the street, ask the council whether you need approval to unload there.",
       ]
     },
@@ -234,10 +234,10 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "Southern Sydney",
     state: "NSW",
     suburbs: ["Arncliffe", "Kogarah", "Hurstville", "Rockdale", "Bexley", "Penshurst", "Mortdale", "Oatley", "Beverly Hills"],
-    intro: "St George is our home patch. The BuildHire yard is on the Princes Highway in Arncliffe, a few minutes from Rockdale, and we dry hire excavators and mini dumpers to every St George suburb.",
+    intro: "St George is our home patch. The BuildHire yard is on the Princes Highway in Arncliffe, and we dry hire excavators and mini dumpers to every St George suburb.",
     bodyParagraph1: "The St George area (spanning Kogarah, Hurstville, Rockdale, and the surrounding Southern Sydney suburbs) is one of the most densely developed residential markets in Sydney. The area's established housing stock, combined with significant infill development and unit construction, creates consistent demand for reliable excavator hire across drainage upgrades, pool builds, retaining walls, and residential construction. BuildHire services the St George area with the same next-day reliability and transparent pricing we bring to every Sydney job.",
     bodyParagraph2: "St George's residential lots are typically compact by Sydney standards, which means machine selection is critical. Our 0.8T and 1T mini excavators are purpose-built for tight urban residential access: narrow side gates, established gardens, and constrained backyards where a full-size machine simply won't fit. For pool excavations and larger drainage projects in Hurstville, Rockdale, and Bexley, the 1.7T and 3.5T Yanmar machines provide the right balance of capacity and manoeuvrability. Our mini dumpers also handle spoil removal in the St George area where truck access is restricted.",
-    bodyParagraph3: "BuildHire delivers to all St George suburbs including Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, Oatley, and Beverly Hills. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    bodyParagraph3: "BuildHire delivers to all St George suburbs including Arncliffe, Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, Oatley, and Beverly Hills. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Kogarah, Hurstville, and Rockdale?", a: "Yes. BuildHire delivers to all St George suburbs including Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, and Oatley." },
       { q: "What is the best excavator for tight residential sites in the St George area?", a: "The 0.8T and 1T mini excavators are ideal for the compact residential lots common in the St George area. For pool excavations and larger drainage work, the 1.7T or 3.5T Yanmar is the right choice." },
@@ -249,7 +249,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     local: {
       heading: "Pick Up From the Arncliffe Yard",
       paragraphs: [
-        "Most St George customers have the machine delivered. You can also collect it from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $50 a day, incl GST. Call 1300 157 882 to set a time.",
+        "We deliver to every St George suburb. You can also collect the machine from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $50 a day, incl GST. Call 1300 157 882 to set a time.",
         "The yard answers the phone 5am to 8pm, 7 days.",
       ]
     },
@@ -281,7 +281,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     local: {
       heading: "Hiring From Sydney to the Illawarra",
       paragraphs: [
-        "Your machine comes down from our Arncliffe yard by truck. The 0.8T to 5.5T are guaranteed next day when you book before 12pm. For the 14.5T, call 1300 157 882 to set a day.",
+        "Your machine comes down from our Arncliffe yard by truck. For the 14.5T, call 1300 157 882 to set a day.",
         "Delivery and collection are quoted for your site, so a longer hire spreads that cost over more days. A week also costs less than seven daily rates.",
       ]
     },
@@ -696,7 +696,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       heading: "New Lots and Finished Yards",
       paragraphs: [
         "Narellan has both: open lots in newer estates such as Spring Farm, and finished yards in Narellan Vale and Mount Annan where the machine has to go down the side of the house. Measure the side gap first. It decides which machine fits.",
-        "Camden Council asks for a salinity assessment with some subdivision applications. If your consent has a salinity or soil plan, read it before you move soil on or off the site.",
+        "Camden Council asks for a salinity assessment with a subdivision application. If your consent has a salinity or soil plan, read it before you move soil on or off the site.",
       ]
     },
     machines: [

@@ -381,7 +381,7 @@ Trenching is one of the most common applications for mini excavator hire in NSW.
 |---|---|---|---|
 | Plumbing (sewer/water) | 300 to 500mm | 600 to 1,200mm | 1T or 1.7T |
 | Electrical conduit | 200 to 300mm | 500 to 600mm | 1T |
-| NBN cable | 200 to 300mm | 500mm | 1T or 0.8T |
+| NBN cable | 200 to 300mm | Ask your installer | 1T or 0.8T |
 | Stormwater drainage | 300 to 600mm | 600 to 900mm | 1.7T |
 | Ag-pipe / French drain | 300 to 400mm | 600 to 800mm | 1T |
 | Gas line | 300 to 400mm | 600mm | 1T |
@@ -410,9 +410,9 @@ If the trench crosses a concrete path or driveway, cut the concrete with a saw f
 
 ### Trench Safety in NSW
 
-For trenches deeper than 1.5 metres, NSW Work Health and Safety regulations require either:
-- Shoring or benching to prevent collapse, or
-- A Safe Work Method Statement (SWMS) addressing the risk of trench collapse
+For trenches deeper than 1.5 metres, SafeWork NSW asks for both:
+- Protection from collapse, such as shoring, benching or battering the sides
+- A Safe Work Method Statement (SWMS) for the work
 
 For residential trenching under 1.5m deep, standard precautions apply: never enter a trench without shoring, keep excavated material away from the trench edge, and ensure no one is in the trench when the excavator is operating nearby.
 
@@ -421,7 +421,7 @@ For residential trenching under 1.5m deep, standard precautions apply: never ent
 Mini excavators are versatile. You can use the same machine for trenching and other excavation work on the same day. Many BuildHire customers hire a 1.7T for a full day and use it for both trenching and other site preparation tasks, maximising the value of the hire.`,
     relatedQuestions: [
       { q: "Do I need to call Dial Before You Dig before trenching in NSW?", a: "Yes. Calling 1100 or visiting dialbeforeyoudig.com.au before any trenching is a legal requirement in NSW. Submit your request 2 to 3 business days before your hire date." },
-      { q: "What excavator is best for NBN cable trenching?", a: "The 0.8T or 1T mini excavator is ideal for NBN cable trenching (typically 200 to 300mm wide, 500mm deep). Both are compact enough for residential properties." },
+      { q: "What excavator is best for NBN cable trenching?", a: "The 0.8T or 1T mini excavator is ideal for NBN cable trenching (typically 200 to 300mm wide). Both are compact enough for residential properties." },
       { q: "Can a mini excavator dig through rock for trenching?", a: "Yes, with a hydraulic rock breaker attachment. Contact BuildHire about rock breaker hire for trenching in rocky areas of Sydney." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -1139,9 +1139,9 @@ A SWMS is required for all high-risk construction work, including:
 The SWMS must identify the hazards, assess the risks, and specify the control measures to be implemented.
 
 **3. Trench Shoring**
-For trenches deeper than 1.5 metres, NSW WHS regulations require either:
-- Shoring or benching to prevent collapse, or
-- A SWMS addressing the risk of trench collapse with appropriate control measures
+For trenches deeper than 1.5 metres, SafeWork NSW asks for both:
+- Protection from collapse, such as shoring, benching or battering the sides
+- A SWMS for the work
 
 Sandy soils are particularly prone to trench collapse. Shoring is strongly recommended for sandy soil trenches over 1.2m deep.
 
