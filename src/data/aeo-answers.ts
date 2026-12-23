@@ -1628,7 +1628,7 @@ BuildHire's Northern Beaches customers commonly hire excavators for:
 - Landscaping (established gardens requiring careful machine selection)
 - Service trenching (NBN, plumbing, electrical)
 
-Book online at buildhire.com.au or call 1300 157 882 for Northern Beaches excavator hire.`,
+See prices and delivery on our [excavator hire Northern Beaches](/service-areas/northern-beaches/) page, or call 1300 157 882.`,
     relatedQuestions: [
       { q: "Does BuildHire deliver to Manly and the Northern Beaches?", a: "Yes. BuildHire delivers to Manly and all Northern Beaches locations. Delivery and collection are quoted for your site and hire dates." },
       { q: "What excavator is best for sandy soil on the Northern Beaches?", a: "The 1.7T mini excavator is ideal for Northern Beaches sandy soil — fast, efficient, and fits through most residential gates." },
@@ -1958,7 +1958,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
     question: "Where can I hire an excavator in Parramatta?",
     category: "Location",
     shortAnswer: "BuildHire delivers excavators directly to Parramatta and all Western Sydney suburbs, no depot pickup needed. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery.",
-    fullAnswer: `## Excavator Hire in Parramatta\n\nParramatta is one of BuildHire's busiest delivery zones. We service all of Western Sydney including Parramatta, Westmead, Granville, Harris Park, Merrylands, and Woodville.\n\n### Available Equipment\n\n- **0.8T Mini Excavator:** tight residential blocks, garden work, footings\n- **1.7T Mini Excavator:** most popular for Parramatta residential projects\n- **3.5T Excavator:** commercial and civil work in Parramatta CBD surrounds\n- **5.5T and 14.5T Excavators:** larger projects\n\n### Delivery to Parramatta\n\nDelivery and collection are quoted for your site and hire dates. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 or book online at buildhire.com.au.`,
+    fullAnswer: `## Excavator Hire in Parramatta\n\nParramatta is one of BuildHire's busiest delivery zones. We service all of Western Sydney including Parramatta, Westmead, Granville, Harris Park, Merrylands, and Woodville.\n\n### Available Equipment\n\n- **0.8T Mini Excavator:** tight residential blocks, garden work, footings\n- **1.7T Mini Excavator:** most popular for Parramatta residential projects\n- **3.5T Excavator:** commercial and civil work in Parramatta CBD surrounds\n- **5.5T and 14.5T Excavators:** larger projects\n\n### Delivery to Parramatta\n\nDelivery and collection are quoted for your site and hire dates. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 or book online at buildhire.com.au.\n\nSee our [excavator hire Parramatta](/service-areas/parramatta/) page for local delivery details.`,
     relatedQuestions: [
       { q: "How much does excavator hire cost in Parramatta?", a: "From $205/day for a 1.7T mini excavator, plus delivery and collection quoted for your site." },
       { q: "Does BuildHire deliver to Parramatta on weekends?", a: "Yes, weekend delivery is available. Book before 12pm Friday for Saturday delivery." }
