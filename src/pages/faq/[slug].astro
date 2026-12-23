@@ -8,7 +8,7 @@ import pageDates from '../../data/page-dates.json';
 import { equipment, sydneyHirePath } from '../../data/equipment';
 
 export async function getStaticPaths() {
-  return faqs.map(faq => ({
+  return faqs.filter(faq => !faq.onHub).map(faq => ({
     params: { slug: faq.slug },
     props: { faq }
   }));
@@ -31,7 +31,7 @@ const relatedItems = faq.relatedEquipment
 
 // Related FAQs in same category
 const relatedFaqs = faqs
-  .filter(f => f.category === faq.category && f.slug !== faq.slug)
+  .filter(f => !f.onHub && f.category === faq.category && f.slug !== faq.slug)
   .slice(0, 4);
 
 const faqSchema = {
@@ -136,6 +136,20 @@ const articleSchema = {
           <h2 class="text-2xl font-bold text-[var(--color-text)] mb-4">Who Is Responsible During a Dry Hire?</h2>
           <p class="mb-4">On a dry hire, you are responsible for the machine while it is on your site. You look after it and run it safely, so check your cover first: <a class="underline text-[var(--color-primary)]" href="/answers/excavator-hire-insurance/">what insurance you need for a dry hire excavator</a>. The head contractor may also ask for an excavator ticket or a verification of competency.</p>
           <p class="pb-16">Not sure which one suits your job? Read <a class="underline text-[var(--color-primary)]" href="/blog/dry-hire-vs-wet-hire-excavator-sydney/">dry hire vs wet hire for excavators</a>.</p>
+        </div>
+      </section>
+    )}
+
+    {faq.more && (
+      <section class="bg-white pt-16">
+        <div class="max-w-4xl mx-auto px-6 text-[var(--color-text-muted)] leading-relaxed">
+          {faq.more.map(part => (
+            <div class="mb-10">
+              <h2 class="text-2xl font-bold text-[var(--color-text)] mb-4">{part.heading}</h2>
+              {part.paragraphs?.map(text => <p class="mb-4">{text}</p>)}
+              {part.bullets && <ul class="list-disc pl-6 space-y-2">{part.bullets.map(text => <li>{text}</li>)}</ul>}
+            </div>
+          ))}
         </div>
       </section>
     )}

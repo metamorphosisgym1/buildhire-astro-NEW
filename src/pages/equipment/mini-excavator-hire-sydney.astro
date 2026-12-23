@@ -77,7 +77,9 @@ const faqSchema = {
         "@type": "Answer",
         "text": "BuildHire delivers across all of Greater Sydney including the CBD, Eastern Suburbs, Inner West, North Shore, Northern Beaches, Western Sydney and the Hills District. Outside Sydney metro? Contact us for a delivery quote."
       }
-    }
+    },
+    { "@type": "Question", "name": "What is the difference between the 0.8T and the 1.7T?", "acceptedAnswer": { "@type": "Answer", "text": "Width and digging depth. The 0.8T pulls its tracks in to about 680mm and digs to about 1.46m, so it suits side passages and light trenching. The 1.7T pulls in to about 950mm and digs to about 2.21m, so it is faster on footings, drainage and yard levelling." } },
+    { "@type": "Question", "name": "Which mini excavators have zero tail swing?", "acceptedAnswer": { "@type": "Answer", "text": "The 1T, 1.7T and 3.5T. With the tracks out, the rear stays inside the track width when the machine turns. With the tracks pulled in on the 1T or 1.7T, the rear can swing past them, so leave room beside a wall or fence. The 0.8T is a conventional machine and its rear passes the tracks. On every machine, keep people clear of the boom and bucket." } }
   ]
 };
 ---
@@ -103,7 +105,7 @@ const faqSchema = {
             Mini Excavator Hire Sydney
           </h1>
           <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">
-            Dry hire from <strong class="text-[var(--color-primary)]">$200/day</strong>. Choose from our fleet of 0.8T, 1.7T, and 3.5T Yanmar machines. Book before 12pm for guaranteed next-day delivery across Sydney.
+            Mini excavator dry hire in Sydney from <strong class="text-[var(--color-primary)]">$200/day</strong> incl GST. BuildHire is a dry hire excavator yard in Arncliffe for builders, concretors and plumbers across Sydney. Choose a 0.8T, 1.7T or 3.5T Yanmar. Book before 12pm for guaranteed next-day delivery across Sydney.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">
@@ -245,7 +247,9 @@ const faqSchema = {
             { q: "What size mini excavator do I need?", a: "For tight access residential work (landscaping, small trenches, pool digging), a 0.8T or 1.7T is ideal. For heavier earthworks, site preparation, or deeper digging, a 3.5T is recommended. Call 1300 157 882 and our team will help you choose." },
             { q: "Do I need a licence to operate a mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
             { q: "How quickly can BuildHire deliver in Sydney?", a: "Book before 12pm for guaranteed next-day delivery. Same-day delivery may be available. Call 1300 157 882 to check same-day availability." },
-            { q: "What areas of Sydney does BuildHire deliver to?", a: "BuildHire delivers across all of Greater Sydney including the CBD, Eastern Suburbs, Inner West, North Shore, Northern Beaches, Western Sydney and the Hills District. Outside Sydney metro? Contact us for a delivery quote." }
+            { q: "What areas of Sydney does BuildHire deliver to?", a: "BuildHire delivers across all of Greater Sydney including the CBD, Eastern Suburbs, Inner West, North Shore, Northern Beaches, Western Sydney and the Hills District. Outside Sydney metro? Contact us for a delivery quote." },
+            { q: "What is the difference between the 0.8T and the 1.7T?", a: "Width and digging depth. The 0.8T pulls its tracks in to about 680mm and digs to about 1.46m, so it suits side passages and light trenching. The 1.7T pulls in to about 950mm and digs to about 2.21m, so it is faster on footings, drainage and yard levelling." },
+            { q: "Which mini excavators have zero tail swing?", a: "The 1T, 1.7T and 3.5T. With the tracks out, the rear stays inside the track width when the machine turns. With the tracks pulled in on the 1T or 1.7T, the rear can swing past them, so leave room beside a wall or fence. The 0.8T is a conventional machine and its rear passes the tracks. On every machine, keep people clear of the boom and bucket." }
           ].map(item => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{item.q}</h3>

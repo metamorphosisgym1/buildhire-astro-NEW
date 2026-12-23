@@ -74,7 +74,8 @@ const faqSchema = {
         "@type": "Answer",
         "text": "The 3.5T Yanmar ViO35-7 is delivered via tilt-tray truck. Delivery and collection are quoted for your site. Contact us for pricing outside metro areas."
       }
-    }
+    },
+    { "@type": "Question", "name": "Should I hire a 3.5T or a 1.7T excavator?", "acceptedAnswer": { "@type": "Answer", "text": "Take the 3.5T when you need depth or speed: it digs to about 3.25m, against about 2.21m for the 1.7T, and has a bigger bucket. It is about 1,740mm wide. If your gate is narrower than that, take the 1.7T, which needs a gap wider than about 950mm." } }
   ]
 };
 ---
@@ -216,7 +217,8 @@ const faqSchema = {
             { q: "How much does it cost to hire a 3.5T excavator in Sydney?", a: "BuildHire's 3.5T Yanmar ViO35-7 starts from $340/day (incl GST). Weekly rate is $1,550/week (incl GST). Delivery and collection are quoted for your site. Auger $200/day (one drill), Hydraulic Hammer $140/day, Rock Grab $140/day, Sieve Bucket $50/day." },
             { q: "What projects is a 3.5T excavator suited for?", a: "The 3.5T excavator is ideal for bulk earthworks, site preparation, house demolition, deep trenching, commercial landscaping, and civil construction projects." },
             { q: "Do I need a licence to operate a 3.5T excavator in NSW?", a: "No. There is no NSW licence for operating an excavator, including the 3.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." },
-            { q: "How is a 3.5T excavator delivered in Sydney?", a: "The 3.5T Yanmar ViO35-7 is delivered via tilt-tray truck. Delivery and collection are quoted for your site. Contact us for pricing outside metro areas." }
+            { q: "How is a 3.5T excavator delivered in Sydney?", a: "The 3.5T Yanmar ViO35-7 is delivered via tilt-tray truck. Delivery and collection are quoted for your site. Contact us for pricing outside metro areas." },
+            { q: "Should I hire a 3.5T or a 1.7T excavator?", a: "Take the 3.5T when you need depth or speed: it digs to about 3.25m, against about 2.21m for the 1.7T, and has a bigger bucket. It is about 1,740mm wide. If your gate is narrower than that, take the 1.7T, which needs a gap wider than about 950mm." }
           ].map(item => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{item.q}</h3>

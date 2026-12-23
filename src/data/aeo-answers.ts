@@ -78,71 +78,6 @@ BuildHire can deliver an excavator and a mini dumper for pool excavation project
     schema: { type: "FAQPage", speakable: true }
   },
   {
-    slug: "mini-excavator-vs-full-size-excavator",
-    question: "What is the difference between a mini excavator and a full-size excavator?",
-    shortAnswer: "Mini excavators are compact machines under 6 tonnes, ideal for residential sites with limited access. Full-size excavators are larger, more powerful, and suited to commercial and civil projects.",
-    fullAnswer: `## Mini Excavator vs Full-Size Excavator: Which Do You Need?
-
-The terms "mini excavator" and "full-size excavator" describe two distinct categories of earthmoving equipment with very different applications, access requirements, and operating costs. Understanding the difference is essential for choosing the right machine for your project.
-
-### What Is a Mini Excavator?
-
-A mini excavator (also called a compact excavator) is an excavator with an operating weight under 6 tonnes. Mini excavators are designed for applications where access is limited, ground disturbance must be minimised, or the scale of work doesn't justify a larger machine.
-
-BuildHire's mini excavator range:
-- **0.8T:** about 680mm with tracks pulled in, ideal for very tight access, fence post holes, narrow trenches
-- **1T:** about 750mm with tracks pulled in, suits residential backyards and light landscaping
-- **1.7T:** about 950mm with tracks pulled in, the most versatile residential machine; pools, footings, trenching
-- **3.5T:** about 1,740mm wide, bridges the gap between mini and full-size; larger pools, commercial landscaping
-- **5.5T:** about 1,990mm wide, compact but powerful; civil works, commercial construction
-
-### What Is a Full-Size Excavator?
-
-Full-size excavators are machines above 6 tonnes, typically used for commercial construction, civil infrastructure, bulk earthmoving, and mining. They have significantly greater reach, bucket capacity, and digging force than mini excavators, but require large site access, cause more ground disturbance, and are considerably more expensive to hire.
-
-BuildHire's full-size option is the 14.5T Case CX145C, for bulk earthworks and commercial sites. Call 1300 157 882 to check it is free for your dates.
-
-### Key Differences at a Glance
-
-| Feature | Mini Excavator (0.8T to 5.5T) | Full-Size Excavator (6T+) |
-|---|---|---|
-| Operating weight | Under 6 tonnes | 6 tonnes and above |
-| Machine width | About 680mm to 1,990mm | Our 8T about 2,270mm, our 14.5T about 2,490mm |
-| Gate access | Tracks pull in to about 680mm (0.8T), 750mm (1T) or 950mm (1.7T), and the gate must be wider than that; the 3.5T and 5.5T need a gate wider than about 1,740mm or 1,990mm | Requires large access |
-| Ground pressure | Low, rubber tracks | High, can damage surfaces |
-| Licence (NSW) | None needed (White Card on a construction site) | None needed (White Card on a construction site) |
-| Hire cost | $200 to $370/day | Our 14.5T is $490/day |
-| Best for | Residential, landscaping, light commercial | Commercial, civil, bulk earthmoving |
-
-### Which Is Right for Your Project?
-
-**Choose a mini excavator if:**
-- Your site has limited access (residential gate, narrow side passage)
-- You're working in an established garden or near existing structures
-- Your project is residential scale (pool, footings, landscaping, service trenching)
-- You're new to excavators and want a smaller, easier machine
-- Your budget is limited
-
-**Choose a full-size excavator if:**
-- Your project involves bulk earthmoving (large commercial sites, civil works)
-- You need maximum reach (deep excavations, high-reach demolition)
-- Site access is unrestricted (large commercial or industrial sites)
-- You're an experienced operator and need maximum productivity
-
-### The 3.5T and 5.5T: The Sweet Spot
-
-For many projects in Sydney (larger residential builds, commercial landscaping, light civil works) BuildHire's 3.5T and 5.5T excavators offer the best of both worlds: more power and productivity than a 1.7T, but still compact enough for sites with wide gate or driveway access. The 3.5T is about 1,740mm wide and the 5.5T about 1,990mm, so the gate has to be wider than that.
-
-Call BuildHire on 1300 157 882 to discuss which machine is right for your project.`,
-    relatedQuestions: [
-      { q: "What is the largest mini excavator BuildHire offers?", a: "BuildHire's largest mini excavator is the 5.5T, at about 1,990mm wide. It suits civil works and commercial construction. Our largest machine overall is the 14.5T Case CX145C." },
-      { q: "Can a mini excavator fit through a standard residential gate?", a: "Often, yes. Measure the gate first. The 0.8T pulls its tracks in to about 680mm, the 1T to about 750mm and the 1.7T to about 950mm, so the 1.7T will not fit a 900mm gate." },
-      { q: "Do I need a licence for a full-size excavator in NSW?", a: "No. There is no NSW licence for operating an excavator of any size. You must be able to run it safely, and on a construction site you need a White Card. Commercial sites may ask for an excavator ticket or verification of competency as their own rule." },
-      { q: "What is the cheapest excavator to hire from BuildHire?", a: "The 0.8T mini excavator is BuildHire's most affordable machine at $200/day. It's ideal for tight access sites, fence post holes, and light landscaping." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
     slug: "how-to-operate-a-mini-excavator",
     question: "How do I operate a mini excavator safely?",
     shortAnswer: "Mini excavators use two joysticks to control the boom, arm, bucket, and swing. The foot pedals control travel. BuildHire provides a full operating handover with every hire.",
@@ -451,12 +386,19 @@ Trenching is one of the most common applications for mini excavator hire in NSW.
 | Ag-pipe / French drain | 300 to 400mm | 600 to 800mm | 1T |
 | Gas line | 300 to 400mm | 600mm | 1T |
 | Irrigation | 200 to 300mm | 300 to 500mm | 0.8T or 1T |
+| Solar and battery cable | 200 to 300mm | Ask your electrician | 0.8T or 1T |
 
 ### The Importance of Dial Before You Dig
 
 Before any trenching work in NSW, you must call 1100 or visit dialbeforeyoudig.com.au to identify underground services in your area. This is a legal requirement under NSW Work Health and Safety legislation. Striking an underground service can cause serious injury, death, or significant property damage, and the hirer is responsible.
 
 Dial Before You Dig is free and typically takes 2 to 3 business days to receive plans. Plan ahead and submit your request before your hire date.
+
+### NBN and Solar Cable Trenches
+
+Use the 0.8T or 1T. The 0.8T pulls its tracks in to about 680mm and the 1T to about 750mm, so both suit a side gate. A 20 to 30 metre cable trench usually takes 1 to 2 hours. Your installer or electrician sets the depth and supplies the conduit.
+
+If the trench crosses a concrete path or driveway, cut the concrete with a saw first. We do not hire concrete saws. The minimum hire is one day, so line up other small digs, such as post holes or garden drains, for the same day.
 
 ### Trenching in Different Soil Types
 
@@ -483,89 +425,6 @@ Mini excavators are versatile. You can use the same machine for trenching and ot
       { q: "Can a mini excavator dig through rock for trenching?", a: "Yes, with a hydraulic rock breaker attachment. Contact BuildHire about rock breaker hire for trenching in rocky areas of Sydney." }
     ],
     schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "what-is-zero-tail-swing-excavator",
-    question: "What is a zero tail swing excavator and when do I need one?",
-    shortAnswer: "A zero tail swing excavator has a counterweight that doesn't extend beyond the tracks when swinging. It's ideal for working in confined spaces: against walls and fences, or in narrow corridors.",
-    fullAnswer: `## What Is a Zero Tail Swing Excavator?
-
-A zero tail swing (ZTS) excavator is a mini excavator designed so that the counterweight and engine housing do not extend beyond the width of the tracks when the machine rotates (swings). This means the machine can swing 360 degrees without the rear of the machine hitting obstacles: walls, fences, parked cars, or other structures.
-
-### Standard Excavator vs Zero Tail Swing: The Difference
-
-On a standard mini excavator, the counterweight extends beyond the tracks by 200 to 400mm when swinging. This means you need clearance behind and beside the machine for safe operation. In a standard residential backyard, this is rarely an issue.
-
-On a zero tail swing excavator, the counterweight stays within the track width. That holds with the tracks out. With the tracks pulled in, the rear can swing past them, so leave room beside a wall, fence or structure.
-
-### When Do You Need a Zero Tail Swing Excavator?
-
-ZTS excavators are most valuable in:
-
-**Confined backyards:** Sydney's inner-city and inner-west properties often have very tight backyards with fences, walls, and structures on multiple sides. A ZTS excavator can work in these spaces safely.
-
-**Working against existing structures:** Excavating footings for extensions, underpinning work, or drainage alongside existing buildings requires the ability to work close to walls without the counterweight striking them.
-
-**Narrow corridors and passages:** For trenching along the side of a house or in a narrow passage, a ZTS excavator eliminates the risk of the counterweight hitting the fence or wall.
-
-**Underground car parks and low-clearance areas:** ZTS excavators are also used in low-clearance environments where the machine needs to rotate without the counterweight hitting overhead structures.
-
-### BuildHire's ZTS Options
-
-BuildHire's 1T and 1.7T mini excavators are zero tail swing machines, ideal for the tight residential sites common across Sydney's inner suburbs, Eastern Suburbs, and North Shore. Contact BuildHire on 1300 157 882 to confirm ZTS availability for your hire.
-
-### Is a ZTS Excavator More Expensive to Hire?
-
-ZTS excavators are not significantly more expensive than standard machines of the same size. BuildHire's pricing is based on machine size, not configuration. The 1T and 1.7T ZTS machines are priced the same as equivalent standard machines.`,
-    relatedQuestions: [
-      { q: "Are BuildHire's mini excavators zero tail swing?", a: "BuildHire's 1T and 1.7T mini excavators are zero tail swing machines. Contact BuildHire on 1300 157 882 to confirm ZTS availability for your specific hire." },
-      { q: "Do I need a zero tail swing excavator for a tight Sydney backyard?", a: "If your site has walls, fences, or structures within 400mm of the machine's working area, a zero tail swing excavator is recommended to prevent the counterweight from striking obstacles." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-for-stump-removal",
-    question: "Can I use a hired excavator to remove tree stumps?",
-    shortAnswer: "Yes. A mini excavator with a bucket or root ripper attachment is an effective way to remove tree stumps. The 1.7T or 3.5T is recommended for stumps over 300mm diameter.",
-    fullAnswer: `## Using a Hired Excavator for Tree Stump Removal
-
-Tree stump removal is one of the most satisfying applications for a mini excavator. What would take hours with a chainsaw, mattock, and manual labour can be completed in 30 to 60 minutes with the right machine.
-
-### Which Excavator for Stump Removal?
-
-The right machine depends on stump size:
-
-**Small stumps (under 200mm diameter):** The 1T mini excavator with a standard bucket can remove most small stumps by cutting the lateral roots and levering the stump out.
-
-**Medium stumps (200 to 400mm diameter):** The 1.7T is the standard choice. Its greater digging force and bucket size make medium stump removal efficient.
-
-**Large stumps (over 400mm diameter):** The 3.5T is recommended for large stumps, particularly hardwood species (eucalyptus, ironbark, spotted gum) with deep or extensive root systems.
-
-### The Stump Removal Process
-
-1. **Expose the root zone:** Use the bucket to excavate around the stump, exposing the lateral roots to a depth of 300 to 500mm.
-2. **Cut the lateral roots:** Use the bucket teeth to cut through the lateral roots on all sides of the stump.
-3. **Lever the stump:** Position the bucket under the stump and use the boom to lever it upward. For large stumps, work from multiple angles.
-4. **Remove the stump:** Once free, use the bucket to lift the stump and place it in a tipper or skip bin.
-5. **Backfill:** Fill the hole with clean fill or topsoil and compact it.
-
-### Root Ripper Attachment
-
-For large or deeply rooted stumps, a root ripper (also called a ripper tooth) attachment can be fitted to the excavator's quick coupler. The ripper is a single hardened steel tooth that penetrates deep into the root system, breaking roots that the bucket cannot cut. Contact BuildHire about root ripper attachment availability.
-
-### Important Considerations
-
-**Underground services:** Before excavating around any tree, call 1100 (Dial Before You Dig) to check for underground services. Tree roots often grow alongside service pipes and cables.
-
-**Council permits:** Some trees in NSW are protected under the Biodiversity Conservation Act 2016 or local council tree preservation orders. Check with your council before removing any tree.
-
-**Stump grinding vs excavation:** For stumps in established gardens where you want to preserve surrounding plants, stump grinding (a separate machine) may be less disruptive than excavation. For stumps in open areas or where the root zone needs to be fully removed, excavation is more thorough.`,
-    relatedQuestions: [
-      { q: "What size excavator do I need to remove a large eucalyptus stump?", a: "For large hardwood stumps (over 400mm diameter), the 3.5T excavator is recommended. Its greater digging force is needed for deep or extensive root systems." },
-      { q: "Does BuildHire offer root ripper attachments for stump removal?", a: "Contact BuildHire on 1300 157 882 about root ripper attachment availability for stump removal projects." },
-      { q: "Do I need council approval to remove a tree stump in NSW?", a: "Some trees are protected under NSW legislation or local council tree preservation orders. Check with your local council before removing any tree." }
-    ],
-    schema: { type: "HowTo", speakable: true }
   },
   {
     slug: "excavator-hire-for-footing-excavation",
@@ -991,163 +850,6 @@ For new builds, site clearing is typically followed by footing excavation, servi
     schema: { type: "FAQPage", speakable: true }
   },
   {
-    slug: "excavator-hire-for-retaining-wall",
-    question: "What excavator do I need for a retaining wall in NSW?",
-    shortAnswer: "The 1T or 1.7T mini excavator is ideal for most residential retaining wall footings in NSW. For large walls (over 1.5m high) or significant cut-and-fill, the 3.5T is more productive.",
-    fullAnswer: `## Excavator Hire for Retaining Walls in NSW
-
-Retaining walls are one of the most common landscaping projects in Sydney, particularly on sloping blocks in the Hills District, North Shore, and Northern Beaches. The right excavator makes footing excavation, drainage installation, and backfilling fast and accurate.
-
-### Retaining Wall Types and Excavation Requirements
-
-**Timber sleeper walls (up to 1.2m high):**
-- Footing: 300 to 450mm wide, 300 to 600mm deep
-- Recommended machine: 1T mini excavator
-- No engineering required for walls under 1m in most NSW councils
-
-**Concrete block walls (up to 1.8m high):**
-- Footing: 450 to 600mm wide, 450 to 600mm deep
-- Recommended machine: 1.7T mini excavator
-- Engineering required for walls over 1m in most NSW councils
-
-**Timber pole walls (up to 2.4m high):**
-- Pole holes: 300mm diameter, 1,200 to 1,500mm deep
-- Recommended machine: 1.7T with auger attachment
-- Contact BuildHire about auger attachment availability
-
-**Large engineered walls (over 2m high):**
-- Significant cut-and-fill required
-- Recommended machine: 3.5T or 5.5T
-- Engineering and council approval required
-
-### Retaining Wall Drainage
-
-Every retaining wall needs drainage behind it to prevent hydrostatic pressure building up. The standard approach is:
-- Ag-pipe (100mm perforated pipe) at the base of the wall
-- 200 to 300mm of clean gravel backfill behind the wall
-- Geotextile fabric to prevent soil migration into the gravel
-
-The 1T mini excavator is ideal for the ag-pipe trench (300 to 400mm wide, 600mm deep) that runs along the base of the wall.
-
-### Council Requirements for Retaining Walls in NSW
-
-Retaining walls over 600mm high (measured from the base of the footing to the top of the wall) typically require a development application (DA) or complying development certificate (CDC) in NSW. Walls over 1m high require engineering certification.
-
-Check with your local council before starting work. Requirements vary between councils.
-
-### Excavation Sequence for Retaining Wall Construction
-
-1. Set out the wall alignment with string lines
-2. Excavate the footing trench to the engineer's specification
-3. Install drainage (ag-pipe, gravel, geotextile)
-4. Construct the wall
-5. Backfill behind the wall in 300mm compacted layers
-6. Apply topsoil and turf or paving
-
-The same excavator can be used for steps 2, 3, and 5, maximising the value of your hire.`,
-    relatedQuestions: [
-      { q: "Do I need council approval for a retaining wall in NSW?", a: "Retaining walls over 600mm high typically require a DA or CDC in NSW. Check with your local council before starting work." },
-      { q: "Does BuildHire offer auger attachments for timber pole retaining walls?", a: "Contact BuildHire on 1300 157 882 about auger attachment availability for pole hole drilling." },
-      { q: "What drainage is required behind a retaining wall?", a: "Ag-pipe at the base of the wall, 200 to 300mm of clean gravel backfill, and geotextile fabric are standard drainage requirements for retaining walls in NSW." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-for-nbn",
-    question: "What excavator do I need for NBN cable installation?",
-    shortAnswer: "The 0.8T or 1T mini excavator is ideal for NBN cable trenching, typically 200 to 300mm wide and 500mm deep. Both machines fit through residential gates and don't require a licence in NSW.",
-    fullAnswer: `## Excavator Hire for NBN Cable Installation in NSW
-
-NBN cable installation requires a trench from the street boundary to the building, typically 200 to 300mm wide and 500mm deep. This is one of the most common applications for BuildHire's smallest machines, and one of the fastest jobs a mini excavator can do.
-
-### Why Hire an Excavator for NBN Trenching?
-
-Manual trenching for NBN cable is slow, physically demanding, and expensive. A 0.8T or 1T mini excavator can complete a standard NBN trench (20 to 30 metres) in 1 to 2 hours. The same job by hand takes a full day or more.
-
-For NBN installers and tradies, hiring a mini excavator for NBN trenching is one of the highest-value uses of a 1-day hire.
-
-### NBN Trench Specifications
-
-Standard NBN trench requirements (as per NBN Co installation guidelines):
-- Minimum depth: 300mm (conduit must be a minimum of 300mm below finished surface)
-- Recommended depth: 500mm (provides protection against future surface work)
-- Width: 200 to 300mm (sufficient for conduit installation)
-- Conduit: 25mm or 32mm PVC conduit (supplied by NBN installer)
-
-### Machine Selection
-
-**0.8T mini excavator (about 680mm with tracks pulled in):** Ideal for very tight access: narrow side passages, small residential lots, or sites with limited manoeuvring space. The 0.8T's narrow bucket (200mm) is perfect for NBN trench widths.
-
-**1T mini excavator (about 750mm with tracks pulled in):** The most popular choice for NBN trenching. Slightly more productive than the 0.8T and fits through most residential side gates.
-
-### Dial Before You Dig
-
-Before any NBN trenching, call 1100 or visit dialbeforeyoudig.com.au. NBN trenches often run parallel to or across existing underground services. Striking an existing cable or pipe is the hirer's responsibility.
-
-### NBN Trenching in Concrete or Pavers
-
-If the NBN trench needs to cross a concrete path or driveway, a concrete saw is required before the excavator can dig. BuildHire does not offer concrete saws. Hire one from a local tool hire depot before your excavator hire date.
-
-### Combining NBN Trenching with Other Work
-
-Many tradies hire a mini excavator for NBN trenching and use the remaining hire time for other small excavation tasks: post holes, garden drainage, or site preparation. The 1T is versatile enough for most light residential applications.`,
-    relatedQuestions: [
-      { q: "How deep does an NBN cable trench need to be in NSW?", a: "NBN conduit must be a minimum of 300mm below finished surface. BuildHire recommends 500mm depth for better protection against future surface work." },
-      { q: "Can I hire an excavator for just a few hours for NBN trenching?", a: "BuildHire's minimum hire period is 1 day. For a standard NBN trench (20 to 30m), the 0.8T or 1T will complete the work in 1 to 2 hours. The remaining hire time can be used for other tasks." },
-      { q: "Do I need to call Dial Before You Dig for NBN trenching?", a: "Yes. Call 1100 or visit dialbeforeyoudig.com.au before any trenching, including NBN cable installation." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-for-solar",
-    question: "Can I use a hired excavator for solar panel installation trenching?",
-    shortAnswer: "Yes. The 0.8T or 1T mini excavator is ideal for solar cable trenching, typically 200 to 300mm wide and 500mm deep. Both machines fit through residential gates and don't require a licence in NSW.",
-    fullAnswer: `## Excavator Hire for Solar Panel Installation Trenching in NSW
-
-Solar panel installations increasingly require underground cable runs from the roof to the inverter, battery storage, or switchboard, particularly for battery storage systems (Tesla Powerwall, SolarEdge, Enphase) where the battery is located away from the inverter.
-
-A mini excavator makes solar cable trenching fast, clean, and significantly cheaper than manual excavation.
-
-### When Is Trenching Required for Solar?
-
-Trenching is required when:
-- The inverter or battery is located in a detached garage or outbuilding
-- Underground cable runs are required to avoid visible surface conduit
-- Battery storage systems require a dedicated cable run from the roof to the battery location
-- Ground-mounted solar arrays require underground cable runs to the building
-
-For standard rooftop solar with the inverter on the same building, trenching is typically not required.
-
-### Solar Cable Trench Specifications
-
-Standard solar cable trench requirements (as per AS/NZS 3000 Wiring Rules):
-- Minimum depth: 500mm for direct burial cable; 300mm for conduit
-- Width: 200 to 300mm
-- Conduit: 20mm or 25mm PVC conduit (supplied by the solar installer)
-
-### Machine Selection
-
-The 0.8T or 1T mini excavator is ideal for solar cable trenching. Both machines:
-- Fit through standard residential side gates
-- Don't need a licence in NSW
-- Can complete a standard solar trench (10 to 30 metres) in 1 to 2 hours
-
-### Dial Before You Dig
-
-Before any solar cable trenching, call 1100 or visit dialbeforeyoudig.com.au. Solar trenches often run through areas with existing underground services.
-
-### Combining Solar Trenching with Other Work
-
-Solar installers and electricians often combine solar cable trenching with other small excavation tasks (EV charger cable runs, garden lighting conduit, or irrigation pipe installation) using the same machine for the full day hire.
-
-Call BuildHire on 1300 157 882 or book online at buildhire.com.au to arrange your solar trenching hire.`,
-    relatedQuestions: [
-      { q: "How deep does a solar cable trench need to be in NSW?", a: "Solar cable in conduit must be a minimum of 300mm deep. Direct burial cable requires 500mm minimum depth under AS/NZS 3000." },
-      { q: "What excavator is best for solar battery storage cable trenching?", a: "The 0.8T or 1T mini excavator is ideal. It is compact enough for residential sites, needs no licence and can complete a standard solar trench in 1 to 2 hours." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
     slug: "excavator-hire-for-dam-construction",
     question: "Can I use a hired excavator to build a dam in NSW?",
     shortAnswer: "Yes. The 3.5T or 5.5T excavator is the standard choice for small farm dam construction in NSW. Larger dams may require engineering approval and larger equipment.",
@@ -1303,59 +1005,6 @@ Call BuildHire on 1300 157 882 to discuss your subdivision project and arrange a
     schema: { type: "FAQPage", speakable: true }
   },
   {
-    slug: "excavator-hire-for-plumbing",
-    question: "What excavator do I need for plumbing excavation in NSW?",
-    shortAnswer: "The 1T or 1.7T mini excavator is ideal for most residential plumbing excavation in NSW: sewer repairs, water main connections, and drain replacements. The 0.8T suits very tight access sites.",
-    fullAnswer: `## Excavator Hire for Plumbing Excavation in NSW
-
-Plumbers across Sydney regularly hire mini excavators from BuildHire for sewer repairs, water main connections, drain replacements, and new service installations. A mini excavator is faster, more accurate, and cheaper than manual excavation for most plumbing trenching work.
-
-### Common Plumbing Applications
-
-**Sewer repair and replacement:**
-- Typical trench: 450 to 600mm wide, 600 to 1,500mm deep (sewer depth varies significantly)
-- Recommended machine: 1.7T mini excavator
-- The 1.7T's 450mm bucket matches standard sewer trench widths
-
-**Water main connection:**
-- Typical trench: 300 to 450mm wide, 600 to 900mm deep
-- Recommended machine: 1T or 1.7T
-- Water mains are typically shallower than sewer lines
-
-**Stormwater drain replacement:**
-- Typical trench: 300 to 600mm wide, 600 to 900mm deep
-- Recommended machine: 1.7T
-- Stormwater drains often require wider trenches for larger pipe diameters
-
-**Hot water system replacement (external):**
-- Typically requires a small excavation for the new unit's base and service connections
-- Recommended machine: 0.8T or 1T
-
-### Sewer Depth in Sydney
-
-Sewer depth in Sydney varies significantly by location and age of the infrastructure:
-- Inner Sydney (older suburbs): 1,500 to 3,000mm deep (deep sewers from the 19th century)
-- Outer Sydney (newer suburbs): 600 to 1,200mm deep
-
-For deep sewer work (over 1,500mm), trench shoring is required under NSW Work Health and Safety regulations. The 1.7T can excavate to 2,210mm; the 3.5T to 3,250mm.
-
-### Dial Before You Dig for Plumbing Work
-
-Always call 1100 before any plumbing excavation. Sewer and water mains run alongside electrical cables, gas lines, and telecommunications infrastructure. Striking an underground service is the hirer's responsibility.
-
-### Plumbing Excavation in Tight Residential Sites
-
-Many Sydney plumbing jobs are in tight residential sites: narrow side passages, established gardens, or properties with limited access. BuildHire's 0.8T (about 680mm) and 1T (about 750mm) mini excavators are designed for exactly these situations.
-
-Call BuildHire on 1300 157 882 to discuss your plumbing project and confirm the right machine.`,
-    relatedQuestions: [
-      { q: "What excavator is best for sewer repair in Sydney?", a: "The 1.7T mini excavator is the standard choice for sewer repair. Its 450mm bucket matches standard sewer trench widths and it has sufficient dig depth for most Sydney sewers." },
-      { q: "How deep can a 1.7T mini excavator dig for plumbing work?", a: "The 1.7T has a maximum dig depth of 2,210mm. For deeper sewer work, the 3.5T (3,250mm max depth) is required." },
-      { q: "Does BuildHire deliver excavators to plumbers for same-day jobs?", a: "Yes. Same-day delivery is available subject to fleet availability. Call 1300 157 882 as early as possible for same-day hire." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
     slug: "excavator-hire-western-sydney",
     question: "Where can I hire an excavator in Western Sydney?",
     shortAnswer: "BuildHire delivers excavators to all Western Sydney locations: Parramatta, Penrith, Blacktown, Liverpool, Campbelltown, and surrounding suburbs. Delivery and collection are quoted for your site and hire dates.",
@@ -1479,6 +1128,8 @@ Excavation is classified as high-risk construction work under the NSW Work Healt
 **1. Dial Before You Dig (mandatory)**
 Before any excavation, you must call 1100 or visit dialbeforeyoudig.com.au to identify underground services. This is a legal requirement under the NSW Work Health and Safety Act 2011. Striking an underground service can cause death, serious injury, or significant property damage.
 
+Dig by hand near any marked service. Do not use the bucket to find a pipe or cable.
+
 **2. Safe Work Method Statement (SWMS)**
 A SWMS is required for all high-risk construction work, including:
 - Excavation to a depth greater than 1.5 metres
@@ -1502,6 +1153,19 @@ No person should be within 5 metres of an operating excavator unless they are di
 
 **6. Overhead Services**
 Before operating an excavator near overhead power lines, contact Ausgrid or Endeavour Energy to determine safe working distances. Operating near energised power lines without approval is extremely dangerous.
+
+### Checks Before You Start the Machine
+
+- Check the engine oil, coolant and hydraulic oil levels.
+- Look over the tracks for damage.
+- Check that all pins and the bucket are secure.
+- Try every control in a clear area.
+- Mark the underground services from your 1100 plans.
+- Keep everyone out of the swing area.
+
+### If You Have Not Run an Excavator Before
+
+No licence does not mean no risk. A new operator can hit a pipe, tip the machine or hurt someone. Get someone with experience to run it, or practise in a clear, flat area first. Our driver shows you the controls when the machine arrives.
 
 ### SafeWork NSW Resources
 
@@ -1559,18 +1223,6 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
       { q: "Do I need council approval for a shed slab in NSW?", a: "Sheds over 20 square metres typically require a DA or CDC in NSW. Check with your local council before starting work." },
       { q: "Can a mini excavator grade a shed slab sub-base accurately?", a: "Yes. The 1.7T mini excavator can grade a sub-base accurately using the bucket. A laser level or builder's level is essential for accurate grading." },
       { q: "What excavator is best for a large shed slab (over 100m²)?", a: "The 3.5T is more productive for large shed slabs. Its larger bucket and greater digging force reduces preparation time significantly." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-delivery-nsw",
-    question: "How does BuildHire deliver excavators across NSW?",
-    shortAnswer: "Delivery and collection are quoted for your site and hire dates. Delivery to Wollongong, the Blue Mountains and other areas outside Sydney is available. Call 1300 157 882 for pricing.",
-    fullAnswer: `## BuildHire Excavator Delivery Across NSW\n\nBuildHire's delivery service is one of the key reasons customers choose us over local hire depots. You don't need a trailer, a tow vehicle, or a loading ramp. We bring the machine to your site and take it away when you're done.\n\n### How Delivery Works\n\nBuildHire's delivery driver arrives at your site with the excavator loaded on a low-loader trailer. The driver:\n1. Positions the trailer at a suitable unloading point on or near your site\n2. Lowers the trailer ramps\n3. Drives the excavator off the trailer under its own power\n4. Positions the machine at your preferred starting point\n5. Provides a brief operating handover\n\nAt the end of your hire, the process is reversed. You position the machine near the road or driveway access; the BuildHire driver loads it back onto the trailer.\n\n### Delivery Pricing\n\n**Greater Sydney (all suburbs):** Delivery and collection are quoted for your site and hire dates. Larger machines (5.5T+) via third-party transport, pricing on enquiry.\n\n**Outside Sydney (Wollongong, Illawarra, Blue Mountains):** Priced by distance. Call 1300 157 882 for a quote.\n\n**Rural NSW:** Delivery available to most rural NSW locations. Call 1300 157 882 for a quote.\n\n### Delivery Timing\n\n**Next-day delivery:** Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Delivery is scheduled for the morning of your hire start date (typically 7am to 9am).\n\n**Same-day delivery:** Available subject to fleet availability. Call 1300 157 882 as early as possible for same-day delivery.\n\n**After-hours delivery:** Contact BuildHire to discuss after-hours delivery options for urgent projects.\n\n### Site Access Requirements\n\nBuildHire's low-loader delivery truck requires:\n- Minimum 2.5m wide access path from the road to the unloading point\n- Minimum 4m overhead clearance (trees, power lines, awnings)\n- A level or gently sloping surface for unloading\n\nIf your site has difficult access (narrow driveway, low overhead clearance or steep gradient), contact BuildHire before booking to confirm the low-loader can access your site.\n\n### Delivery to Apartment Buildings and Units\n\nFor apartment buildings and unit complexes, the excavator is typically unloaded on the street or in the car park and walked to the work area. Contact BuildHire to discuss access arrangements for apartment sites.\n\nBook online at buildhire.com.au or call 1300 157 882 to arrange delivery.`,
-    relatedQuestions: [
-      { q: "How much does BuildHire charge for excavator delivery in Sydney?", a: "Delivery and collection are quoted for your site and hire dates. This covers both delivery and collection." },
-      { q: "Does BuildHire deliver to regional NSW?", a: "Yes. BuildHire delivers to Wollongong, the Illawarra and the Blue Mountains; ask about other areas. Call 1300 157 882 for regional delivery pricing." },
-      { q: "What access does BuildHire's delivery truck need?", a: "The low-loader requires a minimum 2.5m wide access path and 4m overhead clearance. Contact BuildHire before booking if you have access concerns." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },

@@ -15,27 +15,47 @@ export interface ServiceAreaContent {
   nearbyAreas: string[];
   nearbyAreaSlugs: string[];
   coordinates: { lat: number; lng: number };
+  /** Optional title tag, when the standard one repeats another page. */
+  title?: string;
+  /** Optional local section: facts for this area only. */
+  local?: { heading: string; paragraphs: string[] };
+  /** Optional machine picks, linked to the machine pages. */
+  machines?: { name: string; href: string; why: string }[];
 }
 
 export const serviceAreaContent: ServiceAreaContent[] = [
   {
     slug: "sydney",
-    name: "Sydney",
-    region: "Sydney Metro",
+    name: "Sydney CBD",
+    region: "City of Sydney",
     state: "NSW",
     suburbs: ["CBD", "Surry Hills", "Newtown", "Redfern", "Alexandria", "Zetland", "Waterloo", "Pyrmont"],
-    intro: "BuildHire is a Sydney dry hire excavator company, delivering late-model Yanmar and Case machines across the Sydney metro area from our Arncliffe yard.",
-    bodyParagraph1: "Sydney's construction and landscaping market moves fast. Whether you're a pool builder in the Eastern Suburbs, a plumber running drainage in the Inner West, or a builder pouring footings in the CBD fringe, downtime from unreliable equipment hire is not an option. Book a 0.8T to 14.5T excavator before 12pm and we guarantee next-day delivery to any Sydney suburb.",
-    bodyParagraph2: "Our Sydney fleet covers every scale of project. The 0.8T and 1T mini excavators are ideal for tight access: narrow side gates, established gardens and inner-city backyards where a full-size machine simply won't fit. The 3.5T and 5.5T excavators handle the heavier work: pool excavations, retaining walls, drainage trenches, and site clearing. For major civil and commercial projects, our 14.5T Case excavator delivers the power and precision that large-scale Sydney builds demand.",
+    intro: "Dry hire excavators for the Sydney CBD and city suburbs, from Surry Hills and Redfern to Alexandria, Zetland and Pyrmont. Machines come from our Arncliffe yard, and you or your operator run them.",
+    bodyParagraph1: "City jobs are short on room: a terrace yard behind a side passage, a lane, or a basement with a ramp. Measure the narrowest point before you book, because that decides the machine. Book a 0.8T to 14.5T excavator before 12pm and we guarantee next-day delivery to the CBD and city suburbs.",
+    bodyParagraph2: "For a terrace in Surry Hills, Newtown or Redfern, start with the 0.8T. Its tracks pull in to about 680mm. The 1T pulls in to about 750mm and the 1.7T to about 950mm. On open sites in Alexandria, Zetland and Waterloo, the 3.5T and 5.5T move more soil in a day, and the 14.5T Case is there for bulk earthworks.",
     bodyParagraph3: "Daily rates are shown online, incl GST, and delivery and collection are quoted for your site. Our online booking tool shows the hire price straight away, and our team takes same-day enquiries on 1300 157 882.",
     faqs: [
-      { q: "Do you deliver excavators to all Sydney suburbs?", a: "Yes. BuildHire delivers to all Sydney metro suburbs, from the CBD and inner suburbs to Western Sydney, the Northern Beaches and Sutherland Shire. Book a 0.8T to 14.5T excavator by 12pm for guaranteed next-day delivery." },
-      { q: "What is the minimum hire period for excavator hire in Sydney?", a: "Our minimum hire period is one day. We also offer weekly rates that cost less per day for longer projects across Sydney." },
+      { q: "Do you deliver excavators to the Sydney CBD?", a: "Yes. BuildHire delivers to the CBD, Surry Hills, Newtown, Redfern, Alexandria, Zetland, Waterloo and Pyrmont. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery." },
+      { q: "What is the minimum hire period in the city?", a: "Our minimum hire period is one day. A week costs less than seven daily rates." },
       { q: "Do I need a licence to operate a mini excavator in Sydney?", a: "No licence is needed to operate an excavator in NSW. On a construction site you need a White Card. Our team provides a full machine induction on delivery so you're confident and safe from the first dig." }
     ],
     nearbyAreas: ["Parramatta", "Inner West", "Eastern Suburbs", "North Sydney", "Sutherland"],
     nearbyAreaSlugs: ["parramatta", "inner-west", "eastern-suburbs", "north-sydney", "sutherland"],
-    coordinates: { lat: -33.8688, lng: 151.2093 }
+    coordinates: { lat: -33.8688, lng: 151.2093 },
+    title: "Excavator Hire Sydney CBD & City Suburbs | BuildHire",
+    local: {
+      heading: "Working Hours and Unloading in the City",
+      paragraphs: [
+        "The City of Sydney's standard working hours in the city centre are 7am to 7pm Monday to Friday and 7am to 5pm Saturday. In most other City suburbs they are 7.30am to 5.30pm on weekdays and 7.30am to 3.30pm on Saturday. No work is allowed on Sundays or public holidays. Your development consent can set different hours, so check it first.",
+        "Tell us where the truck can stop when you book. If the only spot is the street, ask the council whether you need approval to unload there.",
+      ]
+    },
+    machines: [
+      { name: "0.8T mini excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", why: "Terraces and side passages. Tracks pull in to about 680mm." },
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Small yards and service trenches. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Footings and drainage where the gap is wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Open sites that need more reach. Digs to about 3.25m." },
+    ]
   },
   {
     slug: "parramatta",
@@ -213,8 +233,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     name: "St George",
     region: "Southern Sydney",
     state: "NSW",
-    suburbs: ["Kogarah", "Hurstville", "Rockdale", "Bexley", "Penshurst", "Mortdale", "Oatley", "Beverly Hills"],
-    intro: "BuildHire delivers excavators and construction equipment to the St George area and Southern Sydney: next-day delivery, late-model machines, and pricing that's always upfront.",
+    suburbs: ["Arncliffe", "Kogarah", "Hurstville", "Rockdale", "Bexley", "Penshurst", "Mortdale", "Oatley", "Beverly Hills"],
+    intro: "St George is our home patch. The BuildHire yard is on the Princes Highway in Arncliffe, a few minutes from Rockdale, and we dry hire excavators and mini dumpers to every St George suburb.",
     bodyParagraph1: "The St George area (spanning Kogarah, Hurstville, Rockdale, and the surrounding Southern Sydney suburbs) is one of the most densely developed residential markets in Sydney. The area's established housing stock, combined with significant infill development and unit construction, creates consistent demand for reliable excavator hire across drainage upgrades, pool builds, retaining walls, and residential construction. BuildHire services the St George area with the same next-day reliability and transparent pricing we bring to every Sydney job.",
     bodyParagraph2: "St George's residential lots are typically compact by Sydney standards, which means machine selection is critical. Our 0.8T and 1T mini excavators are purpose-built for tight urban residential access: narrow side gates, established gardens, and constrained backyards where a full-size machine simply won't fit. For pool excavations and larger drainage projects in Hurstville, Rockdale, and Bexley, the 1.7T and 3.5T Yanmar machines provide the right balance of capacity and manoeuvrability. Our mini dumpers also handle spoil removal in the St George area where truck access is restricted.",
     bodyParagraph3: "BuildHire delivers to all St George suburbs including Kogarah, Hurstville, Rockdale, Bexley, Penshurst, Mortdale, Oatley, and Beverly Hills. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
@@ -225,7 +245,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Sutherland", "Hurstville", "Kogarah", "Rockdale", "Bankstown"],
     nearbyAreaSlugs: ["sutherland", "hurstville", "kogarah", "rockdale", "bankstown"],
-    coordinates: { lat: -33.9700, lng: 151.1200 }
+    coordinates: { lat: -33.9700, lng: 151.1200 },
+    local: {
+      heading: "Pick Up From the Arncliffe Yard",
+      paragraphs: [
+        "Most St George customers have the machine delivered. You can also collect it from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $50 a day, incl GST. Call 1300 157 882 to set a time.",
+        "The yard answers the phone 5am to 8pm, 7 days.",
+      ]
+    },
+    machines: [
+      { name: "0.8T mini excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", why: "Side gates in Bexley, Kogarah and Rockdale. Tracks pull in to about 680mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Footings, drainage and yard levelling. Needs a gap wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Bigger digs with driveway access. About 1,740mm wide." },
+      { name: "Mini dumper", href: "/equipment/mini-dumper-hire-sydney/", why: "Moves the soil out where a truck cannot reach." },
+    ]
   },
   {
     slug: "wollongong",
@@ -235,16 +268,29 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     suburbs: ["Wollongong CBD", "Figtree", "Fairy Meadow", "Thirroul", "Corrimal", "Unanderra", "Dapto", "Shellharbour"],
     intro: "BuildHire delivers excavators and construction equipment to Wollongong and the Illawarra region: late-model machines, transparent pricing, and reliable delivery.",
     bodyParagraph1: "Wollongong and the Illawarra region have a strong and diverse construction market, from residential development and renovation in the coastal suburbs of Thirroul and Fairy Meadow to industrial and infrastructure projects in the Port Kembla precinct and the Dapto growth corridor. BuildHire delivers to the Illawarra with the same equipment quality and service standards we bring to every Sydney job.",
-    bodyParagraph2: "The Illawarra's coastal sand, clay and rocky escarpment ground need a versatile fleet. Our compact 1T and 1.7T mini excavators handle residential landscaping and pool work in the coastal suburbs, while the 3.5T and 5.5T Yanmar machines are the workhorses for residential construction and drainage work across the broader Wollongong area. For industrial and civil projects in Port Kembla and Unanderra, our 14.5T Case excavator provides the capacity and reliability that heavy earthworks demand.",
-    bodyParagraph3: "BuildHire delivers to all Wollongong suburbs. Get an instant online price or call us for a regional quote.",
+    bodyParagraph2: "The Illawarra's coastal sand, clay and rocky escarpment ground need a versatile fleet. Our compact 1T and 1.7T mini excavators handle residential landscaping and pool work in the coastal suburbs, while the 3.5T and 5.5T Yanmar machines are the workhorses for residential construction and drainage work across the broader Wollongong area. For industrial and civil projects in Port Kembla and Unanderra, call us about the 14.5T Case.",
+    bodyParagraph3: "BuildHire delivers to all Wollongong suburbs. Book a 0.8T to 5.5T excavator before 12pm for guaranteed next-day delivery, or call us for a delivery quote.",
     faqs: [
       { q: "Do you deliver excavators to Wollongong and the Illawarra?", a: "Yes. BuildHire delivers to Wollongong suburbs, including Dapto. Book a 0.8T to 5.5T excavator before 12pm for guaranteed next-day delivery." },
       { q: "What excavator is best for coastal Wollongong projects?", a: "The 1.7T and 3.5T Yanmar excavators are a good fit for coastal Wollongong residential work. Both handle the sandy and clay soils common in the Illawarra well." },
       { q: "Do you deliver to Kiama and Shellharbour?", a: "Yes. Kiama and Shellharbour are within our Illawarra delivery zone. Contact our team to confirm delivery lead times for these locations." }
     ],
-    nearbyAreas: ["Kiama", "Shellharbour", "Nowra", "Sydney"],
+    nearbyAreas: ["Kiama", "Shellharbour", "Nowra", "Sydney CBD"],
     nearbyAreaSlugs: ["kiama", "shellharbour", "nowra", "sydney"],
-    coordinates: { lat: -34.4278, lng: 150.8931 }
+    coordinates: { lat: -34.4278, lng: 150.8931 },
+    local: {
+      heading: "Hiring From Sydney to the Illawarra",
+      paragraphs: [
+        "Your machine comes down from our Arncliffe yard by truck. The 0.8T to 5.5T are guaranteed next day when you book before 12pm. For the 14.5T, call 1300 157 882 to set a day.",
+        "Delivery and collection are quoted for your site, so a longer hire spreads that cost over more days. A week also costs less than seven daily rates.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Yards and garden work in Thirroul and Fairy Meadow. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Footings, trenches and landscaping. Digs to about 2.21m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "House sites and drainage. Digs to about 3.25m." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Bigger house and civil sites around Dapto. Digs to about 3.9m." },
+    ]
   },
   // --- Remaining 69 locations with concise but unique copy ---
   {
@@ -281,7 +327,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What is the smallest excavator you hire in the Eastern Suburbs?", a: "Our smallest machine is the 0.8T Yanmar SV08. It fits through a 900mm gate and can work in backyards where no other excavator can operate. It suits tight Eastern Suburbs sites." },
       { q: "Do you hire mini dumpers in the Eastern Suburbs?", a: "Yes. Mini dumpers are available alongside excavator hire and are essential for spoil removal on Eastern Suburbs sites where truck access is not possible." }
     ],
-    nearbyAreas: ["Eastern Suburbs", "Randwick", "Coogee", "Maroubra", "Sydney"],
+    nearbyAreas: ["Eastern Suburbs", "Randwick", "Coogee", "Maroubra", "Sydney CBD"],
     nearbyAreaSlugs: ["eastern-suburbs", "inner-west", "sydney", "st-george", "ryde"],
     coordinates: { lat: -33.8915, lng: 151.2767 }
   },
@@ -319,7 +365,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What is the best excavator for tight Inner West terrace sites?", a: "The 0.8T Yanmar SV08 is the best choice for tight Inner West terrace sites. It fits through a 900mm gate and can work in the compact backyards common across the Inner West." },
       { q: "Do you hire mini dumpers in the Inner West?", a: "Yes. Mini dumpers are essential for Inner West projects where truck access is blocked by narrow streets. You can book an excavator and a mini dumper together." }
     ],
-    nearbyAreas: ["Sydney", "Strathfield", "Burwood", "Bankstown", "Eastern Suburbs"],
+    nearbyAreas: ["Sydney CBD", "Strathfield", "Burwood", "Bankstown", "Eastern Suburbs"],
     nearbyAreaSlugs: ["sydney", "strathfield", "burwood", "bankstown", "eastern-suburbs"],
     coordinates: { lat: -33.9000, lng: 151.1500 }
   },
@@ -358,7 +404,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What is the smallest excavator available for Eastern Suburbs projects?", a: "Our 0.8T Yanmar SV08 is the smallest machine in our fleet. It fits through a 900mm gate and is ideal for the tight residential sites common across the Eastern Suburbs." },
       { q: "How do I book an excavator for an Eastern Suburbs project?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to the Eastern Suburbs." }
     ],
-    nearbyAreas: ["Bondi", "Sydney", "Inner West", "Randwick", "Coogee"],
+    nearbyAreas: ["Bondi", "Sydney CBD", "Inner West", "Randwick", "Coogee"],
     nearbyAreaSlugs: ["bondi", "sydney", "inner-west", "st-george", "ryde"],
     coordinates: { lat: -33.9000, lng: 151.2500 }
   },
@@ -634,18 +680,31 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     region: "South Western Sydney",
     state: "NSW",
     suburbs: ["Narellan", "Narellan Vale", "Mount Annan", "Harrington Park", "Currans Hill", "Camden South", "Elderslie", "Spring Farm"],
-    intro: "BuildHire delivers excavators and construction equipment to Narellan and the Camden area: next-day delivery, late-model machines, and transparent pricing.",
+    intro: "Dry hire excavators delivered to Narellan, Mount Annan, Spring Farm and the Camden area. Book a 0.8T to 14.5T before 12pm for guaranteed next-day delivery.",
     bodyParagraph1: "Narellan is the commercial hub of the Camden growth corridor, surrounded by some of South Western Sydney's most active residential construction precincts. Mount Annan, Harrington Park, Currans Hill, and Elderslie all have strong demand for reliable plant hire. BuildHire delivers to Narellan and all Camden area suburbs with late-model machines and next-day delivery.",
     bodyParagraph2: "For Narellan area residential projects, the 3.5T and 5.5T Yanmar excavators are a good fit for pool excavations, retaining walls, drainage, and footing preparation. Our full fleet is available across the Camden growth corridor.",
     bodyParagraph3: "BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, Currans Hill, and Elderslie. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
     faqs: [
       { q: "Do you deliver excavators to Narellan and Camden?", a: "Yes. BuildHire delivers to Narellan and all Camden area suburbs including Narellan Vale, Mount Annan, Harrington Park, and Elderslie." },
-      { q: "What excavator is best for Narellan residential projects?", a: "The 3.5T Yanmar ViO35 is a good fit for Narellan residential work." },
+      { q: "What excavator is best for Narellan residential projects?", a: "On a new house lot with driveway access, the 3.5T Yanmar ViO35. It digs to about 3.25m and is about 1,740mm wide. Behind a finished house with only a side gate, take the 1T, which pulls in to about 750mm, or the 1.7T if the gap is wider than about 950mm." },
       { q: "How do I book excavator hire in Narellan?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery." }
     ],
     nearbyAreas: ["Camden", "Oran Park", "Gregory Hills", "Campbelltown", "Liverpool"],
     nearbyAreaSlugs: ["camden", "oran-park", "gregory-hills", "campbelltown", "liverpool"],
-    coordinates: { lat: -34.0400, lng: 150.7300 }
+    coordinates: { lat: -34.0400, lng: 150.7300 },
+    local: {
+      heading: "New Lots and Finished Yards",
+      paragraphs: [
+        "Narellan has both: open lots in newer estates such as Spring Farm, and finished yards in Narellan Vale and Mount Annan where the machine has to go down the side of the house. Measure the side gap first. It decides which machine fits.",
+        "Camden Council asks for a salinity assessment with some subdivision applications. If your consent has a salinity or soil plan, read it before you move soil on or off the site.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Side access behind a finished house. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Footings and drainage where the gap is wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "House lots with open access. Digs to about 3.25m." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Larger lots and bulk work. Digs to about 3.9m." },
+    ]
   },
   {
     slug: "camden",
