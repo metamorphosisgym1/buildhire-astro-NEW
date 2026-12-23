@@ -9,34 +9,6 @@ export interface FAQ {
 export const faqs: FAQ[] = [
   // Licensing & Legal
   {
-    slug: "do-i-need-a-licence-to-operate-a-mini-excavator-in-nsw",
-    question: "Do I need a licence to operate a mini excavator in NSW?",
-    answer: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency. Always check with your site supervisor before operating any machinery.",
-    category: "Licensing & Legal",
-    relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"]
-  },
-  {
-    slug: "do-i-need-a-licence-to-hire-an-excavator-in-nsw",
-    question: "Do I need a licence to hire an excavator in NSW?",
-    answer: "No. You do not need a licence to hire or operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book.",
-    category: "Licensing & Legal",
-    relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
-  },
-  {
-    slug: "what-licence-do-i-need-to-operate-a-3-5t-excavator",
-    question: "What licence do I need to operate a 3.5T excavator?",
-    answer: "None. There is no NSW licence for operating an excavator, including the 3.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency, and experience is strongly recommended for safe operation. If you are unsure, call us on 1300 157 882 before you book.",
-    category: "Licensing & Legal",
-    relatedEquipment: ["3-5t-excavator"]
-  },
-  // Pricing & Booking
-  {
-    slug: "how-do-i-book-equipment-hire-with-buildhire",
-    question: "How do I book equipment hire with BuildHire?",
-    answer: "You can book with BuildHire by calling 1300 157 882 or submitting an enquiry through the website. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. You will need to provide your delivery address, hire dates, and a valid ID.",
-    category: "Pricing & Booking"
-  },
-  {
     slug: "is-gst-included-in-buildhire-prices",
     question: "Is GST included in BuildHire's hire prices?",
     answer: "Yes, all prices displayed on the BuildHire website and quoted over the phone are inclusive of GST.",
@@ -56,12 +28,6 @@ export const faqs: FAQ[] = [
     category: "Delivery & Logistics"
   },
   {
-    slug: "can-i-pick-up-equipment-from-buildhire",
-    question: "Can I pick up equipment from BuildHire?",
-    answer: "Yes, excavators and the mini dumper can be collected from our depot by arrangement. Call 1300 157 882 for the depot address and to arrange a pick-up time.",
-    category: "Delivery & Logistics"
-  },
-  {
     slug: "what-size-truck-is-needed-to-transport-a-mini-excavator",
     question: "What size truck is needed to transport a mini excavator?",
     answer: "A 0.8T to 1.7T mini excavator can be transported on a standard tandem trailer or a 3.5T tilt-tray truck. A 3.5T excavator requires a semi-low loader or 8T tilt-tray. BuildHire handles all transport logistics. You do not need to arrange your own trailer.",
@@ -72,13 +38,6 @@ export const faqs: FAQ[] = [
     slug: "what-size-excavator-do-i-need",
     question: "What size excavator do I need?",
     answer: "The right excavator size depends on your job: 0.8T to 1T for tight access residential work (pool surrounds, narrow side access); 1.7T for general residential earthworks, trenching, and landscaping; 3.5T for larger residential and light commercial work; 5.5T for civil construction, deep trenching, and heavy earthmoving. If unsure, call 1300 157 882 and our team will recommend the right machine.",
-    category: "Equipment Selection",
-    relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
-  },
-  {
-    slug: "what-is-the-difference-between-a-mini-excavator-and-a-standard-excavator",
-    question: "What is the difference between a mini excavator and a standard excavator?",
-    answer: "Mini excavators (under 3 tonnes) are compact, rubber-tracked machines designed for tight access residential work. They can fit through standard gates and cause minimal ground disturbance. Standard excavators (3.5T and above) are heavier, more powerful machines suited for commercial and civil work with greater digging depth and bucket capacity.",
     category: "Equipment Selection",
     relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
   },
@@ -96,13 +55,6 @@ export const faqs: FAQ[] = [
     answer: "For a standard residential pool, a 1.7T mini excavator is the most commonly used machine. It provides sufficient power for most soil types while remaining compact enough for residential access. For larger pools or harder ground, a 3.5T excavator may be required. A mini dumper is also recommended for removing excavated soil from tight access sites.",
     category: "Pool Excavation",
     relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg"]
-  },
-  {
-    slug: "how-long-does-it-take-to-excavate-a-pool",
-    question: "How long does it take to excavate a pool?",
-    answer: "A standard 8m × 4m residential pool typically takes 1 to 2 days to excavate with a 1.7T mini excavator, depending on soil type and site access. Rocky or clay-heavy ground will take longer. A mini dumper to move the soil out of the backyard will significantly speed up the process.",
-    category: "Pool Excavation",
-    relatedEquipment: ["1-7t-mini-excavator", "mini-dumper-700kg"]
   },
   {
     slug: "can-a-mini-excavator-dig-a-pool",
@@ -134,14 +86,6 @@ export const faqs: FAQ[] = [
     category: "Trenching",
     relatedEquipment: ["1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
   },
-  {
-    slug: "how-deep-can-a-mini-excavator-dig",
-    question: "How deep can a mini excavator dig?",
-    answer: "BuildHire's mini excavators have the following maximum digging depths: 1,460mm for the 0.8T, 1,800mm for the 1T and 2,210mm for the 1.7T. For deeper excavations, the 3.5T (3,250mm) or 5.5T (3,900mm) is recommended. These depths are maximums under ideal conditions. Actual depth may vary with soil type and bucket size.",
-    category: "Trenching",
-    relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
-  },
-  // Safety
   {
     slug: "is-it-safe-to-operate-an-excavator-without-experience",
     question: "Is it safe to operate an excavator without experience?",
@@ -228,7 +172,6 @@ export const faqs: FAQ[] = [
   },
 
   // Pool Builders
-  { slug: "how-long-does-it-take-to-excavate-a-pool", question: "How long does it take to excavate a pool?", answer: "A standard residential pool excavation (8 to 10m x 4m) typically takes 1 to 2 days with a 1.7T or 3.5T excavator. Harder ground, rock, or restricted access can take longer. Using a mini dumper alongside the excavator to move spoil significantly speeds up the process.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg"] },
   { slug: "what-size-excavator-for-a-fibreglass-pool", question: "What size excavator do I need for a fibreglass pool?", answer: "A 1.7T mini excavator is ideal for most fibreglass pool excavations. Fibreglass pools are typically 3 to 4m wide, which fits within the reach of a 1.7T machine. For larger fibreglass pools or harder ground conditions, a 3.5T excavator provides more power and bucket capacity.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "what-size-excavator-for-a-concrete-pool", question: "What size excavator do I need for a concrete pool?", answer: "Concrete pools require more precise excavation and are typically larger than fibreglass pools. A 3.5T excavator is the most common choice for concrete pool excavation, offering the reach, bucket capacity, and precision needed for larger pool shapes.", category: "Pool Excavation", relatedEquipment: ["3-5t-excavator", "1-7t-mini-excavator"] },
   { slug: "how-many-tonnes-of-soil-does-a-pool-excavation-produce", question: "How many tonnes of soil does a pool excavation produce?", answer: "A standard 8m x 4m x 1.5m pool excavation produces approximately 48 cubic metres of spoil, which equates to roughly 70 to 80 tonnes of soil depending on soil density. This typically requires 12 to 15 tipper truck loads to remove from site.", category: "Pool Excavation", relatedEquipment: ["mini-dumper-700kg"] },
@@ -242,16 +185,12 @@ export const faqs: FAQ[] = [
   { slug: "can-a-mini-excavator-remove-a-concrete-slab", question: "Can a mini excavator remove a concrete slab?", answer: "Yes, a mini excavator with a rock breaker attachment can break up and remove concrete slabs. BuildHire's excavators can be fitted with a hydraulic rock breaker for concrete and rock breaking. A 1.7T or 3.5T excavator with a rock breaker is the most efficient combination for residential slab removal.", category: "Landscaping", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
 
   // Equipment Selection
-  { slug: "what-is-the-difference-between-a-mini-excavator-and-an-excavator", question: "What is the difference between a mini excavator and an excavator?", answer: "A mini excavator is typically under 3 tonnes and designed for tight access, residential work, and precision tasks. A standard excavator (3.5T to 5.5T) is larger, more powerful, and suited to heavier earthworks, civil construction, and larger sites. Mini excavators are easier to transport and operate in confined spaces.", category: "Equipment Selection" },
   { slug: "what-is-the-difference-between-0-8t-and-1-7t-excavator", question: "What is the difference between a 0.8T and 1.7T mini excavator?", answer: "The 0.8T mini excavator pulls in to about 680mm, ideal for very tight access (gates under 900mm), and suited to light landscaping, plumbing trenches, and small pool excavations. The 1.7T pulls in to about 950mm, is more powerful, and faster for larger jobs. The 1.7T is the most popular choice for residential pool and landscaping work.", category: "Equipment Selection", relatedEquipment: ["0-8t-mini-excavator", "1-7t-mini-excavator"] },
   { slug: "when-should-i-hire-a-3-5t-vs-1-7t-excavator", question: "When should I hire a 3.5T instead of a 1.7T excavator?", answer: "Choose a 3.5T excavator when you need more digging depth (up to about 3.25m), more bucket capacity for faster earthmoving, or harder ground conditions. The 3.5T is ideal for larger pool excavations, footing excavation, civil trenching, and site clearing. If access is tight, the 1.7T is the better choice.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator", "1-7t-mini-excavator"] },
-  { slug: "what-is-a-zero-tail-swing-excavator", question: "What is a zero-tail-swing excavator?", answer: "A zero-tail-swing excavator has a counterweight that does not extend beyond the width of the tracks when the machine rotates. This allows it to work safely within 200mm of walls, fences, and structures without risk of damage. BuildHire's 0.8T, 1T, and 1.7T mini excavators are all zero-tail-swing machines.", category: "Equipment Selection" },
   { slug: "what-is-the-digging-depth-of-a-mini-excavator", question: "What is the maximum digging depth of a mini excavator?", answer: "BuildHire's mini excavators have the following maximum digging depths: 1.46m for the 0.8T, 1.8m for the 1T and 2.21m for the 1.7T. For deeper excavations, the 3.5T (3.25m) or 5.5T (3.9m) excavator is required. Pool excavations typically require 1.5 to 2.0m of depth, which is within the 1.7T's range.", category: "Equipment Selection" },
 
   // Delivery & Logistics
   { slug: "how-does-buildhire-deliver-equipment", question: "How does BuildHire deliver equipment?", answer: "BuildHire delivers all equipment on a tilt-tray or low-loader truck. The driver will unload the machine at the front of your property or as close to the work area as safely possible. You are responsible for moving the machine to the work area. Delivery is available across Greater Sydney. Outside Sydney metro? Contact us to confirm delivery for your site.", category: "Delivery & Logistics" },
-  { slug: "what-areas-does-buildhire-deliver-to", question: "What areas does BuildHire deliver to?", answer: "BuildHire delivers to all major Sydney suburbs and nearby areas including Wollongong and the Blue Mountains, and beyond. Delivery charges may vary for regional locations. Call 1300 157 882 to confirm delivery availability and pricing for your area.", category: "Delivery & Logistics" },
-  { slug: "how-long-does-delivery-take", question: "How long does equipment delivery take?", answer: "For next-day delivery, book before 12pm the day prior. Delivery is typically completed in the morning between 7am and 12pm, though exact times depend on the delivery schedule. You will receive a call from the driver with an estimated arrival time on the morning of delivery.", category: "Delivery & Logistics" },
   { slug: "can-buildhire-deliver-to-a-construction-site", question: "Can BuildHire deliver to a construction site?", answer: "Yes, BuildHire regularly delivers to active construction sites. Please ensure there is a clear, safe area for the delivery truck to unload. If the site has restricted access or specific delivery requirements, contact us when booking to discuss logistics.", category: "Delivery & Logistics" },
   { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "Yes, by arrangement. Excavators and the mini dumper can be collected from our Arncliffe yard, and a plant trailer for the 1.7T is $50/day incl GST. Most customers have the machine delivered. Call 1300 157 882 to arrange a pick-up time.", category: "Delivery & Logistics" },
   { slug: "what-do-i-need-to-prepare-for-equipment-delivery", question: "What do I need to prepare for equipment delivery?", answer: "Ensure there is a clear, level area for the delivery truck to park and unload. The driveway or street access should accommodate a large tilt-tray truck. Remove any obstacles from the delivery path. Have a valid ID ready for the driver. Ensure someone is on site at the time of delivery to receive the machine and sign the hire agreement.", category: "Delivery & Logistics" },
@@ -276,7 +215,6 @@ export const faqs: FAQ[] = [
   { slug: "how-long-does-it-take-to-excavate-a-house-slab", question: "How long does it take to excavate for a house slab?", answer: "For a standard residential house slab (15m x 10m, 300mm deep), excavation typically takes 4 to 8 hours with a 3.5T excavator. Harder ground, rock, or restricted access can extend this. Having skip bins or trucks ready for continuous spoil removal significantly speeds up the process.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator"] },
 
   // Pricing
-  { slug: "is-gst-included-in-buildhire-prices", question: "Are BuildHire's prices inclusive of GST?", answer: "Yes, all BuildHire hire rates are inclusive of GST. Delivery and collection are quoted for your site and hire dates.", category: "Pricing & Booking" },
   { slug: "what-payment-methods-does-buildhire-accept", question: "What payment methods does BuildHire accept?", answer: "BuildHire accepts payment by credit card (Visa, Mastercard), bank transfer, and EFTPOS. Payment is required at the time of booking or before delivery. For account customers with established credit terms, invoice payment is available. Contact us to discuss account terms.", category: "Pricing & Booking" },
   { slug: "is-there-a-damage-waiver-or-insurance-required", question: "Is there a damage waiver or insurance required?", answer: "You are responsible for any damage to equipment during the hire period beyond normal wear and tear. We recommend ensuring your public liability insurance covers hired equipment. Contact your insurer before hiring if you are unsure.", category: "Pricing & Booking" },
 
@@ -291,14 +229,7 @@ export const faqs: FAQ[] = [
   { slug: "what-are-the-noise-restrictions-for-excavation-in-nsw", question: "What are the construction hours and noise restrictions in NSW?", answer: "Standard construction hours in NSW are Monday to Friday 7am to 6pm and Saturday 8am to 1pm, with no work on Sundays or public holidays. These are the recommended standard hours in the NSW EPA's Interim Construction Noise Guideline, which counts excavation as construction work. Your council or your development consent can set different hours, so check both before you start the machine.", category: "Licensing & Legal" },
 
   // Specific Suburbs
-  { slug: "excavator-hire-western-sydney", question: "Does BuildHire deliver excavators to Western Sydney?", answer: "Yes, BuildHire delivers excavators to all Western Sydney suburbs including Parramatta, Blacktown, Penrith, Liverpool, Campbelltown, Castle Hill, and surrounding areas. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-northern-beaches", question: "Does BuildHire deliver excavators to the Northern Beaches?", answer: "Yes, BuildHire delivers excavators to the Northern Beaches including Manly, Dee Why, Brookvale, Frenchs Forest, and surrounding areas. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Delivery charges apply. Call 1300 157 882 to confirm delivery availability and pricing for your specific suburb.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-sutherland-shire", question: "Does BuildHire deliver excavators to the Sutherland Shire?", answer: "Yes, BuildHire delivers excavators to the Sutherland Shire including Sutherland, Cronulla, Miranda, Caringbah, and Engadine. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-hills-district", question: "Does BuildHire deliver excavators to the Hills District?", answer: "Yes, BuildHire delivers excavators to the Hills District including Castle Hill, Baulkham Hills, Kellyville, Rouse Hill, and surrounding areas. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 to confirm delivery availability for your suburb.", category: "Delivery & Logistics" },
   { slug: "excavator-hire-south-western-sydney", question: "Does BuildHire deliver excavators to South Western Sydney?", answer: "Yes, BuildHire delivers excavators to South Western Sydney including Liverpool, Campbelltown, Narellan, Camden, Oran Park, Leppington, and surrounding growth corridor suburbs. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 for availability.", category: "Delivery & Logistics" },
-  { slug: "excavator-hire-wollongong", question: "Does BuildHire deliver excavators to Wollongong?", answer: "Yes, BuildHire delivers excavators to Wollongong and the Illawarra region including Shellharbour, Kiama, and surrounding areas. Delivery charges apply for regional locations. Call 1300 157 882 to confirm delivery availability and pricing.", category: "Delivery & Logistics" },
-
-  // Industry Specific
   { slug: "best-excavator-for-pool-builders-sydney", question: "What is the best excavator for pool builders in Sydney?", answer: "The 1.7T mini excavator is the most popular choice for pool builders in Sydney. It fits through most standard residential side gates (its tracks pull in to about 950mm), has a zero-tail-swing design for working near fences, and provides sufficient digging depth (2.21m) for most pool excavations. For larger pools or harder ground, the 3.5T is recommended.", category: "Pool Excavation", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "best-excavator-for-landscapers-sydney", question: "What is the best excavator for landscapers in Sydney?", answer: "For landscaping work, the 0.8T or 1T mini excavator is ideal for most residential jobs. They fit through narrow gates, have low ground pressure to protect lawns, and are easy to manoeuvre in tight spaces. The 1.7T is better for larger landscaping projects requiring more digging power.", category: "Landscaping", relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"] },
   { slug: "best-excavator-for-plumbers-sydney", question: "What is the best excavator for plumbers in Sydney?", answer: "For plumbing and drainage work, the 0.8T or 1T mini excavator is the most practical choice. These machines are narrow enough for tight residential access, precise enough for accurate trench digging, and easy to operate for experienced tradespeople. The 1.7T is better for deeper service trenches.", category: "Trenching", relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"] },

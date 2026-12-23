@@ -1511,111 +1511,6 @@ Book online at buildhire.com.au or call 1300 157 882 for Western Sydney excavato
     schema: { type: "FAQPage", speakable: true }
   },
   {
-    slug: "excavator-hire-northern-beaches",
-    question: "Where can I hire an excavator on the Northern Beaches of Sydney?",
-    shortAnswer: "BuildHire delivers excavators to all Northern Beaches locations: Manly, Dee Why, Narrabeen, Mona Vale, Avalon, and surrounding suburbs. Delivery and collection are quoted for your site and hire dates.",
-    fullAnswer: `## Excavator Hire on Sydney's Northern Beaches
-
-BuildHire delivers excavators to all Northern Beaches locations, including Manly, Dee Why, Narrabeen, Mona Vale, Avalon, Palm Beach, Collaroy, Freshwater, and all surrounding suburbs. Delivery and collection are quoted for your site and hire dates.
-
-### Northern Beaches Coverage
-
-BuildHire's Northern Beaches delivery coverage includes:
-
-**Lower Northern Beaches:** Manly, Fairlight, Balgowlah, Seaforth, Clontarf, Mosman (adjacent)
-
-**Mid Northern Beaches:** Dee Why, Collaroy, Narrabeen, Warriewood, Mona Vale, Newport
-
-**Upper Northern Beaches:** Avalon, Bilgola, Palm Beach, Church Point, Bayview
-
-**Pittwater area:** Mona Vale, Ingleside, Terrey Hills, Duffys Forest
-
-### Northern Beaches Soil Conditions
-
-The Northern Beaches has predominantly sandy soil, one of the easiest soil types to excavate in Sydney. Sandy soil is:
-
-**Fast to excavate:** The 1.7T mini excavator can complete a standard residential pool in 1 day in Northern Beaches sandy soil.
-
-**Light to move:** Sandy soil is lighter than clay, so you move more per hour.
-
-**Unstable in deep trenches:** Sandy trench walls can collapse without shoring. For trenches over 1.2m deep in sandy soil, shoring is recommended.
-
-**Well-draining:** Sandy soil drains quickly, so drainage systems are less complex than in clay-heavy areas.
-
-### Northern Beaches Site Access
-
-Northern Beaches properties often have challenging access: steep driveways, narrow side passages, and established gardens. BuildHire's 0.8T (about 680mm) and 1T (about 750mm) mini excavators are ideal for tight Northern Beaches sites.
-
-### Popular Northern Beaches Applications
-
-BuildHire's Northern Beaches customers commonly hire excavators for:
-- Pool excavation (the Northern Beaches has one of the highest pool ownership rates in Sydney)
-- Retaining walls (sloping coastal blocks are common)
-- Landscaping (established gardens requiring careful machine selection)
-- Service trenching (NBN, plumbing, electrical)
-
-See the suburbs we cover on our [excavator hire Northern Beaches](/service-areas/northern-beaches/) page, or call 1300 157 882.`,
-    relatedQuestions: [
-      { q: "Does BuildHire deliver to Manly and the Northern Beaches?", a: "Yes. BuildHire delivers to Manly and all Northern Beaches locations. Delivery and collection are quoted for your site and hire dates." },
-      { q: "What excavator is best for sandy soil on the Northern Beaches?", a: "The 1.7T mini excavator is ideal for Northern Beaches sandy soil. It is fast, efficient and fits through most residential gates." },
-      { q: "Are Northern Beaches sites typically easy or difficult for excavator access?", a: "Northern Beaches properties often have steep driveways, narrow passages, and established gardens. BuildHire's 0.8T and 1T mini excavators are ideal for tight access sites." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-inner-west-sydney",
-    question: "Where can I hire an excavator in Sydney's Inner West?",
-    shortAnswer: "BuildHire delivers excavators to all Inner West locations: Leichhardt, Marrickville, Strathfield, Ashfield, Burwood, and surrounding suburbs. Delivery and collection are quoted for your site and hire dates.",
-    fullAnswer: `## Excavator Hire in Sydney's Inner West
-
-BuildHire delivers excavators to all Inner West Sydney locations, including Leichhardt, Marrickville, Strathfield, Ashfield, Burwood, Concord, Drummoyne, Balmain, Rozelle, Annandale, and all surrounding suburbs. Delivery and collection are quoted for your site and hire dates.
-
-### Inner West Coverage
-
-BuildHire's Inner West delivery coverage includes:
-
-**Leichhardt and surrounds:** Leichhardt, Annandale, Balmain, Rozelle, Lilyfield, Petersham, Stanmore
-
-**Marrickville and surrounds:** Marrickville, Dulwich Hill, Sydenham, Tempe, St Peters, Newtown, Erskineville
-
-**Strathfield and surrounds:** Strathfield, Burwood, Concord, Homebush, North Strathfield, Flemington
-
-**Ashfield and surrounds:** Ashfield, Croydon, Summer Hill, Haberfield, Five Dock, Drummoyne
-
-### Inner West Soil Conditions: The Rock Challenge
-
-The Inner West is one of the most challenging areas in Sydney for excavation due to the prevalence of Hawkesbury Sandstone, a hard, layered sandstone that lies close to the surface in many Inner West suburbs.
-
-**Rock depth varies:** In some Inner West properties, sandstone is encountered at 300 to 500mm depth. In others, it's deeper or absent. Inspect your site before hiring.
-
-**Rock breaking required:** When sandstone is encountered, a hydraulic rock breaker attachment is required. The 3.5T with a hydraulic breaker is the standard setup for Inner West rock excavation.
-
-**Slower and more expensive:** Rock excavation takes significantly longer than soil excavation. Budget for 2 to 3× the time compared to sandy or clay soil.
-
-Contact BuildHire about hydraulic breaker attachment availability for Inner West projects.
-
-### Inner West Site Access
-
-Inner West properties are often on narrow streets with limited parking and tight access. BuildHire's low-loader delivery requires a minimum 2.5m wide access path. For very tight Inner West streets, contact BuildHire before booking to discuss delivery logistics.
-
-### Popular Inner West Applications
-
-BuildHire's Inner West customers commonly hire excavators for:
-- Basement excavation (granny flats, extensions with basement)
-- Footing excavation (extensions, renovations)
-- Service trenching (plumbing, electrical)
-- Pool excavation (where rock conditions allow)
-- Retaining walls
-
-Book online at buildhire.com.au or call 1300 157 882 for Inner West excavator hire.`,
-    relatedQuestions: [
-      { q: "Is there sandstone rock in the Inner West of Sydney?", a: "Yes. Hawkesbury Sandstone is common in the Inner West. Rock depth varies by property. It can be encountered at 300 to 500mm in some areas. A hydraulic rock breaker attachment is required for rock excavation." },
-      { q: "Does BuildHire offer hydraulic rock breaker hire for Inner West projects?", a: "Contact BuildHire on 1300 157 882 about hydraulic rock breaker attachment availability for Inner West excavation projects." },
-      { q: "Does BuildHire deliver to Marrickville and Leichhardt?", a: "Yes. BuildHire delivers to Marrickville, Leichhardt, and all Inner West locations. Delivery and collection are quoted for your site and hire dates." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
     slug: "excavator-hire-booking-tips",
     question: "What do I need to know before booking an excavator hire in NSW?",
     shortAnswer: "Before booking, confirm your site access, check underground services (Dial Before You Dig), make sure whoever runs the machine can operate it safely, arrange spoil removal, and have a clear plan for your excavation.",
@@ -1668,53 +1563,6 @@ Call BuildHire on 1300 157 882 if you have any questions before your hire.`,
       { q: "How much notice does BuildHire need for equipment delivery?", a: "Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. For same-day delivery, call 1300 157 882 as early as possible. It depends on fleet availability." },
       { q: "What happens if my site access is too tight for BuildHire's delivery truck?", a: "Contact BuildHire before booking if you have access concerns. Alternative delivery arrangements may be possible for sites with difficult access." },
       { q: "Can I extend my hire period if the job takes longer than expected?", a: "Yes. Contact BuildHire as soon as possible if you need to extend your hire. Extensions are subject to fleet availability." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-wollongong",
-    question: "Where can I hire an excavator in Wollongong NSW?",
-    shortAnswer: "BuildHire delivers excavators to Wollongong and the Illawarra region, including Shellharbour, Kiama, and Nowra. Call 1300 157 882 for Wollongong delivery pricing.",
-    fullAnswer: `## Excavator Hire in Wollongong and the Illawarra
-
-BuildHire delivers excavators to Wollongong and the broader Illawarra region, including Shellharbour, Kiama, Nowra, Berry, and surrounding areas. Wollongong is one of NSW's fastest-growing regions, with significant residential development on the coastal strip and escarpment.
-
-### Wollongong and Illawarra Coverage
-
-BuildHire's Wollongong and Illawarra delivery coverage includes:
-
-**Wollongong City:** Wollongong CBD, Figtree, Unanderra, Fairy Meadow, Thirroul, Bulli, Corrimal
-
-**Shellharbour:** Shellharbour, Albion Park, Oak Flats, Warilla, Barrack Heights
-
-**Kiama:** Kiama, Gerringong, Berry, Jamberoo
-
-**Shoalhaven:** Nowra, Bomaderry, Ulladulla (call for availability)
-
-### Wollongong Soil and Terrain Conditions
-
-Wollongong's terrain is characterised by the steep Illawarra Escarpment to the west and the coastal plain to the east. This creates diverse soil and terrain conditions:
-
-**Coastal plain (Wollongong, Shellharbour):** Sandy and clay soils. Generally good excavation conditions.
-
-**Escarpment areas (Figtree, Unanderra, Farmborough Heights):** Steeper terrain, rocky conditions in places. The 3.5T with hydraulic rock breaker may be required for rocky sites.
-
-**Kiama and Berry:** Fertile agricultural soils, generally good excavation conditions.
-
-### Wollongong Construction Activity
-
-Wollongong is experiencing strong construction growth driven by:
-- Significant residential development (particularly in Shellharbour and Kiama)
-- Infrastructure investment (Illawarra Shoalhaven Regional Plan)
-- University of Wollongong campus expansion
-- Industrial development in Port Kembla
-
-### Wollongong Delivery Pricing
-
-Delivery to Wollongong and the Illawarra is priced based on distance from BuildHire's Sydney depot. Call 1300 157 882 for a Wollongong delivery quote, or enter your Wollongong postcode at buildhire.com.au.`,
-    relatedQuestions: [
-      { q: "Does BuildHire deliver excavators to Shellharbour and Kiama?", a: "Yes. BuildHire delivers to Shellharbour, Kiama, and the broader Illawarra region. Call 1300 157 882 for delivery pricing." },
-      { q: "Can BuildHire deliver to Nowra and the Shoalhaven?", a: "BuildHire delivers to Nowra and the Shoalhaven. Call 1300 157 882 to confirm availability and delivery pricing for your specific location." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
@@ -1829,42 +1677,6 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
 
   // === WAVE 3 EXPANSION: Location-specific, equipment-specific, persona, comparison ===
 
-  {
-    slug: "excavator-hire-parramatta",
-    question: "Where can I hire an excavator in Parramatta?",
-    category: "Location",
-    shortAnswer: "BuildHire delivers excavators directly to Parramatta and all Western Sydney suburbs, no depot pickup needed. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery.",
-    fullAnswer: `## Excavator Hire in Parramatta\n\nParramatta is one of BuildHire's busiest delivery zones. We service all of Western Sydney including Parramatta, Westmead, Granville, Harris Park, Merrylands, and Woodville.\n\n### Available Equipment\n\n- **0.8T Mini Excavator:** tight residential blocks, garden work, footings\n- **1.7T Mini Excavator:** most popular for Parramatta residential projects\n- **3.5T Excavator:** commercial and civil work in Parramatta CBD surrounds\n- **5.5T and 14.5T Excavators:** larger projects\n\n### Delivery to Parramatta\n\nDelivery and collection are quoted for your site and hire dates. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery. Call 1300 157 882 or book online at buildhire.com.au.\n\nSee our [excavator hire Parramatta](/service-areas/parramatta/) page for local delivery details.`,
-    relatedQuestions: [
-      { q: "How much does excavator hire cost in Parramatta?", a: "From $205/day for a 1.7T mini excavator, plus delivery and collection quoted for your site." },
-      { q: "Does BuildHire deliver to Parramatta on weekends?", a: "Yes, weekend delivery is available. Book before 12pm Friday for Saturday delivery." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-penrith",
-    question: "Can I hire an excavator in Penrith?",
-    category: "Location",
-    shortAnswer: "Yes. BuildHire delivers excavators to Penrith and all Blue Mountains foothills suburbs including St Marys, Kingswood, Emu Plains, and Glenmore Park.",
-    fullAnswer: `## Excavator Hire in Penrith\n\nPenrith is a key BuildHire delivery zone. We regularly service residential and civil projects across Penrith, St Marys, Kingswood, Emu Plains, Glenmore Park, Jordan Springs, and Werrington.\n\n### Equipment Available\n\n- **0.8T Mini Excavator:** $200/day, ideal for small residential jobs\n- **1.7T Mini Excavator:** $205/day, most popular for Penrith blocks\n- **3.5T Excavator:** $340/day, commercial and civil projects\n\n### Delivery\n\nDelivery and collection are quoted for your site and hire dates. Book online at buildhire.com.au or call 1300 157 882.`,
-    relatedQuestions: [
-      { q: "Does BuildHire deliver to Penrith?", a: "Yes, Penrith is a standard delivery zone. Delivery and collection are quoted for your site and hire dates." },
-      { q: "What size excavator do I need for a Penrith residential block?", a: "A 1.7T mini excavator suits most Penrith residential jobs: footings, pools, drainage, landscaping." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
-  {
-    slug: "excavator-hire-illawarra",
-    question: "Can I hire an excavator in the Illawarra region?",
-    category: "Location",
-    shortAnswer: "Yes. BuildHire delivers to the Illawarra including Wollongong, Shellharbour, Kiama, Nowra, and the South Coast. Call 1300 157 882 for delivery pricing.",
-    fullAnswer: `## Excavator Hire in the Illawarra\n\nBuildHire services the Illawarra and South Coast for excavator hire. We deliver to Wollongong, Shellharbour, Kiama, Berry, Nowra, and surrounding areas.\n\n### Equipment Available\n\n- **0.8T Mini Excavator:** residential, landscaping, tight access\n- **1.7T Mini Excavator:** most popular for Illawarra residential projects\n- **3.5T Excavator:** civil and commercial projects\n\n### Delivery\n\nCall 1300 157 882 for Illawarra delivery pricing. Delivery and collection are quoted for your site and hire dates.`,
-    relatedQuestions: [
-      { q: "Does BuildHire deliver to Shellharbour?", a: "Yes, Shellharbour is within our Illawarra delivery zone. Call 1300 157 882 for pricing." },
-      { q: "Can I get same-day excavator hire in Wollongong?", a: "Same-day delivery to Wollongong is available subject to fleet availability. Call 1300 157 882 as early as possible." }
-    ],
-    schema: { type: "FAQPage", speakable: true }
-  },
   {
     slug: "excavator-hire-for-civil-works",
     question: "Can I hire an excavator for civil works in NSW?",
