@@ -16,7 +16,7 @@ export const industries: Industry[] = [
     longDescription: "Pool builders across Sydney rely on BuildHire for fast, reliable equipment hire. Whether you're excavating a concrete pool, fibreglass shell, or plunge pool, our fleet of mini excavators and tracked mini dumpers are purpose-built for residential pool work: tight access and low ground pressure.",
     equipmentRecommendations: ["1-7t-mini-excavator", "3-5t-excavator", "mini-dumper-700kg", "0-8t-mini-excavator"],
     faqs: [
-      { q: "What size excavator do pool builders typically use?", a: "Most residential pool excavations use a 1.7T or 3.5T excavator depending on pool size and access. A 1.7T fits through standard residential gates and is ideal for pools up to 8m. Larger pools or commercial projects typically require a 3.5T." },
+      { q: "What size excavator do pool builders typically use?", a: "Most residential pool excavations use a 1.7T or 3.5T excavator depending on pool size and access. A 1.7T fits gates wider than about 950mm and is ideal for pools up to 8m. Larger pools or commercial projects typically require a 3.5T." },
       { q: "Do I need a licence to operate an excavator for pool work?", a: "No. No licence is needed to operate an excavator in NSW, whatever its size. You must be able to run it safely, and on a construction site you need a White Card." },
       { q: "Can BuildHire deliver to pool construction sites across Sydney?", a: "Yes. BuildHire delivers to all major Sydney suburbs. Delivery is quoted for your site." }
     ]
