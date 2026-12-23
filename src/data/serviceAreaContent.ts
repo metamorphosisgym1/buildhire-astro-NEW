@@ -44,9 +44,9 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     coordinates: { lat: -33.8688, lng: 151.2093 },
     title: "Excavator Hire Sydney CBD & City Suburbs | BuildHire",
     local: {
-      heading: "Working Hours and Unloading in the City",
+      heading: "Street Work Hours and Unloading in the City",
       paragraphs: [
-        "The City of Sydney's standard working hours in the city centre are 7am to 7pm Monday to Friday and 7am to 5pm Saturday. In Pyrmont they are 7.30am to 5pm on weekdays and 7am to 3.30pm on Saturday. In the other City suburbs they are 7.30am to 5.30pm on weekdays and 7.30am to 3.30pm on Saturday. No work is allowed on Sundays or public holidays. Your development consent can set different hours, so check it first.",
+        "For work on its streets, the City of Sydney's standard hours in the city centre are 7am to 7pm Monday to Friday and 7am to 5pm Saturday. In Pyrmont they are 7.30am to 5pm on weekdays and 7am to 3.30pm on Saturday. In the other City suburbs they are 7.30am to 5.30pm on weekdays and 7.30am to 3.30pm on Saturday. There is no work on Sundays or public holidays without the City's written approval. On a private site, your development consent sets the hours, so check it first.",
         "Tell us where the truck can stop when you book. If the only spot is the street, ask the council whether you need approval to unload there.",
       ]
     },
