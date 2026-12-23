@@ -74,10 +74,10 @@ function deliveryCopyGuard() {
           if (unixPath.endsWith('/hire-now/index.html') || unixPath.includes('/book/')) continue;
           // The /service-areas/ hub and Sydney suburb pages keep "next-day delivery": Murphy 30 Nov 2026, the guarantee is true and is not softened.
           // Wollongong keeps it too: Will confirmed 6 Dec 2026 (portal 405c4ccf), shipped 21 Dec 2026 (Q-2026-12-18-6).
-          // The 0.8T, 1T, 1.7T, 3.5T and 5.5T equipment pages keep it too (CL-2026-12-15-4; 0.8T and 1T confirmed by Will 6 Dec 2026, portal 405c4ccf).
+          // The 0.8T, 1T, 1.7T, 3.5T and 5.5T equipment pages keep it too (CL-2026-12-15-4; 0.8T and 1T confirmed by Will 6 Dec 2026, portal 405c4ccf; 14.5T confirmed by Murphy 20 Dec 2026).
           // The mini excavator hub lists only the 0.8T, 1.7T and 3.5T, so it keeps it as well (Q-2026-12-18-7, 21 Dec 2026).
           const keepNextDay = /\/service-areas\/([^/]+\/)?index\.html$/.test(unixPath)
-            || /\/equipment\/(08t-mini|1t-mini|17t-mini|35t|55t|mini)-excavator-hire-sydney\/index\.html$/.test(unixPath)
+            || /\/equipment\/(08t-mini|1t-mini|17t-mini|35t|55t|145t|mini)-excavator-hire-sydney\/index\.html$/.test(unixPath)
             // Home, blog, FAQ and answer pages keep it from 24 Dec 2026: every line there now matches Will's cover (PL-011).
             || /\/(blog|faq|answers)\/([^/]+\/)?index\.html$/.test(unixPath)
             || unixPath === join(fileURLToPath(dir), 'index.html').replace(/\\/g, '/');
