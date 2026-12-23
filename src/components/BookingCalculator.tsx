@@ -495,7 +495,7 @@ export default function BookingCalculator() {
               )}
 
               <p className="text-xs text-muted-foreground mb-6">
-                Delivery & Collection: Price on request — our team will confirm pricing when we get in touch.
+                Delivery & Collection: Price on request. Our team will confirm pricing when we get in touch.
               </p>
 
               <div className="flex gap-4">
