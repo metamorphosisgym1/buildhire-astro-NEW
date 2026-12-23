@@ -51,7 +51,7 @@ const equipmentCatalog: Equipment[] = [
     shortName: "1T Mini Excavator",
     category: "Excavators",
     description: "Versatile 1-tonne mini excavator offering excellent digging power in confined spaces. Zero tail swing design.",
-    longDescription: "The Kubota U10-5 combines compact dimensions with impressive digging capability. Its zero tail swing design means the rear of the machine stays within the track width, making it perfect for working in tight spaces.",
+    longDescription: "The Kubota U10-5 combines compact dimensions with impressive digging capability. Its zero tail swing design means the rear of the machine stays within the track width with the tracks out, making it perfect for working in tight spaces.",
     price: "$200/day",
     priceNum: "200",
     weeklyPrice: "$1,000/week",

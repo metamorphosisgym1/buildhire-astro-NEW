@@ -28,6 +28,6 @@ const { h1, machine, review, image } = Astro.props;
       </div>
       <div class="mt-6"><GoogleTextReviewCard {...review} /></div>
     </div>
-    {image && <img src={image.src} alt={image.alt} width={image.w} height={image.h} loading="lazy" class="lg:col-start-1 lg:row-start-2 w-full h-48 sm:h-72 lg:h-auto object-cover rounded-xl" />}
+    {image && <img src={image.src} alt={image.alt} width={image.w} height={image.h} class="lg:col-start-1 lg:row-start-2 w-full h-48 sm:h-72 lg:h-auto object-cover rounded-xl" />}
   </div>
 </section>
