@@ -5,6 +5,7 @@ import Footer from '../../../../components/Footer';
 import StickyBottomBar from '../../../../components/StickyBottomBar';
 import { hirePageEquipment } from '../../../../data/equipment';
 import { locations } from '../../../../data/locations';
+import { hirePath } from '../../../../data/foldedHirePages';
 import { useCases } from '../../../../data/use-cases';
 
 export async function getStaticPaths() {
@@ -30,7 +31,7 @@ const { item, location, useCase } = Astro.props;
 const title = `${useCase.name} with ${item.shortName} in ${location.name} | BuildHire`;
 const description = `Hire a ${item.shortName.toLowerCase()} for ${useCase.name.toLowerCase()} in ${location.name}. BuildHire offers late-model equipment perfect for ${useCase.description.toLowerCase()} with delivery across ${location.region}.`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/${useCase.slug}/`;
-const parentPath = `/hire/${item.slug}/${location.slug}/`;
+const parentPath = hirePath(item.slug, location.slug);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",

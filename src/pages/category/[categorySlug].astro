@@ -3,7 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
-import { equipment } from '../../data/equipment';
+import { equipment, sydneyHirePath } from '../../data/equipment';
+import { hirePath } from '../../data/foldedHirePages';
 import { locations } from '../../data/locations';
 import { useCases } from '../../data/use-cases';
 
@@ -69,7 +70,7 @@ const itemListSchema = {
     "@type": "ListItem",
     "position": i + 1,
     "name": item.name,
-    "url": `https://buildhire.com.au/hire/${item.slug}/sydney/`
+    "url": `https://buildhire.com.au${sydneyHirePath(item.slug)}`
   }))
 };
 ---
@@ -121,7 +122,7 @@ const itemListSchema = {
         </h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
           {categoryEquipment.map(item => (
-            <a href={`/hire/${item.slug}/sydney/`} class="bg-[var(--color-bg)] rounded-xl p-6 hover:shadow-md transition group">
+            <a href={sydneyHirePath(item.slug)} class="bg-[var(--color-bg)] rounded-xl p-6 hover:shadow-md transition group">
               <div class="text-sm text-[var(--color-text-muted)] mb-1">{item.category}</div>
               <h3 class="font-bold text-[var(--color-text)] mb-2 group-hover:text-[var(--color-primary)] transition">{item.shortName}</h3>
               <div class="text-[var(--color-primary)] font-semibold mb-3">{item.price}</div>
@@ -160,7 +161,7 @@ const itemListSchema = {
         </h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
           {topLocations.map(loc => (
-            <a href={`/hire/${categoryEquipment[0]?.slug}/${loc.slug}/`} class="bg-[var(--color-bg)] rounded-xl px-5 py-4 hover:shadow-md transition group flex justify-between items-center">
+            <a href={hirePath(categoryEquipment[0]?.slug, loc.slug)} class="bg-[var(--color-bg)] rounded-xl px-5 py-4 hover:shadow-md transition group flex justify-between items-center">
               <span class="font-medium text-[var(--color-text)] group-hover:text-[var(--color-primary)] transition">{cat.name} Hire {loc.name}</span>
               <span class="text-[var(--color-primary)] ml-2">→</span>
             </a>

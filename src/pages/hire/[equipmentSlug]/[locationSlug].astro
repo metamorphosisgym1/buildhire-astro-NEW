@@ -5,10 +5,11 @@ import Footer from '../../../components/Footer';
 import StickyBottomBar from '../../../components/StickyBottomBar';
 import { equipment, hirePageEquipment } from '../../../data/equipment';
 import { locations } from '../../../data/locations';
+import { hirePath, isFolded } from '../../../data/foldedHirePages';
 
 export async function getStaticPaths() {
   return hirePageEquipment.flatMap(item =>
-    locations.map(location => ({
+    locations.filter(location => !isFolded(item.slug, location.slug)).map(location => ({
       params: { equipmentSlug: item.slug, locationSlug: location.slug },
       props: { item, location }
     }))
@@ -33,7 +34,7 @@ const relatedEquipment = equipment
   .filter((candidate) => candidate.category === item.category && candidate.slug !== item.slug)
   .slice(0, 3);
 const nearbyLocations = locations
-  .filter((candidate) => candidate.region === location.region && candidate.slug !== location.slug)
+  .filter((candidate) => candidate.region === location.region && candidate.slug !== location.slug && !isFolded(item.slug, candidate.slug))
   .slice(0, 5);
 
 const serviceSchema = {
@@ -240,7 +241,7 @@ const faqSchema = {
           <ul class="space-y-3">
             {relatedEquipment.map((candidate) => (
               <li>
-                <a href={`/hire/${candidate.slug}/${location.slug}/`} class="group flex items-center justify-between gap-4 text-[var(--color-text)] hover:text-[var(--color-primary)] transition">
+                <a href={hirePath(candidate.slug, location.slug)} class="group flex items-center justify-between gap-4 text-[var(--color-text)] hover:text-[var(--color-primary)] transition">
                   <span>{candidate.shortName} Hire in {location.name}</span>
                   <span class="text-[var(--color-primary)] group-hover:translate-x-1 transition-transform">→</span>
                 </a>
