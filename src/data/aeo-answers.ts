@@ -402,7 +402,7 @@ If the trench crosses a concrete path or driveway, cut the concrete with a saw f
 
 ### Trenching in Different Soil Types
 
-**Sandy soil (Eastern Suburbs, Northern Beaches):** Easy to trench. The 1T is fast and efficient. Trench walls may need shoring for deep trenches (over 1.5m) as sandy soil can collapse.
+**Sandy soil (Eastern Suburbs, Northern Beaches):** Easy to trench. The 1T is fast and efficient. A trench deeper than 1.5m needs protection from collapse, and sandy soil can collapse at less than that.
 
 **Clay soil (Western Sydney, Hills District):** Harder to cut but stable trench walls. The 1.7T is more efficient in heavy clay. Clay trenches are less likely to collapse but harder to dig.
 
@@ -1118,10 +1118,10 @@ Call BuildHire on 1300 157 882 if you have any questions before your hire.`,
   {
     slug: "nsw-whs-excavation-compliance",
     question: "What are the NSW Work Health and Safety requirements for excavation?",
-    shortAnswer: "NSW WHS regulations require Dial Before You Dig before any excavation, trench shoring for excavations over 1.5m deep, a Safe Work Method Statement (SWMS) for high-risk work, and a White Card for anyone doing construction work.",
+    shortAnswer: "NSW WHS regulations require Dial Before You Dig before any excavation, protection from collapse for trenches deeper than 1.5m, a Safe Work Method Statement (SWMS) for high-risk work, and a White Card for anyone doing construction work.",
     fullAnswer: `## NSW Work Health and Safety Requirements for Excavation
 
-Excavation is classified as high-risk construction work under the NSW Work Health and Safety Regulation 2017. Understanding your WHS obligations before hiring and operating an excavator is essential.
+Excavation is classified as high-risk construction work under the NSW Work Health and Safety Regulation 2025. Understanding your WHS obligations before hiring and operating an excavator is essential.
 
 ### Key NSW WHS Requirements for Excavation
 
@@ -1174,7 +1174,7 @@ No licence does not mean no risk. A new operator can hit a pipe, tip the machine
 - White Card and licence information: safework.nsw.gov.au/licences-and-registrations`,
     relatedQuestions: [
       { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate an excavator in NSW, including BuildHire's 0.8T, 1T, and 1.7T mini excavators. You must be able to run it safely, and on a construction site you need a White Card." },
-      { q: "When is trench shoring required in NSW?", a: "Trench shoring is required for excavations deeper than 1.5 metres under NSW WHS regulations. For sandy soil, shoring is recommended for trenches over 1.2m deep." },
+      { q: "When is trench shoring required in NSW?", a: "SafeWork NSW says a trench deeper than 1.5 metres needs protection from collapse. That can be shoring, benching, battering, or a geotechnical engineer's written advice that the sides are safe. For sandy soil, shoring is recommended for trenches over 1.2m deep." },
       { q: "What is a Safe Work Method Statement (SWMS) and when do I need one?", a: "A SWMS is a document that identifies hazards, assesses risks, and specifies control measures for high-risk construction work. It is required for excavations deeper than 1.5m in NSW." }
     ],
     schema: { type: "FAQPage", speakable: true }
