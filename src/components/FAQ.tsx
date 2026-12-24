@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "What is included in the hire price?",
-    a: "Our dry-hire rates cover the listed equipment and standard inclusions shown in the quote. Delivery and collection are quoted for the site and hire dates. Fuel, insurance and operator costs are not included unless confirmed in writing.",
+    a: "Our dry hire rates include the machine, a mud bucket, a GP bucket and a ripper. Delivery and collection are quoted for your site. Fuel, insurance and operator costs are not included.",
   },
   {
     q: "How do I book excavator hire in Sydney?",

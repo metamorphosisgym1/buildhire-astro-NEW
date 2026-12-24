@@ -4,19 +4,23 @@ export interface FAQ {
   answer: string;
   category: string;
   relatedEquipment?: string[];
+  /** Answered in full on /faq/ and has no page of its own. */
+  onHub?: boolean;
+  /** Extra sections under the answer. */
+  more?: { heading: string; paragraphs?: string[]; bullets?: string[] }[];
 }
 
 export const faqs: FAQ[] = [
   // Licensing & Legal
   {
-    slug: "is-gst-included-in-buildhire-prices",
+    slug: "is-gst-included-in-buildhire-prices", onHub: true,
     question: "Is GST included in BuildHire's hire prices?",
     answer: "Yes, all prices displayed on the BuildHire website and quoted over the phone are inclusive of GST.",
     category: "Pricing & Booking"
   },
   // Delivery & Logistics
   {
-    slug: "does-buildhire-offer-next-day-delivery",
+    slug: "does-buildhire-offer-next-day-delivery", onHub: true,
     question: "Does BuildHire offer next-day delivery?",
     answer: "Yes. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. The 0.8T to 5.5T are also guaranteed next day to Wollongong and the Blue Mountains. For anywhere else in NSW, call 1300 157 882 to confirm timing.",
     category: "Delivery & Logistics"
@@ -71,13 +75,6 @@ export const faqs: FAQ[] = [
     category: "Landscaping",
     relatedEquipment: ["1t-mini-excavator", "1-7t-mini-excavator", "mini-dumper-700kg"]
   },
-  {
-    slug: "can-an-excavator-build-a-retaining-wall",
-    question: "Can an excavator help build a retaining wall?",
-    answer: "Yes, an excavator is essential for retaining wall construction. It is used to cut the batter, excavate the footing trench, place large blocks or sleepers, and backfill behind the wall. A 1.7T mini excavator is suitable for most residential retaining walls up to 1.5m high.",
-    category: "Landscaping",
-    relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"]
-  },
   // Trenching
   {
     slug: "what-size-excavator-do-i-need-for-trenching",
@@ -85,18 +82,6 @@ export const faqs: FAQ[] = [
     answer: "For standard plumbing and electrical trenches (300 to 600mm wide, up to 1.5m deep), a 1T or 1.7T mini excavator is ideal. For deeper utility trenches (1.5m to 3m), a 3.5T or 5.5T excavator provides the reach and power required. The right machine depends on trench depth, width, and soil conditions.",
     category: "Trenching",
     relatedEquipment: ["1t-mini-excavator", "1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
-  },
-  {
-    slug: "is-it-safe-to-operate-an-excavator-without-experience",
-    question: "Is it safe to operate an excavator without experience?",
-    answer: "Operating an excavator without prior experience carries significant safety risks. While no licence is needed to operate an excavator in NSW, BuildHire strongly recommends that operators have prior experience or undertake a brief familiarisation session before operating. Improper operation can result in serious injury, property damage, or underground service strikes.",
-    category: "Safety"
-  },
-  {
-    slug: "how-do-i-avoid-hitting-underground-services",
-    question: "How do I avoid hitting underground services when digging?",
-    answer: "Before any excavation, you must dial 1100 (Dial Before You Dig) to request a free service location report. This identifies the location of underground gas, water, electrical, and telecommunications services. Always hand-dig within 300mm of any identified service. BuildHire strongly recommends completing this step before any excavation work.",
-    category: "Safety"
   },
   {
     slug: "what-is-dial-before-you-dig",
@@ -125,18 +110,16 @@ export const faqs: FAQ[] = [
   },
   // Site Clearing & Demolition
   {
-    slug: "what-equipment-do-i-need-to-clear-a-block",
-    question: "What equipment do I need to clear a residential block?",
-    answer: "For clearing a standard residential block, a 3.5T or 5.5T excavator handles vegetation removal, stump extraction, and topsoil stripping. Book skip bins or a waste removal service for the cleared material. For smaller blocks or tighter access, a 1.7T mini excavator is a cost-effective choice.",
-    category: "Site Clearing",
-    relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
-  },
-  {
     slug: "can-an-excavator-remove-tree-stumps",
     question: "Can an excavator remove tree stumps?",
     answer: "Yes, an excavator is one of the most effective tools for removing tree stumps. The machine digs around the stump to expose the root ball, then levers it out of the ground. A 1.7T or 3.5T excavator is suitable for most residential stumps. Very large stumps may require a 5.5T machine or a combination of excavator and rock breaker.",
     category: "Site Clearing",
-    relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"]
+    relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator", "5-5t-excavator"],
+    more: [
+      { heading: "What Size Excavator Do I Need for a Stump?", bullets: ["Under 200mm across: the 1T with a standard bucket.", "200 to 400mm across: the 1.7T.", "Over 400mm across, above all a hardwood such as ironbark or spotted gum: the 3.5T."] },
+      { heading: "How to Take a Stump Out", paragraphs: ["Dig around the stump until you can see the side roots. Cut them with the bucket teeth or the ripper on every side. Then get the bucket under the stump and lever it up, working from more than one side if it is big. Fill the hole and compact it.", "Every BuildHire excavator comes with a ripper as well as a mud bucket and a GP bucket. The ripper breaks roots the bucket cannot cut."] },
+      { heading: "Check Before You Start", paragraphs: ["Call 1100 for the underground service plans, because roots often grow along pipes and cables. Some trees are protected, so ask your council before you take a tree out.", "If you want to keep the plants around the stump, a stump grinder disturbs less ground than digging."] }
+    ]
   },
   // Mini Dumper
   // General
@@ -147,13 +130,13 @@ export const faqs: FAQ[] = [
     category: "General"
   },
   {
-    slug: "what-happens-if-equipment-breaks-down-on-site",
+    slug: "what-happens-if-equipment-breaks-down-on-site", onHub: true,
     question: "What happens if equipment breaks down on site?",
     answer: "If a machine breaks down on site, call 1300 157 882 straight away. We answer 5am to 8pm, 7 days, and have diesel mechanics on call. We will arrange a replacement machine or technician as quickly as possible. You will not be charged for downtime caused by a mechanical fault.",
     category: "General"
   },
   {
-    slug: "does-buildhire-hire-to-owner-builders",
+    slug: "does-buildhire-hire-to-owner-builders", onHub: true,
     question: "Does BuildHire hire to owner-builders?",
     answer: "Yes, BuildHire regularly hires to owner-builders across Sydney. You do not need to be a licensed contractor to hire from us. Owner-builders are responsible for ensuring they comply with all relevant safety and licensing requirements for their specific project.",
     category: "General"
@@ -165,7 +148,7 @@ export const faqs: FAQ[] = [
     category: "General"
   },
   {
-    slug: "does-buildhire-operate-on-weekends",
+    slug: "does-buildhire-operate-on-weekends", onHub: true,
     question: "Does BuildHire operate on weekends?",
     answer: "Yes, BuildHire delivers and collects equipment on weekends. For Saturday delivery, book before 12pm Friday. For Sunday delivery, book before 12pm Saturday. Book online or call 1300 157 882.",
     category: "General"
@@ -180,30 +163,27 @@ export const faqs: FAQ[] = [
 
   // Landscaping
   { slug: "what-equipment-do-i-need-for-a-retaining-wall", question: "What equipment do I need to build a retaining wall?", answer: "For retaining wall construction, you typically need a mini excavator to cut the batter and prepare the footing trench, and a mini dumper to move aggregate and backfill material. A 1.7T mini excavator and 700kg mini dumper is the most common combination for residential retaining walls.", category: "Landscaping", relatedEquipment: ["1-7t-mini-excavator", "mini-dumper-700kg"] },
-  { slug: "can-a-mini-excavator-level-a-backyard", question: "Can a mini excavator level a backyard?", answer: "Yes, a mini excavator is ideal for levelling a backyard. The machine can cut high spots, move soil to low areas, and create a level surface for turf, paving, or a deck. A 1.7T excavator with a grading bucket is the most efficient choice for residential backyard levelling.", category: "Landscaping", relatedEquipment: ["1-7t-mini-excavator", "1t-mini-excavator"] },
-  { slug: "what-equipment-do-i-need-for-a-garden-renovation", question: "What equipment do I need for a large garden renovation?", answer: "For a large garden renovation, a 0.8T or 1T mini excavator handles soil removal, garden bed preparation, and stump removal. A 700kg mini dumper moves material efficiently across the site. For removing spoil from the property, book skip bins or a soil removal service.", category: "Landscaping", relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "mini-dumper-700kg"] },
   { slug: "can-a-mini-excavator-remove-a-concrete-slab", question: "Can a mini excavator remove a concrete slab?", answer: "Yes, a mini excavator with a rock breaker attachment can break up and remove concrete slabs. BuildHire's excavators can be fitted with a hydraulic rock breaker for concrete and rock breaking. A 1.7T or 3.5T excavator with a rock breaker is the most efficient combination for residential slab removal.", category: "Landscaping", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
 
   // Equipment Selection
-  { slug: "what-is-the-difference-between-0-8t-and-1-7t-excavator", question: "What is the difference between a 0.8T and 1.7T mini excavator?", answer: "The 0.8T mini excavator pulls in to about 680mm, ideal for very tight access (gates under 900mm), and suited to light landscaping, plumbing trenches, and small pool excavations. The 1.7T pulls in to about 950mm, is more powerful, and faster for larger jobs. The 1.7T is the most popular choice for residential pool and landscaping work.", category: "Equipment Selection", relatedEquipment: ["0-8t-mini-excavator", "1-7t-mini-excavator"] },
-  { slug: "when-should-i-hire-a-3-5t-vs-1-7t-excavator", question: "When should I hire a 3.5T instead of a 1.7T excavator?", answer: "Choose a 3.5T excavator when you need more digging depth (up to about 3.25m), more bucket capacity for faster earthmoving, or harder ground conditions. The 3.5T is ideal for larger pool excavations, footing excavation, civil trenching, and site clearing. If access is tight, the 1.7T is the better choice.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator", "1-7t-mini-excavator"] },
   { slug: "what-is-the-digging-depth-of-a-mini-excavator", question: "What is the maximum digging depth of a mini excavator?", answer: "BuildHire's mini excavators have the following maximum digging depths: 1.46m for the 0.8T, 1.8m for the 1T and 2.21m for the 1.7T. For deeper excavations, the 3.5T (3.25m) or 5.5T (3.9m) excavator is required. Pool excavations typically require 1.5 to 2.0m of depth, which is within the 1.7T's range.", category: "Equipment Selection" },
 
   // Delivery & Logistics
-  { slug: "how-does-buildhire-deliver-equipment", question: "How does BuildHire deliver equipment?", answer: "BuildHire delivers all equipment on a tilt-tray or low-loader truck. The driver will unload the machine at the front of your property or as close to the work area as safely possible. You are responsible for moving the machine to the work area. Delivery is available across Greater Sydney. Outside Sydney metro? Contact us to confirm delivery for your site.", category: "Delivery & Logistics" },
+  { slug: "how-does-buildhire-deliver-equipment", onHub: true, question: "How does BuildHire deliver equipment?", answer: "BuildHire delivers all equipment on a tilt-tray or low-loader truck. The driver unloads the machine at the front of your property, or as close to the work area as is safe, and shows you the controls. You move it to the work area. At the end of the hire, leave it near the road or driveway and we load it. We deliver across Greater Sydney, Wollongong and the Blue Mountains, and quote delivery and collection for your site. For anywhere else in NSW, call 1300 157 882.", category: "Delivery & Logistics" },
   { slug: "can-buildhire-deliver-to-a-construction-site", question: "Can BuildHire deliver to a construction site?", answer: "Yes, BuildHire regularly delivers to active construction sites. Please ensure there is a clear, safe area for the delivery truck to unload. If the site has restricted access or specific delivery requirements, contact us when booking to discuss logistics.", category: "Delivery & Logistics" },
   { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "Yes, by arrangement. Excavators and the mini dumper can be collected from our Arncliffe yard, and a plant trailer for the 1.7T is $50/day incl GST. Most customers have the machine delivered. Call 1300 157 882 to arrange a pick-up time.", category: "Delivery & Logistics" },
-  { slug: "what-do-i-need-to-prepare-for-equipment-delivery", question: "What do I need to prepare for equipment delivery?", answer: "Ensure there is a clear, level area for the delivery truck to park and unload. The driveway or street access should accommodate a large tilt-tray truck. Remove any obstacles from the delivery path. Have a valid ID ready for the driver. Ensure someone is on site at the time of delivery to receive the machine and sign the hire agreement.", category: "Delivery & Logistics" },
+  { slug: "what-do-i-need-to-prepare-for-equipment-delivery", onHub: true, question: "What do I need to prepare for equipment delivery?", answer: "Ensure there is a clear, level area for the delivery truck to park and unload. The truck needs an access path at least 2.5m wide with 4m of clear height. Call us before you book if the driveway is narrow or steep, or has trees, power lines or an awning over it. Remove any obstacles from the delivery path. Have a valid ID ready for the driver. Ensure someone is on site at the time of delivery to receive the machine and sign the hire agreement.", category: "Delivery & Logistics" },
 
   // Plumbing & Trenching
-  { slug: "what-size-excavator-for-plumbing-trenches", question: "What size excavator is best for plumbing trenches?", answer: "For standard residential plumbing trenches (300 to 600mm wide, up to about 1.4m deep), the 0.8T or 1T mini excavator is ideal. For deeper trenches or larger diameter pipes, the 1.7T provides more digging depth (2.21m) and power. The compact size of mini excavators minimises disturbance to surrounding areas.", category: "Trenching", relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"] },
-  { slug: "can-a-mini-excavator-dig-a-stormwater-trench", question: "Can a mini excavator dig a stormwater trench?", answer: "Yes, mini excavators are ideal for stormwater trench excavation. The 1T or 1.7T mini excavator can dig precise trenches for stormwater pipes, drainage channels, and soak pits. The narrow bucket width minimises disturbance to surrounding areas and reduces backfill requirements.", category: "Trenching", relatedEquipment: ["1t-mini-excavator", "1-7t-mini-excavator"] },
+  { slug: "what-size-excavator-for-plumbing-trenches", question: "What size excavator is best for plumbing trenches?", answer: "For standard residential plumbing trenches (300 to 600mm wide, up to about 1.4m deep), the 0.8T or 1T mini excavator is ideal. For deeper trenches or larger diameter pipes, the 1.7T provides more digging depth (2.21m) and power. The compact size of mini excavators minimises disturbance to surrounding areas.", category: "Trenching", relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"], more: [
+    { heading: "Which Machine for Which Pipe Job?", bullets: ["Sewer repair or replacement: the 1.7T. It digs to about 2.21m.", "Water main connection: the 1T or 1.7T.", "Stormwater drain replacement: the 1.7T, for the wider trench.", "Small digs beside the house, or a side gate under about 750mm: the 0.8T. Its tracks pull in to about 680mm.", "Deeper than about 2.21m: the 3.5T, which digs to about 3.25m."] },
+    { heading: "Before You Dig", paragraphs: ["Call 1100 first and get the plans for the site. Sewer and water pipes often share the ground with power, gas and phone lines.", "SafeWork NSW says a trench deeper than 1.5m needs protection from collapse, such as shoring, benching or battering the sides. The work also needs a written safety plan, called a Safe Work Method Statement."] }
+  ] },
   { slug: "how-deep-can-a-mini-excavator-dig-a-trench", question: "How deep can a mini excavator dig a trench?", answer: "BuildHire's mini excavators have the following maximum digging depths: 1.46m for the 0.8T, 1.8m for the 1T and 2.21m for the 1.7T. For most residential plumbing and drainage trenches (up to about 1.4m deep), any of our mini excavators are suitable. Always ensure trench walls are shored or battered to prevent collapse.", category: "Trenching", relatedEquipment: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"] },
   { slug: "what-is-the-best-bucket-width-for-a-plumbing-trench", question: "What bucket width should I use for a plumbing trench?", answer: "For standard residential plumbing (100 to 150mm pipe), a 300mm bucket is ideal, creating a clean trench with minimal spoil. For larger pipes (200 to 300mm), a 400 to 450mm bucket is more appropriate. BuildHire's mini excavators come with a standard 300mm bucket. Contact us if you require a different bucket width.", category: "Trenching" },
 
   // Civil Construction
   { slug: "what-excavator-for-civil-construction", question: "What size excavator is best for civil construction?", answer: "For civil construction, the 3.5T or 5.5T excavator is most commonly used. The 3.5T is ideal for drainage, road works, and service installation. The 5.5T provides more power and reach for larger civil projects. Both machines are available for daily and weekly hire.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator", "5-5t-excavator"] },
-  { slug: "can-buildhire-supply-equipment-for-road-works", question: "Can BuildHire supply equipment for road works?", answer: "Yes, BuildHire supplies excavators for road works projects across Sydney. Our 3.5T and 5.5T excavators are suited to kerb and gutter excavation, stormwater drainage, and road base preparation. Contact us to discuss your project requirements and pricing.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator", "5-5t-excavator"] },
 
   // Driveway & Concrete
   { slug: "what-equipment-do-i-need-to-prepare-a-driveway", question: "What equipment do I need to prepare a driveway?", answer: "For driveway preparation, a 1.7T or 3.5T excavator handles excavation and grading. Skip bins or a soil removal service take away the excavated material. For compaction, a plate compactor (not currently in BuildHire's fleet) is typically required before pouring concrete or laying pavers.", category: "Equipment Selection", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
@@ -212,15 +192,12 @@ export const faqs: FAQ[] = [
   // Builder-specific
   { slug: "what-excavator-for-footing-excavation", question: "What size excavator is best for footing excavation?", answer: "For standard residential footing excavation, a 1.7T or 3.5T excavator is most commonly used. The 1.7T is ideal for smaller footprints and tighter sites. The 3.5T is faster for larger slabs and provides more reach for deeper footings. Book either one before 12pm for guaranteed next-day delivery across Sydney.", category: "Equipment Selection", relatedEquipment: ["1-7t-mini-excavator", "3-5t-excavator"] },
   { slug: "can-an-excavator-dig-a-basement", question: "Can an excavator dig a basement?", answer: "Yes, excavators are the primary tool for basement excavation. The 5.5T excavator is most commonly used for residential basement work, providing the reach and bucket capacity needed for efficient bulk excavation. For very deep basements or large commercial projects, larger machines may be required. Contact us to discuss your specific requirements.", category: "Equipment Selection", relatedEquipment: ["5-5t-excavator"] },
-  { slug: "how-long-does-it-take-to-excavate-a-house-slab", question: "How long does it take to excavate for a house slab?", answer: "For a standard residential house slab (15m x 10m, 300mm deep), excavation typically takes 4 to 8 hours with a 3.5T excavator. Harder ground, rock, or restricted access can extend this. Having skip bins or trucks ready for continuous spoil removal significantly speeds up the process.", category: "Equipment Selection", relatedEquipment: ["3-5t-excavator"] },
 
   // Pricing
   { slug: "what-payment-methods-does-buildhire-accept", question: "What payment methods does BuildHire accept?", answer: "BuildHire accepts payment by credit card (Visa, Mastercard), bank transfer, and EFTPOS. Payment is required at the time of booking or before delivery. For account customers with established credit terms, invoice payment is available. Contact us to discuss account terms.", category: "Pricing & Booking" },
   { slug: "is-there-a-damage-waiver-or-insurance-required", question: "Is there a damage waiver or insurance required?", answer: "You are responsible for any damage to equipment during the hire period beyond normal wear and tear. We recommend ensuring your public liability insurance covers hired equipment. Contact your insurer before hiring if you are unsure.", category: "Pricing & Booking" },
 
   // Safety
-  { slug: "what-safety-checks-should-i-do-before-operating-an-excavator", question: "What safety checks should I do before operating an excavator?", answer: "Before operating an excavator, complete a pre-start inspection: check engine oil, coolant, and hydraulic fluid levels; inspect tracks for damage; check all pins and buckets are secure; test all controls in a safe area before beginning work; identify all underground services (dial 1100); and ensure all bystanders are clear of the swing radius.", category: "Safety" },
-  { slug: "what-is-the-swing-radius-of-a-mini-excavator", question: "What is the swing radius of a mini excavator?", answer: "The swing radius of a mini excavator varies by model. For BuildHire's zero-tail-swing machines, the counterweight does not extend beyond the track width with the tracks out. However, the boom and arm extend up to 4 to 5m in front of the machine. Always ensure bystanders are clear of the full working radius of the machine.", category: "Safety" },
   { slug: "can-an-excavator-work-near-a-boundary-fence", question: "Can an excavator work near a boundary fence?", answer: "Yes, with care. The 1T and 1.7T have zero tail swing with the tracks out. With the tracks pulled in, the rear can swing past them, so leave room beside the fence. The boom and bucket still need room. Always ensure the fence is structurally sound before excavating near it, as ground disturbance can undermine fence footings. Inform your neighbour before excavating near a shared boundary.", category: "Safety" },
   { slug: "what-should-i-do-if-i-hit-an-underground-service", question: "What should I do if I hit an underground service while digging?", answer: "If you hit an underground service, stop work immediately. Do not attempt to repair the damage yourself. For gas: evacuate the area and call 1800 GAS GAS (1800 427 427). For electricity: call your electricity distributor. For water/sewer: call Sydney Water on 13 20 90. For telecommunications: call the relevant provider. Always call 000 if there is immediate danger.", category: "Safety" },
 

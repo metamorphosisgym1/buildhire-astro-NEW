@@ -34,7 +34,8 @@ const faqSchema = {
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "What excavators does BuildHire have for civil work in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "BuildHire has a fleet from 0.8T to 14.5T for civil work in Sydney. Our largest machine is the 14.5T Case CX145C at $490/day, suited to bulk earthworks, civil infrastructure, road preparation and large-scale site excavation." } },
-    { "@type": "Question", "name": "Does BuildHire offer weekly rates for civil contractors in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Weekly rates are available for civil contractors with ongoing projects. Call 1300 157 882 to discuss trade pricing. We work with civil contractors across Greater Sydney on multi-week projects." } }
+    { "@type": "Question", "name": "Does BuildHire offer weekly rates for civil contractors in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Weekly rates are available for civil contractors with ongoing projects. Call 1300 157 882 to discuss trade pricing. We work with civil contractors across Greater Sydney on multi-week projects." } },
+    { "@type": "Question", "name": "What excavator do I need for road works?", "acceptedAnswer": { "@type": "Answer", "text": "The 3.5T or 5.5T suits kerb and gutter work, stormwater drainage and road base preparation. The 14.5T is for bulk earthworks." } }
   ]
 };
 ---
@@ -109,6 +110,7 @@ const faqSchema = {
           {[
             { q: "What excavators does BuildHire have for civil work in Sydney?", a: "BuildHire has a fleet from 0.8T to 14.5T for civil work in Sydney. Our largest machine is the 14.5T Case CX145C at $490/day, suited to bulk earthworks, civil infrastructure, road preparation and large-scale site excavation." },
             { q: "Does BuildHire offer weekly rates for civil contractors in Sydney?", a: "Yes. Weekly rates are available for civil contractors with ongoing projects. Call 1300 157 882 to discuss trade pricing. We work with civil contractors across Greater Sydney on multi-week projects." },
+            { q: "What excavator do I need for road works?", a: "The 3.5T or 5.5T suits kerb and gutter work, stormwater drainage and road base preparation. The 14.5T is for bulk earthworks." }
           ].map(item => (
             <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">{item.q}</h3>
