@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { googleProfileUrl, googleReviewCount } from "../data/googleReviews";
 const stats: { value: number | string; suffix: string; label: string; href?: string }[] = [
-  { value: 15, suffix: "+", label: "Items of Equipment" },
+  { value: 30, suffix: "+", label: "Items of Equipment" },
   { value: "Next Day", suffix: "", label: "Guaranteed delivery, 0.8T to 14.5T, booked before 12pm" },
   { value: "5.0", suffix: "", label: `Google rating from ${googleReviewCount} reviews`, href: googleProfileUrl },
 ];
