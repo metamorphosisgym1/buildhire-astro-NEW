@@ -123,8 +123,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator sizes are best for Liverpool residential projects?", a: "The 3.5T Yanmar is a good fit for Liverpool residential work: pool excavations, retaining walls, drainage. For tight access, the 1T or 1.7T mini excavator is ideal." },
       { q: "How do I get a quote for excavator hire in Liverpool?", a: "Use our online booking tool for an instant price in under 60 seconds, or call our team for a personalised quote. Prices include GST, and delivery and collection are quoted for your site." }
     ],
-    nearbyAreas: ["Campbelltown", "Fairfield", "Bankstown", "Cabramatta", "Casula"],
-    nearbyAreaSlugs: ["campbelltown", "fairfield", "bankstown", "cabramatta", "narellan"],
+    nearbyAreas: ["Campbelltown", "Fairfield", "Bankstown", "Cabramatta", "Edmondson Park"],
+    nearbyAreaSlugs: ["campbelltown", "fairfield", "bankstown", "cabramatta", "edmondson-park"],
     coordinates: { lat: -33.9200, lng: 150.9240 }
   },
   {
@@ -340,8 +340,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What is the smallest excavator you hire in the Eastern Suburbs?", a: "Our smallest machine is the 0.8T Yanmar SV08. It fits through a 900mm gate and can work in backyards where no other excavator can operate. It suits tight Eastern Suburbs sites." },
       { q: "Do you hire mini dumpers in the Eastern Suburbs?", a: "Yes. Mini dumpers are available alongside excavator hire and are essential for spoil removal on Eastern Suburbs sites where truck access is not possible." }
     ],
-    nearbyAreas: ["Eastern Suburbs", "Randwick", "Coogee", "Maroubra", "Sydney CBD"],
-    nearbyAreaSlugs: ["eastern-suburbs", "inner-west", "sydney", "st-george", "ryde"],
+    nearbyAreas: ["Eastern Suburbs", "Inner West", "Sydney CBD", "St George"],
+    nearbyAreaSlugs: ["eastern-suburbs", "inner-west", "sydney", "st-george"],
     coordinates: { lat: -33.8915, lng: 151.2767 }
   },
   {
@@ -444,8 +444,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What is the smallest excavator available for Eastern Suburbs projects?", a: "Our 0.8T Yanmar SV08 is the smallest machine in our fleet. It fits through a 900mm gate and is ideal for the tight residential sites common across the Eastern Suburbs." },
       { q: "How do I book an excavator for an Eastern Suburbs project?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to the Eastern Suburbs." }
     ],
-    nearbyAreas: ["Bondi", "Sydney CBD", "Inner West", "Randwick", "Coogee"],
-    nearbyAreaSlugs: ["bondi", "sydney", "inner-west", "st-george", "ryde"],
+    nearbyAreas: ["Bondi", "Sydney CBD", "Inner West", "St George"],
+    nearbyAreaSlugs: ["bondi", "sydney", "inner-west", "st-george"],
     coordinates: { lat: -33.9000, lng: 151.2500 }
   },
   {
@@ -482,7 +482,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for residential work in Baulkham Hills?", a: "The 3.5T Yanmar ViO35 is a good fit for Baulkham Hills residential projects: pool excavations, retaining walls, and drainage." },
       { q: "How do I book excavator hire in Baulkham Hills?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to Baulkham Hills." }
     ],
-    nearbyAreas: ["Castle Hill", "Kellyville", "Blacktown", "Parramatta", "Norwest"],
+    nearbyAreas: ["Castle Hill", "Kellyville", "Blacktown", "Parramatta", "Rouse Hill"],
     nearbyAreaSlugs: ["castle-hill", "kellyville", "blacktown", "parramatta", "rouse-hill"],
     coordinates: { lat: -33.7600, lng: 150.9800 }
   },
@@ -615,7 +615,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for acreage properties in Windsor?", a: "The 5.5T Yanmar ViO55 is a good fit for Windsor acreage projects: site clearing, drainage, and earthworks on larger rural blocks." },
       { q: "Can I hire attachments with an excavator in Windsor?", a: "Yes. Hydraulic hammers, augers, rock grabs and sieve buckets can be hired by the day alongside your excavator." }
     ],
-    nearbyAreas: ["Richmond", "Penrith", "Rouse Hill", "Box Hill", "Hawkesbury"],
+    nearbyAreas: ["Richmond", "Penrith", "Rouse Hill", "Box Hill", "Marsden Park"],
     nearbyAreaSlugs: ["richmond", "penrith", "rouse-hill", "box-hill", "marsden-park"],
     coordinates: { lat: -33.6100, lng: 150.8100 }
   },
@@ -634,7 +634,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for Richmond residential projects?", a: "The 3.5T Yanmar ViO35 is a good fit for Richmond residential work: pool excavations, retaining walls, and drainage." },
       { q: "How do I book excavator hire in Richmond?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to Richmond." }
     ],
-    nearbyAreas: ["Windsor", "Penrith", "Rouse Hill", "Hawkesbury", "Blue Mountains"],
+    nearbyAreas: ["Windsor", "Penrith", "Rouse Hill", "Marsden Park", "Blue Mountains"],
     nearbyAreaSlugs: ["windsor", "penrith", "rouse-hill", "marsden-park", "blue-mountains"],
     coordinates: { lat: -33.5980, lng: 150.7510 }
   },
@@ -691,7 +691,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for Edmondson Park residential construction?", a: "The 5.5T Yanmar ViO55 is a good fit for Edmondson Park estate construction." },
       { q: "How do I book excavator hire in Edmondson Park?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery." }
     ],
-    nearbyAreas: ["Leppington", "Oran Park", "Liverpool", "Campbelltown", "Prestons"],
+    nearbyAreas: ["Leppington", "Oran Park", "Liverpool", "Campbelltown", "Narellan"],
     nearbyAreaSlugs: ["leppington", "oran-park", "liverpool", "campbelltown", "narellan"],
     coordinates: { lat: -33.9800, lng: 150.8200 }
   },
@@ -780,7 +780,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for rural residential projects in Picton?", a: "The 5.5T Yanmar ViO55 is a good fit for Picton rural residential projects: site clearing, drainage, and earthworks on larger blocks." },
       { q: "How do I book excavator hire in Picton?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery." }
     ],
-    nearbyAreas: ["Camden", "Campbelltown", "Appin", "Wollongong", "Southern Highlands"],
+    nearbyAreas: ["Camden", "Campbelltown", "Appin", "Wollongong", "Narellan"],
     nearbyAreaSlugs: ["camden", "campbelltown", "appin", "wollongong", "narellan"],
     coordinates: { lat: -34.1700, lng: 150.6100 }
   },
@@ -818,7 +818,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for Minto residential projects?", a: "The 1.7T and 3.5T Yanmar excavators are a good fit for Minto residential work." },
       { q: "How do I book excavator hire in Minto?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery." }
     ],
-    nearbyAreas: ["Campbelltown", "Liverpool", "Ingleburn", "Macquarie Fields", "Narellan"],
+    nearbyAreas: ["Campbelltown", "Liverpool", "Narellan", "Camden", "Oran Park"],
     nearbyAreaSlugs: ["campbelltown", "liverpool", "narellan", "camden", "oran-park"],
     coordinates: { lat: -34.0200, lng: 150.8400 }
   },
@@ -875,8 +875,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for pool excavations in Cronulla?", a: "The 3.5T Yanmar ViO35-7 is a good fit for pool excavations in Cronulla and the Shire: powerful enough for the job, compact enough for residential access." },
       { q: "How do I book excavator hire in Cronulla?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to Cronulla." }
     ],
-    nearbyAreas: ["Sutherland", "Miranda", "Caringbah", "Gymea", "St George"],
-    nearbyAreaSlugs: ["sutherland", "st-george", "bankstown", "liverpool", "campbelltown"],
+    nearbyAreas: ["Sutherland", "St George", "Bankstown"],
+    nearbyAreaSlugs: ["sutherland", "st-george", "bankstown"],
     coordinates: { lat: -34.0560, lng: 151.1520 }
   },
   {
@@ -894,8 +894,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for Ryde townhouse developments?", a: "The 3.5T Yanmar ViO35-7 is ideal for Ryde townhouse and dual-occupancy sites: powerful enough for footing excavation, and about 1,740mm wide, so the site needs a gate or driveway wider than that." },
       { q: "How do I book excavator hire in Ryde?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to Ryde." }
     ],
-    nearbyAreas: ["Chatswood", "Parramatta", "North Sydney", "Hornsby", "Eastern Suburbs"],
-    nearbyAreaSlugs: ["chatswood", "parramatta", "hornsby", "northern-beaches", "eastern-suburbs"],
+    nearbyAreas: ["Chatswood", "Parramatta", "Hornsby", "Northern Beaches", "Strathfield"],
+    nearbyAreaSlugs: ["chatswood", "parramatta", "hornsby", "northern-beaches", "strathfield"],
     coordinates: { lat: -33.8170, lng: 151.1000 },
     local: {
       heading: "Street Permits for Plant in Ryde",
