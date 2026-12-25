@@ -608,6 +608,7 @@ export default function BookingCalculator() {
                   <span className="text-muted-foreground">Est. Hire Cost</span>
                   <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} incl GST</span>
                 </div>
+                {weekIsCheaper && <p className="text-foreground">A full 7 day week is {money(weeklyRate)}.</p>}
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Delivery Suburb</span>
                   <span className="font-medium text-foreground">{suburb}</span>
