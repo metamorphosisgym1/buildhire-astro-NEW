@@ -49,6 +49,7 @@ export default function Footer({ bookHref = "/#booking" }: { bookHref?: string }
               <li><a href="/equipment/145t-excavator-hire-sydney/" className="text-white/70 hover:text-white transition-colors">14.5T Excavator</a></li>
               <li><a href="/equipment/mini-dumper-hire-sydney/" className="text-white/70 hover:text-white transition-colors">Mini Dumper</a></li>
               <li><a href="/equipment/excavator-attachment-hire-sydney/" className="text-white/70 hover:text-white transition-colors">Excavator Attachments</a></li>
+              <li><a href="/equipment/" className="text-white/70 hover:text-white transition-colors">All Equipment</a></li>
             </ul>
           </div>
 
