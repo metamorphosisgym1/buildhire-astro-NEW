@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import '../../styles/guide.css';
+import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 
 const articleSchema = {
@@ -83,6 +85,7 @@ const faqSchema = {
         <p class="text-xl text-[var(--color-text-muted)] mb-6">
           Everything you need to know: what size to choose, how much it costs, what licence you need, and how to book.
         </p>
+        <HeroActions class="mb-6" />
         <div class="flex items-center gap-4 text-sm text-[var(--color-text-muted)]">
           <span>By <strong class="text-[var(--color-text)]">BuildHire</strong></span>
           <span>·</span>
@@ -95,14 +98,14 @@ const faqSchema = {
 
     <!-- Article Content -->
     <article class="bg-white py-12">
-      <div class="max-w-3xl mx-auto px-6 prose prose-lg prose-headings:text-[var(--color-text)] prose-p:text-[var(--color-text-muted)] max-w-none">
+      <div class="max-w-3xl mx-auto px-6 guide-body">
 
         <p>Whether you're digging a pool, laying drainage, landscaping your backyard, or preparing a building site, <a href="/" class="text-[var(--color-primary)] font-semibold">hiring an excavator in Sydney</a> is one of the most cost-effective ways to get the job done. This guide covers everything you need to know before you book.</p>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Step 1: Choose the Right Size Excavator</h2>
         <p>The most important decision is choosing the right machine for your job. Using a machine that's too small will slow you down; too large and you may not be able to access your site.</p>
 
-        <div class="bg-[var(--color-bg)] rounded-xl p-6 my-6 not-prose">
+        <div class="bg-[var(--color-bg)] rounded-xl p-6 my-6">
           <h3 class="font-bold text-[var(--color-text)] mb-4">Quick Size Guide</h3>
           <div class="space-y-4">
             {[
@@ -114,7 +117,7 @@ const faqSchema = {
               <div class="flex flex-col sm:flex-row sm:items-center gap-2 border-b border-gray-200 pb-4">
                 <div class="font-semibold text-[var(--color-text)] sm:w-48">{row.size}</div>
                 <div class="text-[var(--color-primary)] font-bold sm:w-32">{row.price}</div>
-                <div class="text-sm text-[var(--color-text-muted)] flex-1">{row.best}</div>
+                <div class="text-base text-[var(--color-text-muted)] flex-1">{row.best}</div>
               </div>
             ))}
           </div>
@@ -160,9 +163,9 @@ const faqSchema = {
           <li><strong class="text-[var(--color-text)]">5. Receive your machine.</strong> Book a 0.8T to 14.5T excavator before 12pm and we deliver the next day</li>
         </ol>
 
-        <div class="bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 rounded-xl p-6 my-8 not-prose">
+        <div class="bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 rounded-xl p-6 my-8">
           <h3 class="font-bold text-[var(--color-text)] mb-2">Pro Tip: Add a Mini Dumper</h3>
-          <p class="text-sm text-[var(--color-text-muted)]">If the soil has to travel from the backyard to a skip bin, add a <a href="/equipment/mini-dumper-hire-sydney/" class="underline">mini dumper</a> to your excavator hire. BuildHire's 700kg Cormidi C7X starts from $220/day and tips straight into a skip.</p>
+          <p class="text-base text-[var(--color-text-muted)]">If the soil has to travel from the backyard to a skip bin, add a <a href="/equipment/mini-dumper-hire-sydney/" class="underline">mini dumper</a> to your excavator hire. BuildHire's 700kg Cormidi C7X starts from $220/day and tips straight into a skip.</p>
         </div>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Frequently Asked Questions</h2>

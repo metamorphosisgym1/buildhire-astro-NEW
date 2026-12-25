@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 
 const articleSchema = {
@@ -99,6 +100,7 @@ const faqSchema = {
         <p class="text-xl text-[var(--color-text-muted)] mb-6">
           Should you hire an excavator with or without an operator? Here's a clear comparison to help you decide.
         </p>
+        <HeroActions class="mb-6" />
         <div class="flex items-center gap-4 text-sm text-[var(--color-text-muted)]">
           <span>By <strong class="text-[var(--color-text)]">BuildHire</strong></span>
           <span>·</span>
@@ -125,7 +127,7 @@ const faqSchema = {
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Cost Comparison</h2>
         <p class="text-[var(--color-text-muted)] mb-6">Cost is the most significant difference between the two options:</p>
         <div class="bg-[var(--color-bg)] rounded-xl overflow-x-auto mb-8">
-          <table class="w-full text-sm">
+          <table class="w-full text-base">
             <thead>
               <tr class="bg-[var(--color-primary)] text-white">
                 <th class="text-left px-3 sm:px-6 py-4 font-semibold"></th>
@@ -176,7 +178,7 @@ const faqSchema = {
 
         <div class="bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 rounded-xl p-6 mb-8">
           <h3 class="font-bold text-[var(--color-text)] mb-2">BuildHire Tip</h3>
-          <p class="text-sm text-[var(--color-text-muted)]">Mini excavators are surprisingly easy to learn. Most people can operate a 0.8T or 1.7T machine competently within a few hours. BuildHire provides a full machine induction on delivery. We'll walk you through the controls and make sure you're comfortable before we leave. If you're on the fence, give us a call on <a href="tel:1300157882" class="underline font-semibold whitespace-nowrap">1300 157 882</a> and we'll help you decide.</p>
+          <p class="text-base text-[var(--color-text-muted)]">Mini excavators are surprisingly easy to learn. Most people can operate a 0.8T or 1.7T machine competently within a few hours. BuildHire provides a full machine induction on delivery. We'll walk you through the controls and make sure you're comfortable before we leave. If you're on the fence, give us a call on <a href="tel:1300157882" class="underline font-semibold whitespace-nowrap">1300 157 882</a> and we'll help you decide.</p>
         </div>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Frequently Asked Questions</h2>
