@@ -402,7 +402,7 @@ If the trench crosses a concrete path or driveway, cut the concrete with a saw f
 
 ### Trenching in Different Soil Types
 
-**Sandy soil (Eastern Suburbs, Northern Beaches):** Easy to trench. The 1T is fast and efficient. A trench deeper than 1.5m needs protection from collapse, and sandy soil can collapse at less than that.
+**Sandy soil (Eastern Suburbs, Northern Beaches):** Easy to trench. The 1T is fast and efficient. A trench 1.5m deep or more needs protection from collapse, and sandy soil can collapse at less than that.
 
 **Clay soil (Western Sydney, Hills District):** Harder to cut but stable trench walls. The 1.7T is more efficient in heavy clay. Clay trenches are less likely to collapse but harder to dig.
 
@@ -410,7 +410,7 @@ If the trench crosses a concrete path or driveway, cut the concrete with a saw f
 
 ### Trench Safety in NSW
 
-For trenches deeper than 1.5 metres, SafeWork NSW asks for both:
+For trenches 1.5 metres deep or more, SafeWork NSW asks for both:
 - Protection from collapse, such as shoring, benching or battering the sides, or a geotechnical engineer's written advice that they are safe
 - A Safe Work Method Statement (SWMS) for the work
 
@@ -1118,7 +1118,7 @@ Call BuildHire on 1300 157 882 if you have any questions before your hire.`,
   {
     slug: "nsw-whs-excavation-compliance",
     question: "What are the NSW Work Health and Safety requirements for excavation?",
-    shortAnswer: "At a NSW workplace you need current underground services information before you dig, a Safe Work Method Statement (SWMS) for excavation work that uses an excavator, protection from collapse for trenches deeper than 1.5m, and a White Card for anyone doing construction work.",
+    shortAnswer: "At a NSW workplace you need current underground services information before you dig, a Safe Work Method Statement (SWMS) for excavation work that uses an excavator, protection from collapse for trenches 1.5m deep or more, and a White Card for anyone doing construction work.",
     fullAnswer: `## NSW Work Health and Safety Requirements for Excavation
 
 SafeWork NSW says a Safe Work Method Statement (SWMS) must be prepared for excavation work that uses powered mobile plant, and that includes excavators. A SWMS is a written plan for high risk construction work. It must be ready before the work starts. Work in or near a trench deeper than 1.5 metres is also high risk, and so is work on or near pressurised gas mains or energised electrical installations. The rules are in the [SafeWork NSW excavation work code of practice](https://www.safework.nsw.gov.au/__data/assets/pdf_file/0019/52147/Excavation-work-COP.pdf).
@@ -1142,7 +1142,7 @@ A SWMS is required for all high risk construction work, including work:
 The SWMS must identify the hazards, assess the risks, and specify the control measures to be implemented.
 
 **3. Trench Shoring**
-For trenches deeper than 1.5 metres, SafeWork NSW asks for both:
+For trenches 1.5 metres deep or more, SafeWork NSW asks for both:
 - Protection from collapse, such as shoring, benching or battering the sides, or a geotechnical engineer's written advice that they are safe
 - A SWMS for the work
 
@@ -1177,7 +1177,7 @@ No licence does not mean no risk. A new operator can hit a pipe, tip the machine
 - White Card and licence information: safework.nsw.gov.au/licences-and-registrations`,
     relatedQuestions: [
       { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate an excavator in NSW, including BuildHire's 0.8T, 1T, and 1.7T mini excavators. You must be able to run it safely, and on a construction site you need a White Card." },
-      { q: "When is trench shoring required in NSW?", a: "SafeWork NSW says a trench deeper than 1.5 metres needs protection from collapse. That can be shoring, benching, battering, or a geotechnical engineer's written advice that the sides are safe." },
+      { q: "When is trench shoring required in NSW?", a: "SafeWork NSW says a trench 1.5 metres deep or more needs protection from collapse. That can be shoring, benching, battering, or a geotechnical engineer's written advice that the sides are safe." },
       { q: "What is a Safe Work Method Statement (SWMS) and when do I need one?", a: "A SWMS is a written plan that names the hazards and risks of high risk construction work and how they will be controlled. SafeWork NSW says one must be prepared for excavation work that uses powered mobile plant, such as an excavator, and for work in or near a trench deeper than 1.5 metres." }
     ],
     schema: { type: "FAQPage", speakable: true }
@@ -1309,10 +1309,10 @@ No licence does not mean no risk. A new operator can hit a pipe, tip the machine
     question: "What should a civil engineer consider when hiring an excavator?",
     category: "Persona",
     shortAnswer: "Civil engineers should consider: machine size relative to excavation depth and volume, ground conditions, site access constraints, and NSW WHS compliance requirements before hiring.",
-    fullAnswer: `## Excavator Hire Considerations for Civil Engineers\n\nCivil engineers specifying plant hire for projects need to consider several factors beyond just machine size.\n\n### Machine Selection\n\n- **Excavation depth:** our 0.8T to 1.7T minis dig to about 1.46m to 2.21m, the 3.5T and 5.5T to 3.25m and 3.9m, and the 14.5T to about 5.5m\n- **Bucket capacity:** match to soil type and cycle time requirements\n- **Attachments:** hydraulic breaker, auger, compactor plate\n- **Tail swing:** zero tail swing machines for confined urban sites\n\n### Ground Conditions\n\n- Confirm bearing capacity for machine weight\n- Rock or hard fill may require a hydraulic breaker attachment\n- High water table: confirm pump availability\n\n### NSW WHS Compliance\n\n- Excavation work that uses an excavator needs a Safe Work Method Statement (SWMS)\n- Trenches deeper than 1.5m need protection from collapse\n- Operators need a White Card, and sites may ask for an excavator ticket or verification of competency (no NSW licence applies to excavators)\n\n### Delivery and Access\n\n- Confirm low-loader access to site (2.5m wide, 4m overhead clearance)\n- For remote or difficult access sites, call 1300 157 882 to discuss options\n\nCall 1300 157 882 for civil project pricing and availability.`,
+    fullAnswer: `## Excavator Hire Considerations for Civil Engineers\n\nCivil engineers specifying plant hire for projects need to consider several factors beyond just machine size.\n\n### Machine Selection\n\n- **Excavation depth:** our 0.8T to 1.7T minis dig to about 1.46m to 2.21m, the 3.5T and 5.5T to 3.25m and 3.9m, and the 14.5T to about 5.5m\n- **Bucket capacity:** match to soil type and cycle time requirements\n- **Attachments:** hydraulic breaker, auger, compactor plate\n- **Tail swing:** zero tail swing machines for confined urban sites\n\n### Ground Conditions\n\n- Confirm bearing capacity for machine weight\n- Rock or hard fill may require a hydraulic breaker attachment\n- High water table: confirm pump availability\n\n### NSW WHS Compliance\n\n- Excavation work that uses an excavator needs a Safe Work Method Statement (SWMS)\n- Trenches 1.5m deep or more need protection from collapse\n- Operators need a White Card, and sites may ask for an excavator ticket or verification of competency (no NSW licence applies to excavators)\n\n### Delivery and Access\n\n- Confirm low-loader access to site (2.5m wide, 4m overhead clearance)\n- For remote or difficult access sites, call 1300 157 882 to discuss options\n\nCall 1300 157 882 for civil project pricing and availability.`,
     relatedQuestions: [
-      { q: "What are the NSW WHS requirements for excavations?", a: "Excavation work that uses an excavator needs a SWMS. Trenches deeper than 1.5m need protection from collapse. Operators need a White Card; no NSW licence applies to excavators." },
-      { q: "Can BuildHire supply a hydraulic breaker attachment?", a: "Yes. Hydraulic breaker attachments are available for the 3.5T and larger machines. Call 1300 157 882 to confirm availability." }
+      { q: "What are the NSW WHS requirements for excavations?", a: "Excavation work that uses an excavator needs a SWMS. Trenches 1.5m deep or more need protection from collapse. Operators need a White Card; no NSW licence applies to excavators." },
+      { q: "Can BuildHire supply a hydraulic breaker attachment?", a: "Yes. We have a hydraulic breaker for every machine from the 1T to the 14.5T. Call 1300 157 882 to confirm availability." }
     ],
     schema: { type: "FAQPage", speakable: true }
   },
