@@ -213,7 +213,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
             {phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}
           </h2>
           {formName === "machine_page" && (
-            <p className="text-base">You sent: {answers.machine}, {answers.length.toLowerCase()}. We'll call {phone.trim()}.</p>
+            <p className="text-base">You sent: {answers.machine}, {answers.length === "Longer" ? "longer than a week" : answers.length.toLowerCase()}. We'll call {phone.trim()}.</p>
           )}
           {rate && (
             <p className="text-sm mt-4">
