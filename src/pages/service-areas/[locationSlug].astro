@@ -31,13 +31,7 @@ const serviceSchema = {
   "serviceType": "Excavator hire",
   "description": `Excavator and construction equipment hire in ${area.name}, ${area.state}`,
   "url": `https://buildhire.com.au/service-areas/${area.slug}/`,
-  "provider": {
-    "@type": "LocalBusiness",
-    "@id": "https://buildhire.com.au/#localbusiness",
-    "name": "BuildHire",
-    "url": "https://buildhire.com.au",
-    "telephone": "+611300157882"
-  },
+  "provider": { "@id": "https://buildhire.com.au/#business" },
   "areaServed": {
     "@type": "Place",
     "name": area.name,
@@ -55,10 +49,10 @@ const serviceSchema = {
     "@type": "OfferCatalog",
     "name": `Excavator Hire in ${area.name}`,
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Excavator Hire" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Hire" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Dumper Hire" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Attachment Hire" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Excavator Hire", "serviceType": "Mini Excavator Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Hire", "serviceType": "Excavator Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Dumper Hire", "serviceType": "Mini Dumper Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Attachment Hire", "serviceType": "Excavator Attachment Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } }
     ]
   }
 };

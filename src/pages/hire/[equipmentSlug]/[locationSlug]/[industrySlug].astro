@@ -49,14 +49,7 @@ const serviceSchema = {
   "@type": "Service",
   "name": `${item.shortName} Hire for ${industry.name} in ${location.name}`,
   "serviceType": "Equipment Hire",
-  "provider": {
-    "@type": "LocalBusiness",
-    "@id": "https://buildhire.com.au/#localbusiness",
-    "name": "BuildHire",
-    "url": "https://www.buildhire.com.au",
-    "telephone": "+611300157882",
-    "areaServed": { "@type": "City", "name": location.name, "containedInPlace": { "@type": "State", "name": "New South Wales" } }
-  },
+  "provider": { "@id": "https://buildhire.com.au/#business" },
   "description": description,
   "offers": {
     "@type": "Offer",

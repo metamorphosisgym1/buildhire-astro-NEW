@@ -124,7 +124,7 @@ Before starting the machine each day:
 
 **Establish a safe working zone:** Before starting work, identify the swing radius of the machine and ensure no one enters this zone while the machine is operating. The swing radius of a 1.7T mini excavator is approximately 2.5 metres.
 
-**Dial Before You Dig:** Before any excavation, call 1100 or visit dialbeforeyoudig.com.au to identify underground services (gas, water, electricity, telecommunications). Striking an underground service can be fatal and is the hirer's responsibility to avoid.
+**Before You Dig Australia (BYDA):** Before any excavation, lodge a free enquiry at byda.com.au to get the plans for underground services (gas, water, electricity, telecommunications). This is the service that used to be called Dial Before You Dig. Striking an underground service can be fatal and is the hirer's responsibility to avoid.
 
 **Work on stable ground:** Avoid operating on slopes greater than 15 degrees. Never swing the machine across a slope. Always travel up and down slopes, not across them.
 
@@ -139,14 +139,14 @@ Before starting the machine each day:
 - **Digging too deep in one pass:** Take multiple shallow passes rather than one deep cut. This is faster and puts less strain on the machine.
 - **Spinning tracks on hard surfaces:** Avoid spinning the tracks on concrete or pavers. It damages the surface and wears the tracks.
 - **Leaving the machine running unattended:** Always shut down the machine when leaving the seat, even briefly.
-- **Ignoring underground services:** Always call 1100 before digging.
+- **Ignoring underground services:** Always get your Before You Dig plans (byda.com.au) before digging.
 
 ### When to Call BuildHire
 
 If the machine develops a fault, makes unusual noises, or you're unsure about any aspect of operation, stop work and call BuildHire on 1300 157 882. Do not attempt to repair the machine yourself.`,
     relatedQuestions: [
       { q: "What is the difference between ISO and SAE control patterns on a mini excavator?", a: "ISO and SAE (John Deere) are two different joystick control patterns. BuildHire's machines use the ISO pattern. Confirm the control pattern with the delivery driver during handover." },
-      { q: "Do I need to call Dial Before You Dig before using a mini excavator?", a: "Yes. Before any excavation, call 1100 or visit dialbeforeyoudig.com.au to identify underground services. This is a legal requirement and a safety obligation." },
+      { q: "Do I need a Before You Dig check before using a mini excavator?", a: "Yes. Lodge a free enquiry at byda.com.au (the old Dial Before You Dig) before any excavation. At a workplace, NSW rules say the person in control must take all reasonable steps to get current underground services information before digging starts." },
       { q: "What should I do if the mini excavator breaks down during hire?", a: "Stop work and call BuildHire on 1300 157 882. Do not attempt to repair the machine yourself. BuildHire will arrange a replacement or repair." }
     ],
     schema: { type: "HowTo", speakable: true }
@@ -388,11 +388,11 @@ Trenching is one of the most common applications for mini excavator hire in NSW.
 | Irrigation | 200 to 300mm | 300 to 500mm | 0.8T or 1T |
 | Solar and battery cable | 200 to 300mm | Ask your electrician | 0.8T or 1T |
 
-### The Importance of Dial Before You Dig
+### Check for Underground Services Before You Trench
 
-Before any trenching work in NSW, you must call 1100 or visit dialbeforeyoudig.com.au to identify underground services in your area. This is a legal requirement under NSW Work Health and Safety legislation. Striking an underground service can cause serious injury, death, or significant property damage, and the hirer is responsible.
+Before any trenching, lodge a free enquiry with Before You Dig Australia at byda.com.au (the service used to be called Dial Before You Dig). At a workplace, NSW rules say the person in control must take all reasonable steps to get current underground services information before digging starts. Striking an underground service can cause serious injury, death, or significant property damage, and the hirer is responsible.
 
-Dial Before You Dig is free and typically takes 2 to 3 business days to receive plans. Plan ahead and submit your request before your hire date.
+Plans often arrive within minutes, but BYDA says to allow up to two business days. Lodge the enquiry before your hire date, and do not dig until every plan has come back.
 
 ### NBN and Solar Cable Trenches
 
@@ -420,7 +420,7 @@ For residential trenching under 1.5m deep, standard precautions apply: never ent
 
 Mini excavators are versatile. You can use the same machine for trenching and other excavation work on the same day. Many BuildHire customers hire a 1.7T for a full day and use it for both trenching and other site preparation tasks, maximising the value of the hire.`,
     relatedQuestions: [
-      { q: "Do I need to call Dial Before You Dig before trenching in NSW?", a: "Yes. Calling 1100 or visiting dialbeforeyoudig.com.au before any trenching is a legal requirement in NSW. Submit your request 2 to 3 business days before your hire date." },
+      { q: "Do I need a Before You Dig check before trenching in NSW?", a: "Yes. Lodge a free enquiry at byda.com.au (the old Dial Before You Dig) and allow up to two business days for the plans. At a workplace, NSW rules say the person in control must take all reasonable steps to get current underground services information before digging starts." },
       { q: "What excavator is best for NBN cable trenching?", a: "The 0.8T or 1T mini excavator is ideal for NBN cable trenching (typically 200 to 300mm wide; your installer sets the depth). Both are compact enough for residential properties." },
       { q: "Can a mini excavator dig through rock for trenching?", a: "Yes, with a hydraulic rock breaker attachment. Contact BuildHire about rock breaker hire for trenching in rocky areas of Sydney." }
     ],
@@ -577,7 +577,7 @@ Before hiring an excavator for drainage work, ensure you have:
 
 2. **Council approval (if required):** Stormwater connections to council infrastructure require council approval in most NSW councils. Check with your local council before starting work.
 
-3. **Dial Before You Dig:** Call 1100 before any trenching. Drainage trenches often run parallel to existing services.
+3. **Underground service plans:** Lodge a free enquiry at byda.com.au (Before You Dig Australia) before any trenching. Drainage trenches often run parallel to existing services.
 
 4. **Materials on site:** Have your pipes, fittings, pits, and bedding material (coarse sand or gravel) on site before the excavator arrives. This maximises productive hire time.
 
@@ -681,7 +681,7 @@ For small structures (sheds under 20 square metres, pergolas), demolition may be
 
 **Asbestos:** As noted above, always check for asbestos before demolishing any structure built before 1990.
 
-**Underground services:** Call 1100 before any excavation associated with demolition.
+**Underground services:** Lodge a free Before You Dig enquiry at byda.com.au before any excavation associated with demolition.
 
 **Structural stability:** Do not demolish load-bearing walls or structures that support other elements without engineering advice.
 
@@ -1062,7 +1062,7 @@ Book online at buildhire.com.au or call 1300 157 882 for Western Sydney excavato
   {
     slug: "excavator-hire-booking-tips",
     question: "What do I need to know before booking an excavator hire in NSW?",
-    shortAnswer: "Before booking, confirm your site access, check underground services (Dial Before You Dig), make sure whoever runs the machine can operate it safely, arrange spoil removal, and have a clear plan for your excavation.",
+    shortAnswer: "Before booking, confirm your site access, check underground services (Before You Dig Australia), make sure whoever runs the machine can operate it safely, arrange spoil removal, and have a clear plan for your excavation.",
     fullAnswer: `## What to Know Before Booking an Excavator Hire in NSW
 
 A well-prepared hire is a productive hire. Here's everything you need to know before booking an excavator from BuildHire.
@@ -1076,9 +1076,9 @@ BuildHire's low-loader delivery truck requires:
 
 If your site has a narrow driveway, low overhead clearance (trees, power lines), or a steep gradient, contact BuildHire before booking to confirm the low-loader can access your site.
 
-### 2. Call Dial Before You Dig
+### 2. Lodge a Before You Dig Enquiry
 
-Before any excavation, call 1100 or visit dialbeforeyoudig.com.au to identify underground services in your area. This is a legal requirement in NSW. Submit your request at least 2 to 3 business days before your hire date.
+Before any excavation, lodge a free enquiry with Before You Dig Australia at byda.com.au to get the underground service plans for your site. Allow up to two business days for the plans, so do it before your hire date.
 
 ### 3. Check What Your Operator Needs
 
@@ -1118,23 +1118,24 @@ Call BuildHire on 1300 157 882 if you have any questions before your hire.`,
   {
     slug: "nsw-whs-excavation-compliance",
     question: "What are the NSW Work Health and Safety requirements for excavation?",
-    shortAnswer: "NSW WHS regulations require Dial Before You Dig before any excavation, protection from collapse for trenches deeper than 1.5m, a Safe Work Method Statement (SWMS) for high-risk work, and a White Card for anyone doing construction work.",
+    shortAnswer: "At a NSW workplace you need current underground services information before you dig, protection from collapse for trenches deeper than 1.5m, a Safe Work Method Statement (SWMS) for high risk construction work, and a White Card for anyone doing construction work.",
     fullAnswer: `## NSW Work Health and Safety Requirements for Excavation
 
-Excavation is classified as high-risk construction work under the NSW Work Health and Safety Regulation 2025. Understanding your WHS obligations before hiring and operating an excavator is essential.
+Not every dig is high risk construction work. SafeWork NSW counts it as high risk when, for example, the work is in or near a trench deeper than 1.5 metres, or on or near pressurised gas mains or energised electrical installations. High risk work needs a written plan, called a SWMS, before it starts.
 
 ### Key NSW WHS Requirements for Excavation
 
-**1. Dial Before You Dig (mandatory)**
-Before any excavation, you must call 1100 or visit dialbeforeyoudig.com.au to identify underground services. This is a legal requirement under the NSW Work Health and Safety Act 2011. Striking an underground service can cause death, serious injury, or significant property damage.
+**1. Underground services information**
+Before digging starts, the person in control of the workplace must take all reasonable steps to get current information about underground services. A free enquiry at byda.com.au (Before You Dig Australia, once called Dial Before You Dig) gets you the plans. Allow up to two business days. Striking an underground service can cause death, serious injury, or significant property damage.
 
 Dig by hand near any marked service. Do not use the bucket to find a pipe or cable.
 
 **2. Safe Work Method Statement (SWMS)**
-A SWMS is required for all high-risk construction work, including:
-- Excavation to a depth greater than 1.5 metres
-- Excavation near a road or railway
-- Excavation near an existing structure
+A SWMS is required for all high risk construction work, including work:
+- In or near a trench or shaft deeper than 1.5 metres
+- On or near pressurised gas mains, or chemical, fuel or refrigerant lines
+- On or near energised electrical installations
+- Where there is a risk of someone falling more than 2 metres
 
 The SWMS must identify the hazards, assess the risks, and specify the control measures to be implemented.
 
@@ -1160,7 +1161,7 @@ Before operating an excavator near overhead power lines, contact Ausgrid or Ende
 - Look over the tracks for damage.
 - Check that all pins and the bucket are secure.
 - Try every control in a clear area.
-- Mark the underground services from your 1100 plans.
+- Mark the underground services from your BYDA plans.
 - Keep everyone out of the swing area.
 
 ### If You Have Not Run an Excavator Before
@@ -1170,7 +1171,7 @@ No licence does not mean no risk. A new operator can hit a pipe, tip the machine
 ### SafeWork NSW Resources
 
 - SafeWork NSW: safework.nsw.gov.au
-- Dial Before You Dig: dialbeforeyoudig.com.au or 1100
+- Before You Dig Australia: byda.com.au
 - White Card and licence information: safework.nsw.gov.au/licences-and-registrations`,
     relatedQuestions: [
       { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate an excavator in NSW, including BuildHire's 0.8T, 1T, and 1.7T mini excavators. You must be able to run it safely, and on a construction site you need a White Card." },
@@ -1318,7 +1319,7 @@ No licence does not mean no risk. A new operator can hit a pipe, tip the machine
     question: "What excavator do I need to dig a swimming pool?",
     category: "Use Case",
     shortAnswer: "A 3.5T excavator is the standard choice for residential pool excavation in Sydney. It has the reach, bucket capacity, and digging force to complete a standard pool in 1 to 2 days.",
-    fullAnswer: `## Excavator Hire for Swimming Pool Construction\n\nPool excavation is one of BuildHire's most common use cases. Here's exactly what you need.\n\n### Recommended Machine\n\n**3.5T Excavator:** the standard choice for residential pool excavation:\n- Digging depth: up to about 3.25m\n- Bucket capacity: 0.11m³\n- Can complete a standard 8m × 4m pool in 1 to 2 days\n- About 1.74m wide, so it needs a gate wider than that\n\n### What to Expect\n\n- **Day 1:** Excavate the main pool shell, pile spoil for removal\n- **Day 2 (if needed):** Tidy up, excavate for equipment bay, load spoil for removal\n\n### Also Consider\n\n- **Skip bins or a soil truck:** for removing excavated soil (a standard pool generates 30 to 50m³ of spoil)\n- **Mini Dumper:** for moving spoil in tight backyards\n\n### Booking Tips\n\n- Confirm gate width before booking (wider than about 1.74m for the 3.5T)\n- Check for underground services before excavating (Dial Before You Dig)\n\nBook online at buildhire.com.au or call 1300 157 882.`,
+    fullAnswer: `## Excavator Hire for Swimming Pool Construction\n\nPool excavation is one of BuildHire's most common use cases. Here's exactly what you need.\n\n### Recommended Machine\n\n**3.5T Excavator:** the standard choice for residential pool excavation:\n- Digging depth: up to about 3.25m\n- Bucket capacity: 0.11m³\n- Can complete a standard 8m × 4m pool in 1 to 2 days\n- About 1.74m wide, so it needs a gate wider than that\n\n### What to Expect\n\n- **Day 1:** Excavate the main pool shell, pile spoil for removal\n- **Day 2 (if needed):** Tidy up, excavate for equipment bay, load spoil for removal\n\n### Also Consider\n\n- **Skip bins or a soil truck:** for removing excavated soil (a standard pool generates 30 to 50m³ of spoil)\n- **Mini Dumper:** for moving spoil in tight backyards\n\n### Booking Tips\n\n- Confirm gate width before booking (wider than about 1.74m for the 3.5T)\n- Check for underground services before excavating (free plans from Before You Dig Australia, byda.com.au)\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "How long does it take to excavate a pool with a 3.5T excavator?", a: "A standard residential pool (8m × 4m × 1.8m deep) typically takes 1 to 2 days with a 3.5T excavator." },
       { q: "How much soil does a pool excavation produce?", a: "A standard pool generates 30 to 50m³ of spoil. You'll need 3 to 5 tipper truck loads to remove it." }

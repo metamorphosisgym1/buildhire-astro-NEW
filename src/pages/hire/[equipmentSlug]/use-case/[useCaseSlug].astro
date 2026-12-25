@@ -41,13 +41,7 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": `${item.shortName} Hire for ${useCase.name}`,
-  "provider": {
-    "@type": "LocalBusiness",
-    "@id": "https://buildhire.com.au/#localbusiness",
-    "name": "BuildHire",
-    "url": "https://buildhire.com.au",
-    "telephone": "+611300157882"
-  },
+  "provider": { "@id": "https://buildhire.com.au/#business" },
   "areaServed": { "@type": "State", "name": "New South Wales" },
   "description": description,
   "offers": {
