@@ -400,7 +400,7 @@ export default function BookingCalculator() {
                       </span>
                     ) : (
                       <span className="text-[var(--color-primary)] font-semibold whitespace-nowrap">
-                        ${m.rate}/day
+                        {money(m.rate)}/day
                       </span>
                     )}
                   </button>
