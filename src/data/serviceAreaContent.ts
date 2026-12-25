@@ -74,7 +74,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Blacktown", "Merrylands", "Granville", "Auburn", "Seven Hills"],
     nearbyAreaSlugs: ["blacktown", "merrylands", "granville", "auburn", "seven-hills"],
-    coordinates: { lat: -33.8150, lng: 151.0011 }
+    coordinates: { lat: -33.8150, lng: 151.0011 },
+    local: {
+      heading: "Site Hours and Heritage Ground in Parramatta",
+      paragraphs: [
+        "City of Parramatta says most building sites in its area can do noisy work from 7am to 5pm Monday to Friday and 8am to 5pm Saturday, with no work on Sundays or public holidays. Your own approval sets the hours for your site, so check it before you book a weekend dig.",
+        "Some land in the old centre is protected. 45 Macquarie Street is one listed archaeological site, and the council's planning rules list others on Church Street and George Street. In NSW you need approval before you dig land that is likely to hold archaeological relics. Ask the council about your address before you book a machine.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Back yards in Harris Park and Granville. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Pool digs, footings and drains behind a house. Digs to about 2.21m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "House and duplex sites with a driveway. About 1,740mm wide." },
+      { name: "14.5T excavator", href: "/equipment/145t-excavator-hire-sydney/", why: "Bulk digging on commercial sites. Call 1300 157 882 about truck access." },
+    ]
   },
   {
     slug: "penrith",
@@ -348,7 +361,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Liverpool", "Fairfield", "Cabramatta", "Strathfield", "Burwood"],
     nearbyAreaSlugs: ["liverpool", "fairfield", "cabramatta", "strathfield", "burwood"],
-    coordinates: { lat: -33.9175, lng: 151.0340 }
+    coordinates: { lat: -33.9175, lng: 151.0340 },
+    local: {
+      heading: "Council Permits for Digging in Bankstown",
+      paragraphs: [
+        "Standing plant on the road or footpath needs a work permit from Canterbury-Bankstown Council. The property owner's consent has to go in with it, and a new online account can take two business days to set up. Sort that out before you pick a hire date.",
+        "Digging up the road or footpath itself is a separate road opening permit, and only licensed plumbers, builders and contractors can apply for one. A new stormwater connection to the council's drains needs its own approval too.",
+      ]
+    },
+    machines: [
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Drains, footings and small pools. Digs to about 2.21m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Knock down rebuild and duplex sites with a driveway. About 1,740mm wide." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Site cuts and deeper drainage. Digs to about 3.9m." },
+      { name: "Mini dumper", href: "/equipment/mini-dumper-hire-sydney/", why: "Moves soil from the back yard to a skip or truck out front." },
+    ]
   },
   {
     slug: "inner-west",
@@ -387,7 +413,21 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Manly", "Dee Why", "Brookvale", "Frenchs Forest", "Chatswood"],
     nearbyAreaSlugs: ["manly", "dee-why", "brookvale", "frenchs-forest", "chatswood"],
-    coordinates: { lat: -33.7500, lng: 151.2800 }
+    coordinates: { lat: -33.7500, lng: 151.2800 },
+    local: {
+      heading: "Sandstone, Slopes and Wet Ground",
+      paragraphs: [
+        "The ground changes as you go north. A 2022 geotechnical review for Northern Beaches Council found that most of the south and west sits on Hawkesbury sandstone, often under shallow sandy soil. The northern peninsula and the Collaroy plateau sit on Narrabeen rock, which is less stable. The review says landslides are relatively common on those slopes, mostly where people have cut into them or stormwater collects.",
+        "So on a sloping block, ask the council whether you need a geotechnical report before you dig. If you expect sandstone, add a hydraulic hammer to the hire. On low ground, the review warns of high groundwater and soft soil, so plan for water in a deeper hole.",
+      ]
+    },
+    machines: [
+      { name: "0.8T mini excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", why: "The tightest side paths. Tracks pull in to about 680mm. It does not take attachments." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Pools and retaining walls where the gap is wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Bigger digs with driveway access. Digs to about 3.25m." },
+      { name: "Hydraulic hammer", href: "/equipment/excavator-attachment-hire-sydney/", why: "Breaks sandstone. We match it to machines from the 1T up." },
+      { name: "Mini dumper", href: "/equipment/mini-dumper-hire-sydney/", why: "Carries soil and rock out to the street when a truck cannot get in." },
+    ]
   },
   {
     slug: "eastern-suburbs",
@@ -856,7 +896,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Chatswood", "Parramatta", "North Sydney", "Hornsby", "Eastern Suburbs"],
     nearbyAreaSlugs: ["chatswood", "parramatta", "hornsby", "northern-beaches", "eastern-suburbs"],
-    coordinates: { lat: -33.8170, lng: 151.1000 }
+    coordinates: { lat: -33.8170, lng: 151.1000 },
+    local: {
+      heading: "Street Permits for Plant in Ryde",
+      paragraphs: [
+        "To put plant or a truck to work on a public road or footpath, you need City of Ryde's consent. For construction, the council wants the application at least 10 business days before work starts. A work zone, which keeps kerb space free outside your site, normally runs 7am to 7pm Monday to Friday and 8am to 4pm Saturday.",
+        "If there is room to unload in your driveway, tell us when you book. Ermington is on our Ryde delivery list, but it is in the City of Parramatta, so ask that council about street permits there.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Garden and drainage work behind a house. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Trenches and small footings down a side path wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Townhouse and dual occupancy sites. Digs to about 3.25m." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Larger development sites. Digs to about 3.9m." },
+    ]
   },
   {
     slug: "strathfield",
