@@ -1,8 +1,10 @@
 ---
+import { machineLinks } from '../../lib/machineLinks';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+const link = machineLinks();
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -76,7 +78,7 @@ const faqSchema = {
         <div class="text-center mb-10">
           <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Drainage Specialists</span>
           <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Drainage Contractors in Sydney</h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Stormwater drainage, detention basins, drainage trenching, and pit installation: the right machine for every drainage project. From <strong class="text-[var(--color-primary)]">$220/day</strong>, next-day delivery across Sydney.</p>
+          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Excavator hire in Sydney for drainage contractors: stormwater, detention basins, drainage trenches and pit installation. Dry hire from <strong class="text-[var(--color-primary)]">$220/day</strong>, next-day delivery across Sydney.</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">Get Instant Pricing →</a>
             <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
@@ -92,7 +94,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Stormwater Drainage Trenching</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 1.7T or 3.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('1.7T or 3.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Trench for stormwater pipes, install pits, and connect to the kerb or council infrastructure. The 1.7T handles residential drainage; the 3.5T for larger commercial stormwater systems.</p>
               </div>
             </div>
@@ -100,7 +102,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Detention Basin Excavation</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 14.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('14.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Excavate detention basins for new residential and commercial developments. Large volume earthworks. The 14.5T provides the capacity for efficient basin excavation.</p>
               </div>
             </div>
@@ -108,7 +110,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Drainage Pit Installation</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 1.7T or 3.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('1.7T or 3.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Excavate for drainage pit installation, set the pit, and backfill. The 1.7T is ideal for residential pit work; the 3.5T for larger commercial pits.</p>
               </div>
             </div>
@@ -116,7 +118,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Gross Pollutant Trap Installation</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 3.5T or 5.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('3.5T or 5.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Excavate for GPT installation in commercial and industrial drainage systems. Depth and width requirements vary. Call us to confirm the right machine.</p>
               </div>
             </div>
@@ -133,7 +135,7 @@ const faqSchema = {
             </div>
           <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">Can BuildHire deliver for urgent drainage repairs in Sydney?</h3>
-              <p class="text-[var(--color-text-muted)] leading-relaxed">Yes. Book a 0.8T to 14.5T excavator before 12pm and it is on your Sydney site the next day, guaranteed. Same-day delivery may be available for urgent drainage repairs. Call 1300 157 882 to check.</p>
+              <p class="text-[var(--color-text-muted)] leading-relaxed">Yes. Book a 0.8T to 14.5T excavator before 12pm and it is on your Sydney site the next day, guaranteed. Same-day delivery may be available for urgent drainage repairs. Call <a href="tel:1300157882" class="underline font-semibold whitespace-nowrap">1300 157 882</a> to check.</p>
             </div>
           <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">Can a mini excavator dig a stormwater trench?</h3>

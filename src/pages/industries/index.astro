@@ -1,4 +1,5 @@
 ---
+import { telLink } from '../../lib/telLink';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -12,14 +13,14 @@ const breadcrumbSchema = {
   ]
 };
 const industries = [
-  { slug: "pool-builders", name: "Pool Builders", icon: "🏊", desc: "Pool excavation, soil removal, and tight access earthworks for residential and commercial pool installations across Sydney." },
-  { slug: "landscapers", name: "Landscapers", icon: "🌿", desc: "Retaining walls, garden bed preparation, drainage trenching, and site levelling for landscaping contractors." },
-  { slug: "builders", name: "Builders & Concreters", icon: "🏗️", desc: "Site preparation, footings excavation, slab prep, and bulk earthworks for residential and commercial builders." },
-  { slug: "plumbers", name: "Plumbers & Drainage", icon: "🔧", desc: "Utility trenching, pipe laying excavation, and reinstatement work for plumbing and drainage contractors." },
-  { slug: "civil-contractors", name: "Civil Contractors", icon: "🚧", desc: "Bulk earthworks, civil infrastructure, road preparation, and large-scale site excavation." },
-  { slug: "demolition-contractors", name: "Demolition Contractors", icon: "🏚️", desc: "Demolition excavation, material removal, and site clearing for demolition and remediation projects." },
-  { slug: "property-developers", name: "Property Developers", icon: "🏢", desc: "Multi-stage excavation, site management, and earthworks coordination for residential and commercial development projects." },
-  { slug: "drainage-contractors", name: "Drainage Contractors", icon: "💧", desc: "Stormwater drainage, detention basin excavation, and drainage trench work for drainage specialists." },
+  { slug: "pool-builders", name: "Pool Builders", desc: "Pool excavation, soil removal, and tight access earthworks for residential and commercial pool installations across Sydney." },
+  { slug: "landscapers", name: "Landscapers", desc: "Retaining walls, garden bed preparation, drainage trenching, and site levelling for landscaping contractors." },
+  { slug: "builders", name: "Builders & Concreters", desc: "Site preparation, footings excavation, slab prep, and bulk earthworks for residential and commercial builders." },
+  { slug: "plumbers", name: "Plumbers & Drainage", desc: "Utility trenching, pipe laying excavation, and reinstatement work for plumbing and drainage contractors." },
+  { slug: "civil-contractors", name: "Civil Contractors", desc: "Bulk earthworks, civil infrastructure, road preparation, and large-scale site excavation." },
+  { slug: "demolition-contractors", name: "Demolition Contractors", desc: "Demolition excavation, material removal, and site clearing for demolition and remediation projects." },
+  { slug: "property-developers", name: "Property Developers", desc: "Multi-stage excavation, site management, and earthworks coordination for residential and commercial development projects." },
+  { slug: "drainage-contractors", name: "Drainage Contractors", desc: "Stormwater drainage, detention basin excavation, and drainage trench work for drainage specialists." },
 ];
 ---
 <Layout
@@ -56,7 +57,6 @@ const industries = [
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {industries.map(ind => (
             <a href={`/industries/${ind.slug}/`} class="block rounded-2xl border-2 border-gray-200 bg-[var(--color-bg)] p-8 hover:border-[var(--color-primary)] hover:shadow-lg transition group">
-              <div class="text-4xl mb-4">{ind.icon}</div>
               <h2 class="text-xl font-bold text-[var(--color-text)] mb-3 group-hover:text-[var(--color-primary)] transition">{ind.name}</h2>
               <p class="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">{ind.desc}</p>
               <span class="text-[var(--color-primary)] font-semibold text-sm">View equipment & pricing →</span>
@@ -78,7 +78,7 @@ const industries = [
           ].map(f => (
             <div class="text-center">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-3">{f.title}</h3>
-              <p class="text-[var(--color-text-muted)] text-sm leading-relaxed">{f.body}</p>
+              <p class="text-[var(--color-text-muted)] text-sm leading-relaxed" set:html={telLink(f.body)} />
             </div>
           ))}
         </div>

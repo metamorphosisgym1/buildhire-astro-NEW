@@ -1,4 +1,5 @@
 ---
+import WhyIcon from '../../components/WhyIcon.astro';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -14,15 +15,15 @@ export async function getStaticPaths() {
     slug: "excavators",
     name: "Excavators",
     headline: "Excavator Hire Sydney",
-    description: "Dry hire excavators from 0.8T to 5.5T. Delivery across Sydney, subject to availability.",
-    longDescription: "BuildHire's excavator fleet covers every residential and commercial application, from tight access mini excavators for pool excavation and landscaping, to heavy-duty machines for civil construction and deep trenching. All machines are late-model Yanmar and Kubota equipment, regularly serviced and delivered next day.",
+    description: "Dry hire excavators from 0.8T to 14.5T. Book before 12pm for guaranteed next-day delivery across Sydney.",
+    longDescription: "BuildHire's excavator fleet covers every residential and commercial application, from tight access mini excavators for pool excavation and landscaping, to heavy-duty machines for civil construction and deep trenching. All machines are late-model Yanmar, Kubota and Case equipment, regularly serviced and delivered next day.",
     equipmentFilter: "Excavators"
   },
   {
     slug: "mini-excavators",
     name: "Mini Excavators",
     headline: "Mini Excavator Hire Sydney",
-    description: "Compact mini excavator hire from 0.8T to 1.7T. Perfect for tight access residential work. Next-day delivery across Sydney.",
+    description: "Compact mini excavator hire from 0.8T to 1.7T. Perfect for tight access residential work. Book before 12pm for guaranteed next-day delivery across Sydney.",
     longDescription: "Mini excavators are the go-to machine for residential earthworks, pool excavation, landscaping, and tight access jobs. BuildHire's mini excavator fleet includes 0.8T, 1T, and 1.7T Yanmar and Kubota machines, all rubber-tracked, low ground pressure, and with tracks that pull in to between 680mm and 950mm for gates and side access.",
     equipmentFilter: "Excavators",
     sizeFilter: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"]
@@ -178,13 +179,13 @@ const itemListSchema = {
         </h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { icon: "🚛", title: "Sydney Delivery", desc: "Delivery across Sydney, subject to availability." },
-            { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Late-Model Fleet", desc: "Low-hour Yanmar and Kubota machines serviced to the highest standards." },
-            { icon: "📞", title: "7-Day Support", desc: "Our team is available 7 days a week to help with bookings and on-site support." }
+            { icon: "truck", title: "Sydney Delivery", desc: "Book before 12pm for guaranteed next-day delivery across Sydney." },
+            { icon: "price", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "fleet", title: "Late-Model Fleet", desc: "Low-hour Yanmar and Kubota machines serviced to the highest standards." },
+            { icon: "phone", title: "7-Day Support", desc: "Our team is available 7 days a week to help with bookings and on-site support." }
           ].map(card => (
             <div class="text-center p-6 bg-white rounded-xl shadow-sm">
-              <div class="text-4xl mb-3">{card.icon}</div>
+              <WhyIcon name={card.icon} />
               <h3 class="font-bold text-[var(--color-text)] mb-2">{card.title}</h3>
               <p class="text-sm text-[var(--color-text-muted)]">{card.desc}</p>
             </div>

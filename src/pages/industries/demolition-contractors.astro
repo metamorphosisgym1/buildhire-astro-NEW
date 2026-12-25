@@ -1,8 +1,10 @@
 ---
+import { machineLinks } from '../../lib/machineLinks';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+const link = machineLinks();
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -76,7 +78,7 @@ const faqSchema = {
         <div class="text-center mb-10">
           <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Demolition Specialists</span>
           <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Demolition Contractors in Sydney</h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Demolition excavation, material removal, and site clearing: the right machine for every demolition project. From <strong class="text-[var(--color-primary)]">$374/day</strong>, next-day delivery across Sydney.</p>
+          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Excavator hire in Sydney for demolition contractors: demolition excavation, material removal and site clearing. Dry hire from <strong class="text-[var(--color-primary)]">$374/day</strong>, next-day delivery across Sydney.</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">Get Instant Pricing →</a>
             <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
@@ -92,7 +94,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Residential Demolition Excavation</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 3.5T or 5.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('3.5T or 5.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Excavate and remove demolished material from residential demolition sites. The 3.5T handles standard residential blocks; the 5.5T for larger volumes.</p>
               </div>
             </div>
@@ -100,7 +102,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Commercial Demolition Support</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 14.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('14.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Material removal, site clearing, and excavation support for commercial demolition projects. The 14.5T provides the power and reach for larger sites.</p>
               </div>
             </div>
@@ -108,7 +110,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Slab & Footing Removal</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 3.5T or 5.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('3.5T or 5.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Break up and remove existing concrete slabs, footings, and foundations. A hydraulic breaker attachment is available. Call to enquire.</p>
               </div>
             </div>
@@ -116,7 +118,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Site Clearing & Vegetation Removal</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 3.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('3.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Clear vegetation, remove stumps, and prepare sites for new construction following demolition. The 3.5T is the standard choice for residential site clearing.</p>
               </div>
             </div>
@@ -133,7 +135,7 @@ const faqSchema = {
             </div>
           <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">Does BuildHire have a hydraulic breaker attachment for concrete demolition?</h3>
-              <p class="text-[var(--color-text-muted)] leading-relaxed">Yes, a hydraulic breaker (rock hammer) attachment is available for concrete breaking and rock excavation. See our <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">rock breaker hire</a> rates by machine size. Call 1300 157 882 to check availability and pricing for your project.</p>
+              <p class="text-[var(--color-text-muted)] leading-relaxed">Yes, a hydraulic breaker (rock hammer) attachment is available for concrete breaking and rock excavation. See our <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">rock breaker hire</a> rates by machine size. Call <a href="tel:1300157882" class="underline font-semibold whitespace-nowrap">1300 157 882</a> to check availability and pricing for your project.</p>
             </div>
           <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">What excavator do I need to clear a block?</h3>

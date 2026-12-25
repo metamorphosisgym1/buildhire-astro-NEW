@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { PICK_EVENT, takePick } from "../lib/pickMachine";
-import { isAustralianMobile, newEventId, outsidePhoneHours, SEND_FAILED, sendLead } from "../lib/sendLead";
+import { isAustralianMobile, newEventId, outsidePhoneHours, CALL_BACK, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 // Custom SVG icon components
 const ExcavatorIcon = ({ size = 28, className = "" }: { size?: number; className?: string }) => (
@@ -240,6 +240,9 @@ export default function BookingCalculator() {
     weeklyRate > 0 && weeks > 0
       ? weeks * weeklyRate + remainingDays * (selectedMachine?.rate ?? 0)
       : (selectedMachine?.rate ?? 0) * days;
+
+  // A part week can cost more than the full week, so say what the full week costs. The cap itself waits on the owner (portal c0ad208e).
+  const weekIsCheaper = weeklyRate > 0 && remainingDays * (selectedMachine?.rate ?? 0) > weeklyRate;
 
   // Sends the booking to GHL through the same route as the /hire-now/ form (WhatsApp retired 28 Nov 2026).
   const handleSendBooking = async () => {
@@ -545,6 +548,7 @@ export default function BookingCalculator() {
                     <span className="text-muted-foreground">Delivery & Collection</span>
                     <span className="font-medium text-foreground">Price on request</span>
                   </div>
+                  {weekIsCheaper && <p className="mt-2 text-foreground">A full 7 day week is {money(weeklyRate)}.</p>}
                 </div>
               )}
 
@@ -592,9 +596,9 @@ export default function BookingCalculator() {
                   <span className="text-muted-foreground">Equipment</span>
                   <span className="font-medium text-foreground text-right max-w-[60%]">{renderEquipmentName(machine)}</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex justify-between gap-4">
                   <span className="text-muted-foreground">Dates</span>
-                  <span className="font-medium text-foreground">{formatDate(startDate)} to {formatDate(endDate)}</span>
+                  <span className="font-medium text-foreground text-right">{formatDate(startDate)} to {formatDate(endDate)}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Duration</span>
@@ -604,6 +608,7 @@ export default function BookingCalculator() {
                   <span className="text-muted-foreground">Est. Hire Cost</span>
                   <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} incl GST</span>
                 </div>
+                {weekIsCheaper && <p className="text-foreground">A full 7 day week is {money(weeklyRate)}.</p>}
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Delivery Suburb</span>
                   <span className="font-medium text-foreground">{suburb}</span>
@@ -647,6 +652,7 @@ export default function BookingCalculator() {
                       Please enter an Australian mobile, for example 0412 345 678.
                     </p>
                   )}
+                  <p className="text-sm text-muted-foreground mt-1">So we can call you to confirm your dates and price.</p>
                 </div>
                 <div>
                   <label htmlFor="found-us" className="label-text text-xs text-muted-foreground mb-2 block">How did you find us? (optional)</label>
@@ -696,6 +702,7 @@ export default function BookingCalculator() {
                   {sending ? "Sending..." : "Check Dates and Book"}
                 </button>
               </div>
+              <p className="text-sm font-medium text-foreground mt-3 text-center">{CALL_BACK}</p>
               {sendFailed && (
                 <p role="alert" className="text-sm text-destructive mt-3 text-center">
                   <a href="tel:1300157882" className="underline font-semibold">{SEND_FAILED}</a>

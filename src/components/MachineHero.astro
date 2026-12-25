@@ -5,11 +5,13 @@ import GoogleTextReviewCard from './GoogleTextReviewCard.astro';
 import { googleProfileUrl, googleReviewCount } from '../data/googleReviews';
 interface Props {
   h1: string;
-  machine: string; // equipmentData name, sent with the lead
+  machine?: string; // equipmentData name, sent with the lead
   review: { name: string; date: string; text: string };
-  image?: { src: string; alt: string; w: number; h: number };
+  image?: { src: string; alt: string; w: number; h: number; whole?: boolean }; // whole: show the full photo on phones too
+  // Mini dumper and attachment pages: passed on to the form.
+  form?: { attachments?: boolean; rateName?: string };
 }
-const { h1, machine, review, image } = Astro.props;
+const { h1, machine, review, image, form = {} } = Astro.props;
 ---
 <section class="bg-[var(--color-bg)] pt-32 pb-16">
   <div class="max-w-6xl mx-auto px-6 grid gap-8 lg:gap-x-12 lg:gap-y-6 lg:grid-cols-2 lg:grid-rows-[auto_1fr] items-start">
@@ -25,10 +27,11 @@ const { h1, machine, review, image } = Astro.props;
     </div>
     <div class="lg:col-start-2 lg:row-start-1 lg:row-span-2">
       <div id="form" class="scroll-mt-32 rounded-2xl border border-[hsl(var(--border))]">
-        <HireNowForm client:load machine={machine} cta="Check Dates and Price" formName="machine_page" />
+        <HireNowForm client:load machine={machine} cta="Check Dates and Price" formName="machine_page" {...form} />
       </div>
       <div class="mt-6"><GoogleTextReviewCard {...review} /></div>
     </div>
-    {image && <img src={image.src} alt={image.alt} width={image.w} height={image.h} class="lg:col-start-1 lg:row-start-2 w-full h-48 sm:h-72 lg:h-auto object-cover rounded-xl" />}
+    {image && <img src={image.src} alt={image.alt} width={image.w} height={image.h} class:list={["lg:col-start-1 lg:row-start-2 w-full lg:h-auto object-cover rounded-xl", image.whole ? "h-auto" : "h-48 sm:h-72"]} />}
+    {Astro.slots.has('below') && <div class="lg:col-start-1 lg:row-start-2"><slot name="below" /></div>}
   </div>
 </section>

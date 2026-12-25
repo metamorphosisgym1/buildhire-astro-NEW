@@ -1,4 +1,6 @@
 ---
+import { hasNextDay } from '../../../../lib/nextDay';
+import { telLink } from '../../../../lib/telLink';
 import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
@@ -104,7 +106,7 @@ const faqSchema = {
         </nav>
 
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-6">
-          📍 {location.name}, {location.region}
+          {location.name}, {location.region}
         </div>
 
         <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-6">
@@ -167,7 +169,7 @@ const faqSchema = {
           {useCase.faqs.map(faq => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{faq.q}</h3>
-              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed">{faq.a}</p>
+              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed" set:html={telLink(faq.a)} />
             </div>
           ))}
         </div>
@@ -181,7 +183,7 @@ const faqSchema = {
           Ready to Book Your {item.shortName} in {location.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg">
-          Book online in 60 seconds or call us for an instant quote. Delivery across {location.region}, subject to availability.
+          Book online in 60 seconds or call us for an instant quote. {hasNextDay(item.slug, location) ? `Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed.` : `Delivery is subject to availability across ${location.region}.`}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">

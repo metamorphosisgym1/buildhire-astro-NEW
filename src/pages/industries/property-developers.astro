@@ -1,8 +1,10 @@
 ---
+import { machineLinks } from '../../lib/machineLinks';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+const link = machineLinks();
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -75,7 +77,7 @@ const faqSchema = {
         <div class="text-center mb-10">
           <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Property Developer Specialists</span>
           <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Property Developers in Sydney</h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Multi-stage excavation, bulk earthworks, and site management for residential and commercial development projects. Fleet from 3.5T to 14.5T. Trade rates for ongoing projects.</p>
+          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Excavator hire in Sydney for property developers: multi-stage excavation, bulk earthworks and site management on residential and commercial projects. Machines from 3.5T to 14.5T. Trade rates for ongoing projects.</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">Get Instant Pricing →</a>
             <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
@@ -91,7 +93,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Subdivision Site Preparation</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 14.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('14.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Bulk earthworks for subdivision sites: stripping, cut and fill, and preparation for multiple dwelling footprints. The 14.5T is the standard choice for medium-density residential subdivisions.</p>
               </div>
             </div>
@@ -99,7 +101,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Basement & Carpark Excavation</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 14.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('14.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Excavate basement levels and carpark structures for apartment and commercial developments. Deep excavation in urban sites requires careful planning. Call us to discuss.</p>
               </div>
             </div>
@@ -107,7 +109,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Multi-Dwelling Footings</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 5.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('5.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Footings excavation for duplex, townhouse, and apartment developments. The 5.5T handles standard residential footings and deeper or wider commercial footings.</p>
               </div>
             </div>
@@ -115,7 +117,7 @@ const faqSchema = {
               <span class="text-[var(--color-primary)] font-bold text-xl mt-1">→</span>
               <div>
                 <h3 class="font-bold text-[var(--color-text)] mb-1">Retaining Wall Construction</h3>
-                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: 5.5T or 14.5T</p>
+                <p class="text-sm text-[var(--color-primary)] font-semibold mb-1">Recommended: <Fragment set:html={link('5.5T or 14.5T')} /></p>
                 <p class="text-sm text-[var(--color-text-muted)]">Large retaining wall excavation and construction for development sites with significant level changes. The 14.5T handles the heavy earthworks on larger sites.</p>
               </div>
             </div>
@@ -128,7 +130,7 @@ const faqSchema = {
         <div class="space-y-6">
           <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">Does BuildHire offer trade rates for property developers in Sydney?</h3>
-              <p class="text-[var(--color-text-muted)] leading-relaxed">Yes. Weekly rates are available for property developers with ongoing projects. We work with developers across Greater Sydney on multi-stage projects. Call 1300 157 882 to discuss pricing for your development.</p>
+              <p class="text-[var(--color-text-muted)] leading-relaxed">Yes. Weekly rates are available for property developers with ongoing projects. We work with developers across Greater Sydney on multi-stage projects. Call <a href="tel:1300157882" class="underline font-semibold whitespace-nowrap">1300 157 882</a> to discuss pricing for your development.</p>
             </div>
           <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">What is the largest excavator BuildHire has available in Sydney?</h3>

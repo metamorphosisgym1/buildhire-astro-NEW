@@ -1,4 +1,6 @@
 ---
+import { hasNextDay } from '../../../../lib/nextDay';
+import { telLink } from '../../../../lib/telLink';
 import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
@@ -97,7 +99,7 @@ const faqSchema = {
         </nav>
 
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-8">
-          ❓ Frequently Asked Question
+          Frequently Asked Question
         </div>
 
         <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-text)] mb-8 leading-tight">
@@ -105,12 +107,7 @@ const faqSchema = {
         </h1>
 
         <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 mb-10">
-          <div class="flex gap-4">
-            <div class="text-3xl">💡</div>
-            <div class="text-xl text-[var(--color-text)] leading-relaxed">
-              {faq.a}
-            </div>
-          </div>
+          <div class="text-xl text-[var(--color-text)] leading-relaxed" set:html={telLink(faq.a)} />
         </div>
 
         <!-- Context about the machine -->
@@ -136,7 +133,7 @@ const faqSchema = {
           Ready to Book Your {item.shortName} in {location.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg">
-          Share your site and hire details online or call us for a quote. Delivery is subject to availability across {location.region}.
+          Share your site and hire details online or call us for a quote. {hasNextDay(item.slug, location) ? `Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed.` : `Delivery is subject to availability across ${location.region}.`}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">

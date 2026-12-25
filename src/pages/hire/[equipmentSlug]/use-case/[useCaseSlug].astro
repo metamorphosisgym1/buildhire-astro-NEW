@@ -1,4 +1,6 @@
 ---
+import { telLink } from '../../../../lib/telLink';
+import WhyIcon from '../../../../components/WhyIcon.astro';
 import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
@@ -19,8 +21,12 @@ export async function getStaticPaths() {
 }
 
 const { item, useCase } = Astro.props;
+// Every excavator, 0.8T to 14.5T, carries the next-day guarantee across Sydney (Murphy, 20 Dec 2026). The mini dumper does not.
+const nextDay = item.slug.endsWith('excavator');
+const delivery = nextDay ? "Book before 12pm for guaranteed next-day delivery across Sydney." : "Delivery across Sydney, quoted for your site.";
 const title = `${item.shortName} Hire for ${useCase.name} | From ${item.price} | BuildHire`;
-const description = `Hire a ${item.shortName.toLowerCase()} for ${useCase.name.toLowerCase()} in Sydney. BuildHire offers late-model ${item.shortName.toLowerCase()} from ${item.price} with delivery across Sydney, subject to availability.`;
+const machineName = item.shortName.replace(/ (Mini )?Excavator$/, (m) => m.toLowerCase());
+const description = `Hire a ${machineName} for ${useCase.name.toLowerCase()} in Sydney from ${item.price}. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : delivery}`;
 const canonicalPath = `/hire/${item.slug}/use-case/${useCase.slug}/`;
 
 // Top 6 locations for internal linking
@@ -100,7 +106,7 @@ const faqSchema = {
           {item.shortName} Hire for {useCase.name}
         </h1>
         <p class="text-white/70 text-xl mb-8 max-w-2xl">
-          {useCase.description} BuildHire supplies late-model {item.shortName.toLowerCase()} from {item.price} with delivery across Sydney, subject to availability.
+          {useCase.description} BuildHire supplies a late-model {machineName} from {item.price}. {delivery}
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
@@ -145,13 +151,13 @@ const faqSchema = {
         </p>
         <div class="grid sm:grid-cols-2 gap-6">
           {[
-            { icon: "⚡", title: "Purpose-Built Performance", desc: `The ${item.shortName} delivers the power and precision needed for ${useCase.name.toLowerCase()} work.` },
-            { icon: "🚛", title: "Sydney Delivery", desc: "Delivery across Sydney, subject to availability." },
-            { icon: "💰", title: `From ${item.price}`, desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Late-Model Fleet", desc: "All machines are regularly serviced and maintained to the highest standards." }
+            { icon: "power", title: "Purpose-Built Performance", desc: `The ${item.shortName} delivers the power and precision needed for ${useCase.name.toLowerCase()} work.` },
+            { icon: "truck", title: "Sydney Delivery", desc: delivery },
+            { icon: "price", title: `From ${item.price}`, desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "fleet", title: "Late-Model Fleet", desc: "All machines are regularly serviced and maintained to the highest standards." }
           ].map(card => (
             <div class="bg-white rounded-xl p-6 shadow-sm">
-              <div class="text-3xl mb-3">{card.icon}</div>
+              <WhyIcon name={card.icon} left />
               <h3 class="font-bold text-[var(--color-text)] mb-2">{card.title}</h3>
               <p class="text-sm text-[var(--color-text-muted)]">{card.desc}</p>
             </div>
@@ -187,7 +193,7 @@ const faqSchema = {
           {useCase.faqs.map(faq => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{faq.q}</h3>
-              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed">{faq.a}</p>
+              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed" set:html={telLink(faq.a)} />
             </div>
           ))}
         </div>
@@ -201,7 +207,7 @@ const faqSchema = {
           Ready to Hire a {item.shortName} for {useCase.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg">
-          Book online in 60 seconds or call us for an instant quote. Delivery across Sydney, subject to availability.
+          Book online in 60 seconds or call us for an instant quote. {delivery}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">
