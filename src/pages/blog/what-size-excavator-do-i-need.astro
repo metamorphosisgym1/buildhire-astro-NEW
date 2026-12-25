@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import '../../styles/guide.css';
+import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 const articleSchema = {
   "@context": "https://schema.org",
@@ -109,30 +111,31 @@ const breadcrumbSchema = {
         </nav>
         <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">What Size Excavator Do I Need?</h1>
         <p class="text-xl text-[var(--color-text-muted)] mb-6">A Sydney tradesman's guide to matching the right machine to every job, from tight residential access to major civil earthworks.</p>
+        <HeroActions class="mb-6" />
         <p class="text-sm text-[var(--color-text-muted)]">By BuildHire · Updated December 2026 · 6 min read</p>
       </div>
     </section>
-    <article class="max-w-3xl mx-auto px-6 py-10 prose prose-lg">
+    <article class="max-w-3xl mx-auto px-6 py-10 guide-body">
       <p>Choosing the wrong excavator size is one of the most common and costly mistakes on Sydney job sites. Too small and you're making twice as many passes, burning twice the time. Too large and you can't fit through the access, or you're paying for power you don't need. This guide cuts through the confusion with a direct job-type-to-machine match for every common Sydney project.</p>
 
       <h2>The Quick Reference Table</h2>
-      <div class="not-prose overflow-x-auto mb-8">
-        <table class="w-full text-sm border border-gray-200">
+      <div class="overflow-x-auto mb-8">
+        <table class="w-full text-sm sm:text-base border border-gray-200">
           <thead class="bg-[var(--color-primary)] text-white">
             <tr>
-              <th class="p-3 text-left">Job Type</th>
-              <th class="p-3 text-left">Recommended Machine</th>
-              <th class="p-3 text-left">Rate from</th>
+              <th class="p-2 sm:p-3 text-left">Job Type</th>
+              <th class="p-2 sm:p-3 text-left">Recommended Machine</th>
+              <th class="p-2 sm:p-3 text-left">Rate from</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="border-b border-gray-100"><td class="p-3">Tight access: side passage, narrow gate</td><td class="p-3 font-semibold">0.8T Mini</td><td class="p-3">$220/day</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-3">Garden beds, small drainage, planting</td><td class="p-3 font-semibold">1T Mini</td><td class="p-3">$220/day</td></tr>
-            <tr class="border-b border-gray-100"><td class="p-3">Residential footings, small retaining walls</td><td class="p-3 font-semibold">1.7T Mini</td><td class="p-3">$225.50/day</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-3">Bulk earthworks, site prep, house demolition</td><td class="p-3 font-semibold">3.5T</td><td class="p-3">$374/day</td></tr>
-            <tr class="border-b border-gray-100"><td class="p-3">Pool excavation, deeper footings, drainage</td><td class="p-3 font-semibold">5.5T</td><td class="p-3">$407/day</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-3">Basement excavation, civil infrastructure</td><td class="p-3 font-semibold">8T</td><td class="p-3">Coming soon</td></tr>
-            <tr class="border-b border-gray-100"><td class="p-3">Large commercial earthworks, major development</td><td class="p-3 font-semibold">14.5T</td><td class="p-3">$539/day</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Tight access: side passage, narrow gate</td><td class="p-2 sm:p-3 font-semibold">0.8T Mini</td><td class="p-2 sm:p-3">$220/day</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-2 sm:p-3">Garden beds, small drainage, planting</td><td class="p-2 sm:p-3 font-semibold">1T Mini</td><td class="p-2 sm:p-3">$220/day</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Residential footings, small retaining walls</td><td class="p-2 sm:p-3 font-semibold">1.7T Mini</td><td class="p-2 sm:p-3">$225.50/day</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-2 sm:p-3">Bulk earthworks, site prep, house demolition</td><td class="p-2 sm:p-3 font-semibold">3.5T</td><td class="p-2 sm:p-3">$374/day</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Pool excavation, deeper footings, drainage</td><td class="p-2 sm:p-3 font-semibold">5.5T</td><td class="p-2 sm:p-3">$407/day</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-2 sm:p-3">Basement excavation, civil infrastructure</td><td class="p-2 sm:p-3 font-semibold">8T</td><td class="p-2 sm:p-3">Coming soon</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Large commercial earthworks, major development</td><td class="p-2 sm:p-3 font-semibold">14.5T</td><td class="p-2 sm:p-3">$539/day</td></tr>
           </tbody>
         </table>
       </div>
@@ -153,16 +156,16 @@ const breadcrumbSchema = {
 
       <h2>Mini Excavator or Full-Size Excavator?</h2>
       <p>A mini excavator weighs under 6 tonnes. A full-size excavator weighs 6 tonnes or more. Pick a mini when access is tight or the job is around a house. Pick a full-size machine for bulk earthworks on an open site.</p>
-      <div class="not-prose overflow-x-auto mb-8">
-        <table class="w-full text-sm border border-gray-200">
+      <div class="overflow-x-auto mb-8">
+        <table class="w-full text-base border border-gray-200">
           <thead class="bg-[var(--color-primary)] text-white">
-            <tr><th class="p-3 text-left"><span class="sr-only">Point</span></th><th class="p-3 text-left">Mini (0.8T to 5.5T)</th><th class="p-3 text-left">Full-size (14.5T)</th></tr>
+            <tr><th class="p-2 sm:p-3 text-left"><span class="sr-only">Point</span></th><th class="p-2 sm:p-3 text-left">Mini (0.8T to 5.5T)</th><th class="p-2 sm:p-3 text-left">Full-size (14.5T)</th></tr>
           </thead>
           <tbody>
-            <tr class="border-b border-gray-100"><th scope="row" class="p-3 text-left font-semibold">Width</th><td class="p-3">About 680mm (0.8T, tracks in) to 1,990mm (5.5T)</td><td class="p-3">About 2,490mm</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><th scope="row" class="p-3 text-left font-semibold">Day rate</th><td class="p-3">$220 to $407, incl GST</td><td class="p-3">$539</td></tr>
-            <tr class="border-b border-gray-100"><th scope="row" class="p-3 text-left font-semibold">Best for</th><td class="p-3">Houses, landscaping, trenches, light commercial</td><td class="p-3">Commercial, civil, bulk earthworks</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><th scope="row" class="p-3 text-left font-semibold">NSW licence</th><td class="p-3">None. White Card on a construction site</td><td class="p-3">None. White Card on a construction site</td></tr>
+            <tr class="border-b border-gray-100"><th scope="row" class="p-2 sm:p-3 text-left font-semibold">Width</th><td class="p-2 sm:p-3">About 680mm (0.8T, tracks in) to 1,990mm (5.5T)</td><td class="p-2 sm:p-3">About 2,490mm</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><th scope="row" class="p-2 sm:p-3 text-left font-semibold">Day rate</th><td class="p-2 sm:p-3">$220 to $407, incl GST</td><td class="p-2 sm:p-3">$539</td></tr>
+            <tr class="border-b border-gray-100"><th scope="row" class="p-2 sm:p-3 text-left font-semibold">Best for</th><td class="p-2 sm:p-3">Houses, landscaping, trenches, light commercial</td><td class="p-2 sm:p-3">Commercial, civil, bulk earthworks</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><th scope="row" class="p-2 sm:p-3 text-left font-semibold">NSW licence</th><td class="p-2 sm:p-3">None. White Card on a construction site</td><td class="p-2 sm:p-3">None. White Card on a construction site</td></tr>
           </tbody>
         </table>
       </div>
@@ -170,7 +173,7 @@ const breadcrumbSchema = {
       <h2>Not Sure? Call Us</h2>
       <p>If you're unsure which machine is right for your job, call BuildHire on <a href="tel:1300157882">1300 157 882</a>. We'll ask three questions (job type, access width, and dig depth) and give you a straight answer. We'd rather you book the right machine than the most expensive one.</p>
 
-      <div class="not-prose bg-[var(--color-primary)] rounded-xl p-8 text-center mt-10">
+      <div class="bg-[var(--color-primary)] rounded-xl p-8 text-center mt-10">
         <h3 class="text-2xl font-bold text-white mb-3">Book the Right Machine Today</h3>
         <p class="text-white/80 mb-6">Instant pricing. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">

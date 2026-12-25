@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import '../../styles/guide.css';
+import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 const articleSchema = {
   "@context": "https://schema.org",
@@ -85,28 +87,29 @@ const breadcrumbSchema = {
         </nav>
         <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Landscapers in Sydney</h1>
         <p class="text-xl text-[var(--color-text-muted)] mb-6">The complete guide to selecting and booking the right excavator for retaining walls, drainage, terracing, and garden construction across Sydney.</p>
+        <HeroActions class="mb-6" />
         <p class="text-sm text-[var(--color-text-muted)]">By BuildHire · Updated December 2026 · 5 min read</p>
       </div>
     </section>
-    <article class="max-w-3xl mx-auto px-6 py-10 prose prose-lg">
+    <article class="max-w-3xl mx-auto px-6 py-10 guide-body">
       <p>Landscaping in Sydney covers a huge range of job types, from a simple garden bed on a flat block in the Inner West to a major terraced retaining wall system on a sloped Hills District property. The right excavator for each job is very different, and booking the wrong machine is one of the most common ways landscapers lose margin on a project. This guide covers the full range of landscaping applications and matches each to the right BuildHire machine.</p>
 
       <h2>Machine Selection by Landscaping Job Type</h2>
-      <div class="not-prose overflow-x-auto mb-8">
-        <table class="w-full text-sm border border-gray-200">
+      <div class="overflow-x-auto mb-8">
+        <table class="w-full text-sm sm:text-base border border-gray-200">
           <thead class="bg-[var(--color-primary)] text-white">
             <tr>
-              <th class="p-3 text-left">Job Type</th>
-              <th class="p-3 text-left">Recommended Machine</th>
-              <th class="p-3 text-left">Why</th>
+              <th class="p-2 sm:p-3 text-left">Job Type</th>
+              <th class="p-2 sm:p-3 text-left">Recommended Machine</th>
+              <th class="p-2 sm:p-3 text-left">Why</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="border-b border-gray-100"><td class="p-3">Garden beds, planting, small drainage</td><td class="p-3 font-semibold">1T Mini ($220/day)</td><td class="p-3">Minimal ground disturbance, fits through standard gates</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-3">Retaining walls up to 1.2m, residential drainage</td><td class="p-3 font-semibold">1.7T Mini ($225.50/day)</td><td class="p-3">More power for clay soils, 2,210mm dig depth</td></tr>
-            <tr class="border-b border-gray-100"><td class="p-3">Retaining walls 1.2 to 2m, terracing, earthmoving</td><td class="p-3 font-semibold">3.5T ($374/day)</td><td class="p-3">3,250mm dig depth, 18.9kW, handles heavy clay</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-3">Major terracing, large commercial landscaping</td><td class="p-3 font-semibold">5.5T ($407/day)</td><td class="p-3">3,900mm depth, 0.16m³ bucket, faster on large volumes</td></tr>
-            <tr class="border-b border-gray-100"><td class="p-3">Tight access: side passage under 900mm</td><td class="p-3 font-semibold">0.8T Mini ($220/day)</td><td class="p-3">Tracks pull in to about 680mm, fits through narrow gates</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Garden beds, planting, small drainage</td><td class="p-2 sm:p-3 font-semibold">1T Mini ($220/day)</td><td class="p-2 sm:p-3">Minimal ground disturbance, fits through standard gates</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-2 sm:p-3">Retaining walls up to 1.2m, residential drainage</td><td class="p-2 sm:p-3 font-semibold">1.7T Mini ($225.50/day)</td><td class="p-2 sm:p-3">More power for clay soils, 2,210mm dig depth</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Retaining walls 1.2 to 2m, terracing, earthmoving</td><td class="p-2 sm:p-3 font-semibold">3.5T ($374/day)</td><td class="p-2 sm:p-3">3,250mm dig depth, 18.9kW, handles heavy clay</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-2 sm:p-3">Major terracing, large commercial landscaping</td><td class="p-2 sm:p-3 font-semibold">5.5T ($407/day)</td><td class="p-2 sm:p-3">3,900mm depth, 0.16m³ bucket, faster on large volumes</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3">Tight access: side passage under 900mm</td><td class="p-2 sm:p-3 font-semibold">0.8T Mini ($220/day)</td><td class="p-2 sm:p-3">Tracks pull in to about 680mm, fits through narrow gates</td></tr>
           </tbody>
         </table>
       </div>
@@ -143,7 +146,7 @@ const breadcrumbSchema = {
       <h3>How much does excavator hire cost for landscaping in Sydney?</h3>
       <p>BuildHire's mini excavators start from $220/day (0.8T) to $225.50/day (1.7T) for residential landscaping jobs. Delivery and collection are quoted for your site. For larger landscaping jobs requiring a 3.5T, the rate is $374/day.</p>
 
-      <div class="not-prose bg-[var(--color-primary)] rounded-xl p-8 text-center mt-10">
+      <div class="bg-[var(--color-primary)] rounded-xl p-8 text-center mt-10">
         <h3 class="text-2xl font-bold text-white mb-3">Book Your Landscaping Machine</h3>
         <p class="text-white/80 mb-6">Mini excavators from $220/day. Book before 12pm for guaranteed next-day delivery across Sydney.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">

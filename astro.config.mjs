@@ -4,7 +4,8 @@ import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { join } from 'node:path';
+import { join, relative } from 'node:path';
+import { keepsDeadline, keepsNextDay } from './src/lib/nextDayCover.mjs';
 
 import { execSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
@@ -66,30 +67,15 @@ function deliveryCopyGuard() {
     name: 'buildhire-delivery-copy-guard',
     hooks: {
       'astro:build:done': async ({ dir }) => {
-        const files = await htmlFiles(fileURLToPath(dir));
+        const root = fileURLToPath(dir);
+        const files = await htmlFiles(root);
         for (const file of files) {
           // The ads landing page carries Will's confirmed next-day wording (27 Oct and 9 Nov 2026).
           // The /book/ machine pages carry the same confirmed wording (1.7T, 3.5T, 5.5T only).
-          const unixPath = file.replace(/\\/g, '/');
-          if (unixPath.endsWith('/hire-now/index.html') || unixPath.includes('/book/')) continue;
-          // The /service-areas/ hub and Sydney suburb pages keep "next-day delivery": Murphy 30 Nov 2026, the guarantee is true and is not softened.
-          // Wollongong keeps it too: Will confirmed 6 Dec 2026 (portal 405c4ccf), shipped 21 Dec 2026 (Q-2026-12-18-6).
-          // The 0.8T, 1T, 1.7T, 3.5T and 5.5T equipment pages keep it too (CL-2026-12-15-4; 0.8T and 1T confirmed by Will 6 Dec 2026, portal 405c4ccf; 14.5T confirmed by Murphy 20 Dec 2026).
-          // The mini excavator hub lists only the 0.8T, 1.7T and 3.5T, so it keeps it as well (Q-2026-12-18-7, 21 Dec 2026).
-          const keepNextDay = /\/service-areas\/([^/]+\/)?index\.html$/.test(unixPath)
-            || /\/equipment\/(08t-mini|1t-mini|17t-mini|35t|55t|145t|mini)-excavator-hire-sydney\/index\.html$/.test(unixPath)
-            // Home, blog, FAQ and answer pages keep it from 24 Dec 2026: every line there now matches Will's cover (PL-011).
-            || /\/(blog|faq|answers)\/([^/]+\/)?index\.html$/.test(unixPath)
-            // Industry pages, the shared header bar and the Sydney /hire/<machine>/<suburb>/ pages keep it from 24 Dec 2026
-            // (0.8T to 14.5T, Murphy 20 Dec 2026). The /hire/ template itself leaves it off for regional towns.
-            || /\/(industries|about-us)\/([^/]+\/)?index\.html$/.test(unixPath)
-            || /\/hire\/[^/]+\/[^/]+\/index\.html$/.test(unixPath)
-            // Excavator use case pages and the two excavator category pages (0.8T to 5.5T) keep it from 26 Dec 2026, same cover. The mini dumper is not in the guarantee.
-            || /\/hire\/[^/]*excavator\/use-case\/[^/]+\/index\.html$/.test(unixPath)
-            || /\/category\/(mini-)?excavators\/index\.html$/.test(unixPath)
-            || unixPath === join(fileURLToPath(dir), 'index.html').replace(/\\/g, '/');
-          // 'Book by 12pm for next-day delivery to <suburb>' stays on the area pages, bar the four outer towns Will has not confirmed.
-          const keepDeadline = /\/service-areas\/(?!appin|picton|richmond|windsor)[^/]+\/index\.html$/.test(unixPath);
+          const path = '/' + relative(root, file).replace(/\\/g, '/').replace(/index\.html$/, '');
+          if (path === '/hire-now/' || path.startsWith('/book/')) continue;
+          const keepNextDay = keepsNextDay(path);
+          const keepDeadline = keepsDeadline(path);
           const html = await readFile(file, 'utf8');
           // Phrase swaps are safe anywhere. The sentence rewrites only run on
           // visible body text, never on <head> (titles, meta) or <script>

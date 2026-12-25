@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import '../../styles/guide.css';
+import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 const articleSchema = {
   "@context": "https://schema.org",
@@ -85,10 +87,11 @@ const breadcrumbSchema = {
         </nav>
         <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Pool Builders in Sydney</h1>
         <p class="text-xl text-[var(--color-text-muted)] mb-6">The right machine, access requirements, soil considerations, and pricing: everything Sydney pool builders need to know before booking.</p>
+        <HeroActions class="mb-6" />
         <p class="text-sm text-[var(--color-text-muted)]">By BuildHire · Updated December 2026 · 5 min read</p>
       </div>
     </section>
-    <article class="max-w-3xl mx-auto px-6 py-10 prose prose-lg">
+    <article class="max-w-3xl mx-auto px-6 py-10 guide-body">
       <p>Pool excavation is one of the most common jobs BuildHire's machines are booked for across Sydney. Done right, a standard residential pool excavation takes one to two days with the right machine. With the wrong machine, access plan or soil assessment, it can take twice as long and cost significantly more. This guide is written specifically for pool builders and owner-builders managing their own excavation in Sydney.</p>
 
       <h2>The Right Machine for Pool Excavation</h2>
@@ -110,18 +113,18 @@ const breadcrumbSchema = {
 
       <h2>Pricing for Pool Builders</h2>
       <p>BuildHire's pool excavation pricing is straightforward:</p>
-      <div class="not-prose overflow-x-auto mb-6">
-        <table class="w-full text-sm border border-gray-200">
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full text-base border border-gray-200">
           <thead class="bg-[var(--color-primary)] text-white">
             <tr>
-              <th class="p-3 text-left">Machine</th>
-              <th class="p-3 text-left">Daily Rate (incl GST)</th>
-              <th class="p-3 text-left">Best For</th>
+              <th class="p-2 sm:p-3 text-left">Machine</th>
+              <th class="p-2 sm:p-3 text-left">Daily Rate (incl GST)</th>
+              <th class="p-2 sm:p-3 text-left">Best For</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="border-b border-gray-100"><td class="p-3 font-semibold">5.5T Excavator</td><td class="p-3">$407/day</td><td class="p-3">Standard residential pools with access wider than about 1,990mm</td></tr>
-            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-3 font-semibold">3.5T Excavator</td><td class="p-3">$374/day</td><td class="p-3">Tight access sites: gate too narrow for the 5.5T but wider than about 1,740mm</td></tr>
+            <tr class="border-b border-gray-100"><td class="p-2 sm:p-3 font-semibold">5.5T Excavator</td><td class="p-2 sm:p-3">$407/day</td><td class="p-2 sm:p-3">Standard residential pools with access wider than about 1,990mm</td></tr>
+            <tr class="border-b border-gray-100 bg-gray-50"><td class="p-2 sm:p-3 font-semibold">3.5T Excavator</td><td class="p-2 sm:p-3">$374/day</td><td class="p-2 sm:p-3">Tight access sites: gate too narrow for the 5.5T but wider than about 1,740mm</td></tr>
           </tbody>
         </table>
       </div>
@@ -131,7 +134,7 @@ const breadcrumbSchema = {
       <p>Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. If you manage more than one site, call to discuss a weekly booking arrangement. We can hold machines for regular customers.</p>
       <p>Always confirm soil conditions and access width before booking. If you're unsure, call <a href="tel:1300157882" class="underline font-semibold whitespace-nowrap">1300 157 882</a> and we'll help you select the right machine. Getting the machine selection right the first time saves a day of hire and a delivery charge.</p>
 
-      <div class="not-prose bg-[var(--color-primary)] rounded-xl p-8 text-center mt-10">
+      <div class="bg-[var(--color-primary)] rounded-xl p-8 text-center mt-10">
         <h3 class="text-2xl font-bold text-white mb-3">Book Your Pool Excavation Machine</h3>
         <p class="text-white/80 mb-6">5.5T from $407/day. Book before 12pm for guaranteed next-day delivery across Sydney.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">

@@ -3,6 +3,7 @@ import { telLink, telLinkHtml } from '../../lib/telLink';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import { aeoAnswers } from '../../data/aeo-answers';
 import { createMarkdownProcessor } from '@astrojs/markdown-remark';
@@ -131,7 +132,7 @@ const breadcrumbSchema = {
     <!-- Hero -->
     <section class="bg-[var(--color-bg)] pt-28 pb-12">
       <div class="max-w-3xl mx-auto px-6">
-        <nav class="text-sm text-[var(--color-text-muted)] mb-6 flex items-center gap-2 flex-wrap">
+        <nav class="text-sm text-[var(--color-text-muted)] mb-4 md:mb-6 flex items-center gap-2 flex-wrap">
           <a href="/" class="hover:text-[var(--color-primary)] transition-colors">Home</a>
           <span>/</span>
           <a href="/answers/" class="hover:text-[var(--color-primary)] transition-colors">Answers</a>
@@ -139,28 +140,29 @@ const breadcrumbSchema = {
           <span class="text-[var(--color-text)] truncate max-w-xs">{answer.question}</span>
         </nav>
 
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-3 md:mb-6">
           BuildHire Expert Answer
         </div>
 
-        <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-text)] mb-6 leading-tight">
+        <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-text)] mb-4 md:mb-6 leading-tight">
           {answer.question}
         </h1>
 
         <!-- Short Answer Box -->
-        <div class="p-6 bg-[var(--color-primary)]/5 border border-[var(--color-primary)]/20 rounded-xl mb-8">
+        <div class="p-4 md:p-6 bg-[var(--color-primary)]/5 border border-[var(--color-primary)]/20 rounded-xl mb-4">
           <p class="text-sm font-semibold text-[var(--color-primary)] mb-2 uppercase tracking-wide">Quick Answer</p>
           <p class="text-[var(--color-text)] font-medium leading-relaxed speakable-short-answer" set:html={telLink(shortAnswer)} />
         </div>
+        <HeroActions />
         {answerMachines.length > 0 && (
-          <div>
+          <div class="mt-8">
             <h2 class="text-lg font-bold text-[var(--color-text)] mb-3">Machines in This Answer</h2>
             <ul class="grid sm:grid-cols-3 gap-3">
               {answerMachines.map(({ item }) => (
                 <li>
                   <a href={sydneyHirePath(item.slug)} class="block h-full p-4 rounded-xl bg-white border border-[var(--color-border)] hover:border-[var(--color-primary)] transition-colors">
                     <span class="block font-semibold text-[var(--color-text)] underline underline-offset-4">{item.shortName} Hire</span>
-                    <span class="block text-sm text-[var(--color-text-muted)] mt-1">{item.price} incl GST</span>
+                    <span class="block text-base text-[var(--color-text-muted)] mt-1">{item.price} incl GST</span>
                   </a>
                 </li>
               ))}
@@ -187,7 +189,7 @@ const breadcrumbSchema = {
             {relatedQuestions.map(rq => (
               <div class="p-5 bg-[var(--color-bg)] rounded-xl border border-[var(--color-border)]">
                 <h3 class="font-semibold text-[var(--color-text)] mb-2">{rq.q}</h3>
-                <p class="text-[var(--color-text-muted)] text-sm leading-relaxed" set:html={telLink(rq.a)} />
+                <p class="text-[var(--color-text-muted)] leading-relaxed" set:html={telLink(rq.a)} />
               </div>
             ))}
           </div>
