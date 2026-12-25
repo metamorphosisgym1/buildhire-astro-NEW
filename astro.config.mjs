@@ -82,7 +82,7 @@ function deliveryCopyGuard() {
             || /\/(blog|faq|answers)\/([^/]+\/)?index\.html$/.test(unixPath)
             // Industry pages, the shared header bar and the Sydney /hire/<machine>/<suburb>/ pages keep it from 24 Dec 2026
             // (0.8T to 14.5T, Murphy 20 Dec 2026). The /hire/ template itself leaves it off for regional towns.
-            || /\/industries\/([^/]+\/)?index\.html$/.test(unixPath)
+            || /\/(industries|about-us)\/([^/]+\/)?index\.html$/.test(unixPath)
             || /\/hire\/[^/]+\/[^/]+\/index\.html$/.test(unixPath)
             || unixPath === join(fileURLToPath(dir), 'index.html').replace(/\\/g, '/');
           // 'Book by 12pm for next-day delivery to <suburb>' stays on the area pages, bar the four outer towns Will has not confirmed.

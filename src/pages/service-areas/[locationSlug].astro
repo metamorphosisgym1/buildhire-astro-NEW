@@ -23,35 +23,36 @@ const nextDaySizes = ['appin', 'picton', 'richmond', 'windsor'].includes(area.sl
 const description = `BuildHire delivers excavators and construction equipment to ${area.name} and surrounding suburbs. Next-day delivery, transparent pricing, late-model Yanmar fleet. Call 1300 157 882.`;
 const canonicalPath = `/service-areas/${area.slug}/`;
 
-// LocalBusiness + Service schema
-const localBusinessSchema = {
+// Service schema: the yard is in Arncliffe, so an area page is a service by it, not a second business
+const serviceSchema = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "EquipmentRental"],
-  "name": "BuildHire",
+  "@type": "Service",
+  "name": `Excavator Hire ${area.name}`,
+  "serviceType": "Excavator hire",
   "description": `Excavator and construction equipment hire in ${area.name}, ${area.state}`,
   "url": `https://buildhire.com.au/service-areas/${area.slug}/`,
-  "telephone": "+611300157882",
+  "provider": { "@id": "https://buildhire.com.au/#business" },
   "areaServed": {
-    "@type": "City",
+    "@type": "Place",
     "name": area.name,
     "containedInPlace": {
       "@type": "State",
       "name": area.state
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": area.coordinates.lat,
+      "longitude": area.coordinates.lng
     }
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": area.coordinates.lat,
-    "longitude": area.coordinates.lng
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": `Excavator Hire in ${area.name}`,
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Excavator Hire" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Hire" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Dumper Hire" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Attachment Hire" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Excavator Hire", "serviceType": "Mini Excavator Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Hire", "serviceType": "Excavator Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Dumper Hire", "serviceType": "Mini Dumper Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavator Attachment Hire", "serviceType": "Excavator Attachment Hire", "provider": { "@id": "https://buildhire.com.au/#business" }, "areaServed": { "@type": "Place", "name": area.name } } }
     ]
   }
 };
@@ -80,7 +81,7 @@ const breadcrumbSchema = {
 ---
 
 <Layout title={title} description={description} canonicalPath={canonicalPath}>
-  <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 

@@ -30,10 +30,10 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buildhire.com.au" },
-    { "@type": "ListItem", "position": 2, "name": "Equipment Hire", "item": "https://www.buildhire.com.au/equipment" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildhire.com.au" },
+    { "@type": "ListItem", "position": 2, "name": "Equipment Hire", "item": "https://buildhire.com.au/equipment" },
     { "@type": "ListItem", "position": 3, "name": `${item.shortName} Hire`, "item": `https://buildhire.com.au${sydneyHirePath(item.slug)}` },
-    { "@type": "ListItem", "position": 4, "name": useCase.name, "item": `https://www.buildhire.com.au${canonicalPath}` }
+    { "@type": "ListItem", "position": 4, "name": useCase.name, "item": `https://buildhire.com.au${canonicalPath}` }
   ]
 };
 
@@ -41,12 +41,7 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": `${item.shortName} Hire for ${useCase.name}`,
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "BuildHire",
-    "url": "https://buildhire.com.au",
-    "telephone": "+611300157882"
-  },
+  "provider": { "@id": "https://buildhire.com.au/#business" },
   "areaServed": { "@type": "State", "name": "New South Wales" },
   "description": description,
   "offers": {
