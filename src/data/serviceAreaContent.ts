@@ -17,6 +17,8 @@ export interface ServiceAreaContent {
   coordinates: { lat: number; lng: number };
   /** Optional title tag, when the standard one repeats another page. */
   title?: string;
+  /** H1 place name, when the plain name is also a suburb in another state. */
+  h1Name?: string;
   /** Optional local section: facts for this area only. */
   local?: { heading: string; paragraphs: string[] };
   /** Optional machine picks, linked to the machine pages. */
@@ -232,6 +234,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     bodyParagraph1: "Chatswood and the Lower North Shore represent some of Sydney's most premium residential and mixed-use construction markets. From the high-density apartment and commercial development along the Chatswood CBD corridor to the established residential renovation market in Willoughby, Artarmon, and Lane Cove, demand for reliable, professional plant hire is constant. BuildHire delivers to the Lower North Shore with the same next-day reliability and transparent pricing we bring to every Sydney job.",
     bodyParagraph2: "Lower North Shore projects often involve constrained sites: narrow streets, established gardens, and tight residential lots where machine selection is critical. Our 0.8T and 1T mini excavators are specifically suited to these conditions, providing the access and precision needed for inner-suburban residential work. For larger projects (basement excavations, retaining walls, and drainage upgrades) the 3.5T and 5.5T Yanmar machines deliver the capacity needed while remaining manoeuvrable on Lower North Shore sites.",
     bodyParagraph3: "BuildHire delivers to all Lower North Shore suburbs including Chatswood, Willoughby, Artarmon, St Leonards, Crows Nest, Lane Cove, Lindfield, and Roseville. Get an instant online price in under 60 seconds, or call our team for a same-day quote. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    local: {
+      heading: "Tree Roots and Street Space in Chatswood",
+      paragraphs: [
+        "Before you dig near a tree in Chatswood, check Willoughby Council's tree guide. It sets a protection zone out from the trunk of 12 times the trunk's width, measured at chest height. A trunk 500mm wide gets a zone 6m out in every direction. The guide says no machine digging or trenching, no parked plant and no piled soil inside it. You also need a permit to remove or prune most trees over 4 metres tall, and a wide trunk or crown can trigger it on a shorter tree.",
+        "If the truck or machine has to stand on the road or footpath, you need an occupation permit. The council takes at least 10 business days to process it and wants a traffic plan with the form. Within 100 metres of traffic lights, or on a state or regional road, you may need state transport approval as well. Parts of North Chatswood and South Chatswood are heritage conservation areas, so ask the council about your address before you dig.",
+      ],
+    },
     faqs: [
       { q: "Do you deliver excavators to Chatswood and the Lower North Shore?", a: "Yes. BuildHire delivers to all Lower North Shore suburbs including Chatswood, Willoughby, Artarmon, St Leonards, Crows Nest, and Lane Cove." },
       { q: "What is the best excavator for tight residential sites in Chatswood?", a: "The 0.8T and 1T mini excavators are ideal for tight Lower North Shore residential sites. For larger projects, the 1.7T (tracks pull in to about 950mm) or the 3.5T (about 1,740mm wide, so it needs a gate wider than that) provides more capacity." },
@@ -572,6 +581,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     bodyParagraph1: "Schofields and Riverstone are at the centre of North West Sydney's residential growth corridor. New estates, infrastructure upgrades, and commercial development create constant demand for reliable plant hire. BuildHire delivers to Schofields and all surrounding North West Sydney suburbs with late-model machines and next-day delivery.",
     bodyParagraph2: "For Schofields estate construction, the 5.5T Yanmar and 14.5T Case are a good fit for bulk earthworks and footing preparation. For residential landscaping and pool work in established streets, the 3.5T Yanmar handles most project requirements. Our full fleet is available across the Schofields area.",
     bodyParagraph3: "BuildHire delivers to Schofields and all surrounding North West Sydney suburbs including Riverstone, Marsden Park, Box Hill, and Quakers Hill. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    local: {
+      heading: "Cut, Fill and Salty Soil in Schofields",
+      paragraphs: [
+        "Blacktown Council's growth area plan covers the Schofields precinct. On house lots there, it limits digging and filling to 500mm from the level the ground is at now. The council will look at going past 500mm, but it weighs up how the work will look, so get your levels approved first. If you are bringing fill in, the council wants a validation report on it before it is placed.",
+        "The plan's salinity guide says cutting into a slope can expose salty soil or groundwater, and that soil should go back in the order it came out. So keep topsoil and deeper clay in separate piles as you dig. To dig up a council road or footpath, for a pipe or a cable, lodge a road opening permit at least 10 business days before the work.",
+      ],
+    },
     faqs: [
       { q: "Do you deliver excavators to Schofields?", a: "Yes. BuildHire delivers to Schofields and all surrounding North West Sydney suburbs including Riverstone, Marsden Park, and Box Hill." },
       { q: "What excavator is best for Schofields residential construction?", a: "The 5.5T Yanmar ViO55 is a good fit for Schofields residential construction: bulk earthworks, footing excavation, and drainage." },
@@ -603,6 +619,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
   {
     slug: "windsor",
     name: "Windsor",
+    h1Name: "Windsor NSW",
+    title: "Excavator Hire Windsor NSW | Next-Day Delivery | BuildHire",
     region: "Hawkesbury",
     state: "NSW",
     suburbs: ["Windsor", "Windsor Downs", "McGraths Hill", "Pitt Town", "Wilberforce", "Ebenezer", "Freemans Reach", "Cattai"],
@@ -622,6 +640,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
   {
     slug: "richmond",
     name: "Richmond",
+    h1Name: "Richmond NSW",
+    title: "Excavator Hire Richmond NSW | Next-Day Delivery | BuildHire",
     region: "Hawkesbury",
     state: "NSW",
     suburbs: ["Richmond", "North Richmond", "Clarendon", "Kurmond", "Glossodia", "Yarramundi", "Agnes Banks", "Londonderry"],
@@ -648,6 +668,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     bodyParagraph1: "Oran Park and the surrounding Camden growth corridor (Gregory Hills, Gledswood Hills, Harrington Park, and Narellan) are among the fastest-growing residential precincts in NSW. New land releases and estate development create constant demand for reliable plant hire. BuildHire delivers to Oran Park and the Camden corridor with late-model machines and next-day delivery.",
     bodyParagraph2: "For Oran Park estate construction, the 5.5T Yanmar and 14.5T Case handle bulk earthworks and footing preparation. For residential landscaping and pool work in established streets, the 3.5T Yanmar is a good fit.",
     bodyParagraph3: "BuildHire delivers to Oran Park and all Camden corridor suburbs including Gregory Hills, Gledswood Hills, Harrington Park, Narellan, and Camden. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    local: {
+      heading: "Hard Clay Over Shale in Oran Park",
+      paragraphs: [
+        "For a 2007 land study, done to plan the Oran Park estate, engineers recorded the ground in 175 test pits. Under a thin layer of topsoil they mostly found very stiff to hard clay, down to between 1.2m and more than 3m. Below that, most pits reached shale and some reached weak sandstone. Estate work may have changed the levels on your lot since, so go by your own soil report. If it shows rock at your dig depth, ask us about a hydraulic hammer when you book.",
+        "The study also found that highly sodic soil looks widespread. In plain words, this clay can break up and wash away when it gets wet. Try not to leave a trench or a bare bank open through rain, and keep water running away from the dig.",
+      ],
+    },
     faqs: [
       { q: "Do you deliver excavators to Oran Park and the Camden corridor?", a: "Yes. BuildHire delivers to Oran Park, Gregory Hills, Gledswood Hills, Harrington Park, Narellan, and Camden." },
       { q: "What excavator is best for Oran Park estate construction?", a: "The 5.5T Yanmar ViO55 is a good fit for Oran Park estate construction: bulk earthworks and footing excavation." },
@@ -667,6 +694,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     bodyParagraph1: "Leppington and the South West Growth Area (Austral, Edmondson Park, Denham Court, and the surrounding precincts) are at the centre of Sydney's most significant residential expansion. New land releases and estate development across this corridor create enormous demand for reliable plant hire. BuildHire delivers to Leppington and the South West Growth Area with late-model machines and next-day delivery.",
     bodyParagraph2: "For Leppington estate construction, the 5.5T Yanmar and 14.5T Case handle bulk earthworks and footing preparation. For residential landscaping and pool work in established streets, the 3.5T Yanmar is a good fit.",
     bodyParagraph3: "BuildHire delivers to Leppington and all South West Growth Area suburbs including Austral, Edmondson Park, Denham Court, and Rossmore. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    local: {
+      heading: "Easements and Cut Limits in Leppington",
+      paragraphs: [
+        "A gas pipeline and high voltage power lines cross parts of the Leppington area. Camden Council's growth area plan says any digging or filling inside their easements has to meet the rules of the company that runs the line. Check your title and site plan for an easement before you pick a machine or a spot for the truck. Lodge a free enquiry with Before You Dig Australia at byda.com.au too, and get the plans back before you dig.",
+        "On house lots in the Camden Council part of Leppington, the growth area plan sets a maximum cut of 1m and a maximum fill of 1m. The council can allow a deeper cut for a basement garage or a split level home on a steep site. Part of the area is in Liverpool, which has its own plan, so check which council you are in.",
+      ],
+    },
     faqs: [
       { q: "Do you deliver excavators to Leppington and the South West Growth Area?", a: "Yes. BuildHire delivers to Leppington, Austral, Edmondson Park, Denham Court, and the surrounding South West Growth Area suburbs." },
       { q: "What excavator is best for Leppington estate construction?", a: "The 5.5T Yanmar ViO55 is a good fit for Leppington estate construction." },
@@ -686,6 +720,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     bodyParagraph1: "Edmondson Park is a rapidly growing residential suburb in South Western Sydney, with new estates and infrastructure development creating consistent demand for reliable plant hire. BuildHire delivers to Edmondson Park and all surrounding South Western Sydney suburbs with late-model machines and next-day delivery.",
     bodyParagraph2: "For Edmondson Park estate construction, the 5.5T Yanmar and 14.5T Case handle bulk earthworks and footing preparation. For residential landscaping and pool work, the 3.5T Yanmar is a good fit.",
     bodyParagraph3: "BuildHire delivers to Edmondson Park and all surrounding South Western Sydney suburbs including Leppington, Austral, Denham Court, and Bardia. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    local: {
+      heading: "Shale and Old Army Land in Edmondson Park",
+      paragraphs: [
+        "Rock can be close to the surface. A 2010 study of land at Edmondson Park South, done for Landcom, usually hit bedrock less than 2m down on the higher ground. It said normal machines should manage most of the digging, with bigger ones for cuts past 2m, and warned that bands of sandstone in the shale would be hard going. Tell us your dig depth when you book so we can match the machine.",
+        "Part of Edmondson Park was the Ingleburn army camp. Search teams checked and cleared parts of the area for old ammunition between 2000 and 2016, and a 2021 review of one building site there rated the risk that was left as negligible. If you ever dig up something that looks like ammunition, the unexploded ordnance page on defence.gov.au sets out what to do.",
+      ],
+    },
     faqs: [
       { q: "Do you deliver excavators to Edmondson Park?", a: "Yes. BuildHire delivers to Edmondson Park and all surrounding South Western Sydney suburbs." },
       { q: "What excavator is best for Edmondson Park residential construction?", a: "The 5.5T Yanmar ViO55 is a good fit for Edmondson Park estate construction." },
@@ -756,6 +797,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     bodyParagraph1: "Camden is the historic heart of the Macarthur region and the gateway to South Western Sydney's most significant growth corridors. From the heritage streetscapes of Camden town to the new residential estates of Spring Farm and Elderslie, BuildHire delivers reliable plant hire to the full Camden area with late-model machines and next-day delivery.",
     bodyParagraph2: "For Camden residential projects, the 3.5T and 5.5T Yanmar excavators are a good fit. For acreage and rural properties in Cobbitty, Grasmere, and Cawdor, the 5.5T and 14.5T machines handle larger earthworks requirements.",
     bodyParagraph3: "BuildHire delivers to Camden and all surrounding suburbs including Camden South, Elderslie, Spring Farm, Kirkham, Cobbitty, and Grasmere. Get an instant online price or call our team. Next-day delivery is guaranteed on the 0.8T to 14.5T when you book by 12pm.",
+    local: {
+      heading: "Flood Land, Main Roads and Trees in Camden",
+      paragraphs: [
+        "The Nepean River and its floodplain run through the Camden area. If your job needs consent and sits on flood prone land, Camden Council's flood policy applies, and it can ask for an engineer's report showing the work will not make flooding worse outside your site. You can apply to the council for a Flood Certificate, which gives flood levels for your property where it has them. Get that sorted before you book a machine for a low block.",
+        "Work that affects a state road, or Argyle Street, Camden Valley Way or Burragorang Road, needs a Road Occupancy Licence from the state's Transport Management Centre. On other local streets, leaving a machine on the road or footpath needs a council permit. You also need a permit to remove most trees that are 3 metres or taller, or have branches that spread 3 metres or more. Trunk size can trigger it too. The council says it assesses a tree application in 28 days once your details and fees are in, so apply well before the dig.",
+      ],
+    },
     faqs: [
       { q: "Do you deliver excavators to Camden?", a: "Yes. BuildHire delivers to Camden and all surrounding suburbs including Camden South, Elderslie, Spring Farm, Cobbitty, and Grasmere." },
       { q: "What excavator is best for Camden residential projects?", a: "The 3.5T Yanmar ViO35 is a good fit for Camden residential work." },
