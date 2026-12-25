@@ -1,4 +1,5 @@
 ---
+import { isCoveredMachine } from '../../../../lib/nextDay';
 import { telLink } from '../../../../lib/telLink';
 import WhyIcon from '../../../../components/WhyIcon.astro';
 import Layout from '../../../../layouts/Layout.astro';
@@ -22,7 +23,7 @@ export async function getStaticPaths() {
 
 const { item, useCase } = Astro.props;
 // Every excavator, 0.8T to 14.5T, carries the next-day guarantee across Sydney (Murphy, 20 Dec 2026). The mini dumper does not.
-const nextDay = item.slug.endsWith('excavator');
+const nextDay = isCoveredMachine(item.slug);
 const delivery = nextDay ? "Book before 12pm for guaranteed next-day delivery across Sydney." : "Delivery across Sydney, quoted for your site.";
 const title = `${item.shortName} Hire for ${useCase.name} | From ${item.price} | BuildHire`;
 const machineName = item.shortName.replace(/ (Mini )?Excavator$/, (m) => m.toLowerCase());
