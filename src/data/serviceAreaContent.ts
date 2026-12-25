@@ -79,7 +79,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       heading: "Site Hours and Heritage Ground in Parramatta",
       paragraphs: [
         "City of Parramatta says most building sites in its area can do noisy work from 7am to 5pm Monday to Friday and 8am to 5pm Saturday, with no work on Sundays or public holidays. Your own approval sets the hours for your site, so check it before you book a weekend dig.",
-        "Some land in the old centre is protected. 45 Macquarie Street is one listed archaeological site, and the council's planning rules list others on Church Street and George Street. In NSW you need approval before you dig land that is likely to hold archaeological relics. Ask the council about your address before you book a machine.",
+        "Some land in the old centre is protected. 45 Macquarie Street is one listed archaeological site, and the council's planning rules list others on Church Street and George Street. In NSW you need Heritage Council approval before you dig land that is likely to hold archaeological relics, with some exceptions. Ask the council about your address before you book a machine.",
       ]
     },
     machines: [
@@ -363,10 +363,10 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     nearbyAreaSlugs: ["liverpool", "fairfield", "cabramatta", "strathfield", "burwood"],
     coordinates: { lat: -33.9175, lng: 151.0340 },
     local: {
-      heading: "Council Permits for Digging in Bankstown",
+      heading: "Council Permits for Road and Footpath Work in Bankstown",
       paragraphs: [
-        "Standing plant on the road or footpath needs a work permit from Canterbury-Bankstown Council. The property owner's consent has to go in with it, and a new online account can take two business days to set up. Sort that out before you pick a hire date.",
-        "Digging up the road or footpath itself is a separate road opening permit, and only licensed plumbers, builders and contractors can apply for one. A new stormwater connection to the council's drains needs its own approval too.",
+        "You need a work permit from Canterbury-Bankstown Council to stand an excavator or other plant on the road or footpath. The property owner's consent has to go in with it, and a new online account can take two business days to set up. Sort that out before you pick a hire date.",
+        "Digging up the road or footpath itself needs a separate road opening permit, and only licensed plumbers, builders and contractors can apply for one. A new stormwater connection to the council's drains needs its own approval too.",
       ]
     },
     machines: [
@@ -415,10 +415,10 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     nearbyAreaSlugs: ["manly", "dee-why", "brookvale", "frenchs-forest", "chatswood"],
     coordinates: { lat: -33.7500, lng: 151.2800 },
     local: {
-      heading: "Sandstone, Slopes and Wet Ground",
+      heading: "Sandstone, Slopes and Wet Ground on the Northern Beaches",
       paragraphs: [
-        "The ground changes as you go north. A 2022 geotechnical review for Northern Beaches Council found that most of the south and west sits on Hawkesbury sandstone, often under shallow sandy soil. The northern peninsula and the Collaroy plateau sit on Narrabeen rock, which is less stable. The review says landslides are relatively common on those slopes, mostly where people have cut into them or stormwater collects.",
-        "So on a sloping block, ask the council whether you need a geotechnical report before you dig. If you expect sandstone, add a hydraulic hammer to the hire. On low ground, the review warns of high groundwater and soft soil, so plan for water in a deeper hole.",
+        "Most of the south and west of the Northern Beaches sits on Hawkesbury sandstone, often under shallow sandy soil. The northern peninsula and the Collaroy plateau sit on Narrabeen rock, which is less stable. A 2022 geotechnical review for Northern Beaches Council says landslides are relatively common on those slopes, especially where people have cut into them or stormwater collects.",
+        "So on a sloping block, ask the council whether you need a geotechnical report before you dig. If you expect sandstone, add a hydraulic hammer to the hire. On low ground, the review says high groundwater and soft soil can be a problem, so plan for water in a deeper hole.",
       ]
     },
     machines: [
@@ -780,8 +780,8 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for rural residential projects in Picton?", a: "The 5.5T Yanmar ViO55 is a good fit for Picton rural residential projects: site clearing, drainage, and earthworks on larger blocks." },
       { q: "How do I book excavator hire in Picton?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery." }
     ],
-    nearbyAreas: ["Camden", "Campbelltown", "Appin", "Wollongong", "Narellan"],
-    nearbyAreaSlugs: ["camden", "campbelltown", "appin", "wollongong", "narellan"],
+    nearbyAreas: ["Camden", "Campbelltown", "Appin", "Wollongong", "Narellan", "Southern Highlands"],
+    nearbyAreaSlugs: ["camden", "campbelltown", "appin", "wollongong", "narellan", "southern-highlands"],
     coordinates: { lat: -34.1700, lng: 150.6100 }
   },
   {
@@ -894,13 +894,13 @@ export const serviceAreaContent: ServiceAreaContent[] = [
       { q: "What excavator is best for Ryde townhouse developments?", a: "The 3.5T Yanmar ViO35-7 is ideal for Ryde townhouse and dual-occupancy sites: powerful enough for footing excavation, and about 1,740mm wide, so the site needs a gate or driveway wider than that." },
       { q: "How do I book excavator hire in Ryde?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to Ryde." }
     ],
-    nearbyAreas: ["Chatswood", "Parramatta", "Hornsby", "Northern Beaches", "Strathfield"],
-    nearbyAreaSlugs: ["chatswood", "parramatta", "hornsby", "northern-beaches", "strathfield"],
+    nearbyAreas: ["Chatswood", "Parramatta", "Hornsby", "Northern Beaches", "Strathfield", "North Sydney"],
+    nearbyAreaSlugs: ["chatswood", "parramatta", "hornsby", "northern-beaches", "strathfield", "north-sydney"],
     coordinates: { lat: -33.8170, lng: 151.1000 },
     local: {
       heading: "Street Permits for Plant in Ryde",
       paragraphs: [
-        "To put plant or a truck to work on a public road or footpath, you need City of Ryde's consent. For construction, the council wants the application at least 10 business days before work starts. A work zone, which keeps kerb space free outside your site, normally runs 7am to 7pm Monday to Friday and 8am to 4pm Saturday.",
+        "To use an excavator on a public road or footpath, you need City of Ryde's consent. For construction, the council wants the application at least 10 business days before work starts. A work zone, which keeps kerb space free outside your site, normally runs 7am to 7pm Monday to Friday and 8am to 4pm Saturday.",
         "If there is room to unload in your driveway, tell us when you book. Ermington is on our Ryde delivery list, but it is in the City of Parramatta, so ask that council about street permits there.",
       ]
     },
