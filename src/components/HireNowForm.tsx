@@ -37,7 +37,7 @@ const OWN_MACHINE = "My own machine";
 
 // Attachment page: which attachment, then only the machine sizes that attachment comes in.
 const attachmentQuestions = (attachment: string): typeof QUESTIONS => [
-  { key: "attachment", title: "Which attachment do you need?", options: [...ATTACHMENTS, NOT_SURE].map((v) => ({ label: v, value: v })) },
+  { key: "attachment", title: "Which attachment do you need?", options: [...ATTACHMENTS, NOT_SURE].map((v) => ({ label: v === "Hydraulic Hammer" ? "Hammer (rock breaker)" : v, value: v })) },
   {
     key: "machine",
     title: "Which excavator is it for?",
