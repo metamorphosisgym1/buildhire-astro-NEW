@@ -126,7 +126,7 @@ const breadcrumbSchema = {
             href="tel:1300157882"
             class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg text-center"
           >
-            📞 1300 157 882
+            Call 1300 157 882
           </a>
         </div>
 
@@ -153,17 +153,11 @@ const breadcrumbSchema = {
             Excavator Hire Across {area.name}
           </h2>
 
-          <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-6">
-            {area.bodyParagraph1}
-          </p>
+          <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-6" set:html={telLink(area.bodyParagraph1)} />
 
-          <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-8">
-            {area.bodyParagraph2}
-          </p>
+          <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-8" set:html={telLink(area.bodyParagraph2)} />
 
-          <p class="text-[hsl(var(--muted-foreground))] leading-relaxed">
-            {area.bodyParagraph3}
-          </p>
+          <p class="text-[hsl(var(--muted-foreground))] leading-relaxed" set:html={telLink(area.bodyParagraph3)} />
         </div>
       </div>
     </section>
@@ -173,7 +167,7 @@ const breadcrumbSchema = {
         <div class="max-w-5xl mx-auto px-6">
           <div class="max-w-3xl">
             <h2 class="text-3xl font-bold text-[hsl(var(--foreground))] mb-6 tracking-tight">{area.local.heading}</h2>
-            {area.local.paragraphs.map(text => <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-6">{text}</p>)}
+            {area.local.paragraphs.map(text => <p class="text-[hsl(var(--muted-foreground))] leading-relaxed mb-6" set:html={telLink(text)} />)}
           </div>
           {area.machines && (
             <>
@@ -182,7 +176,7 @@ const breadcrumbSchema = {
                 {area.machines.map(m => (
                   <li class="border border-[hsl(var(--border))] rounded-xl p-5">
                     <a href={m.href} class="inline-flex min-h-[44px] items-center font-bold underline underline-offset-4 text-[var(--color-primary)]">{m.name}</a>
-                    <p class="text-base text-[hsl(var(--muted-foreground))] leading-relaxed">{m.why}</p>
+                    <p class="text-base text-[hsl(var(--muted-foreground))] leading-relaxed" set:html={telLink(m.why)} />
                   </li>
                 ))}
               </ul>

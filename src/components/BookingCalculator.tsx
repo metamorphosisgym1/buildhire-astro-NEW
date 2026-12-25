@@ -717,11 +717,11 @@ export default function BookingCalculator() {
               </span>
               <h3 className="text-xl font-bold text-foreground mb-3">{phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}</h3>
               <p className="text-base text-foreground mb-3">
-                You sent: {renderEquipmentName(machine)}, {formatDate(startDate)} to {formatDate(endDate)}, {suburb.trim()}. We'll call {phone.trim()}.
+                You sent: {renderEquipmentName(machine)}, {formatDate(startDate)} to {formatDate(endDate)}, {suburb.trim()}. We'll call <span className="whitespace-nowrap">{phone.trim()}</span>.
               </p>
               <p className="text-base text-muted-foreground">
                 We confirm the machine, dates and delivery price on the call. {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk now? Call"}{" "}
-                <a href="tel:1300157882" className="underline font-semibold text-foreground">1300 157 882</a>.
+                <a href="tel:1300157882" className="underline font-semibold text-foreground whitespace-nowrap">1300 157 882</a>.
               </p>
             </div>
           )}

@@ -213,7 +213,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
             {phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}
           </h2>
           {formName === "machine_page" && (
-            <p className="text-base">You sent: {answers.machine}, {answers.length === "Longer" ? "longer than a week" : answers.length.toLowerCase()}. We'll call {phone.trim()}.</p>
+            <p className="text-base">You sent: {answers.machine}, {answers.length === "Longer" ? "longer than a week" : answers.length.toLowerCase()}. We'll call <span className="whitespace-nowrap">{phone.trim()}</span>.</p>
           )}
           {rate && (
             <p className="text-sm mt-4">
@@ -221,7 +221,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
             </p>
           )}
           <p className="text-sm mt-3">
-            {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk? Call"}{" "}<a href="tel:1300157882" className="underline font-semibold">1300 157 882</a>.
+            {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk? Call"}{" "}<a href="tel:1300157882" className={formName === "machine_page" ? "underline font-semibold whitespace-nowrap" : "underline font-semibold"}>1300 157 882</a>.
           </p>
         </div>
       )}
