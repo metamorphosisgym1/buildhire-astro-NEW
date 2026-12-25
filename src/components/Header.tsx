@@ -2,15 +2,15 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone, ChevronDown } from "lucide-react";
 
 const equipmentLinks = [
-  { label: "0.8T Mini Excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", price: "$200/day" },
-  { label: "1T Mini Excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", price: "$200/day" },
-  { label: "1.7T Mini Excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", price: "$205/day" },
-  { label: "3.5T Excavator", href: "/equipment/35t-excavator-hire-sydney/", price: "$340/day" },
-  { label: "5.5T Excavator", href: "/equipment/55t-excavator-hire-sydney/", price: "$370/day" },
+  { label: "0.8T Mini Excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", price: "$220/day" },
+  { label: "1T Mini Excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", price: "$220/day" },
+  { label: "1.7T Mini Excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", price: "$225.50/day" },
+  { label: "3.5T Excavator", href: "/equipment/35t-excavator-hire-sydney/", price: "$374/day" },
+  { label: "5.5T Excavator", href: "/equipment/55t-excavator-hire-sydney/", price: "$407/day" },
   { label: "8T Excavator", href: "/equipment/8t-excavator-hire-sydney/", price: "Coming soon" },
-  { label: "14.5T Excavator", href: "/equipment/145t-excavator-hire-sydney/", price: "$490/day" },
-  { label: "Mini Dumper", href: "/equipment/mini-dumper-hire-sydney/", price: "$200/day" },
-  { label: "Excavator Attachments", href: "/equipment/excavator-attachment-hire-sydney/", price: "From $50/day" },
+  { label: "14.5T Excavator", href: "/equipment/145t-excavator-hire-sydney/", price: "$539/day" },
+  { label: "Mini Dumper", href: "/equipment/mini-dumper-hire-sydney/", price: "$220/day" },
+  { label: "Excavator Attachments", href: "/equipment/excavator-attachment-hire-sydney/", price: "From $55/day" },
 ];
 
 const industriesLinks = [

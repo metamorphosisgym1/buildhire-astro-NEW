@@ -9,8 +9,8 @@ const serviceSchema = {
   "name": "Excavator Hire for Builders Sydney",
   "provider": { "@type": "LocalBusiness", "name": "BuildHire", "url": "https://buildhire.com.au", "telephone": "+611300157882" },
   "areaServed": { "@type": "State", "name": "New South Wales" },
-  "description": "Dry hire excavators for builders and concreters across Sydney. From site preparation and footings excavation to slab prep and bulk earthworks. From $200/day.",
-  "offers": { "@type": "AggregateOffer", "priceCurrency": "AUD", "lowPrice": "200", "highPrice": "490", "offerCount": "6" },
+  "description": "Dry hire excavators for builders and concreters across Sydney. From site preparation and footings excavation to slab prep and bulk earthworks. From $220/day.",
+  "offers": { "@type": "AggregateOffer", "priceCurrency": "AUD", "lowPrice": "220", "highPrice": "539", "offerCount": "6" },
   "dateModified": "2026-12-24",
   "relatedLink": [
     { "@type": "WebPage", "url": "https://buildhire.com.au/blog/excavator-hire-cost-sydney/", "name": "Excavator Hire Cost Sydney" },
@@ -24,7 +24,7 @@ const faqSchema = {
   "mainEntity": [
     { "@type": "Question", "name": "What excavator do I need for footings and slab prep in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "For residential footings and slab preparation in Sydney, a 3.5T or 5.5T excavator is the most efficient choice. The 3.5T handles standard residential footings (600mm wide, 600mm deep) and slab prep on suburban blocks. For larger slabs, cut-and-fill sites, or harder ground conditions, the 5.5T is recommended for faster completion." } },
     { "@type": "Question", "name": "Can I hire an excavator for site preparation in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. BuildHire provides excavators for all stages of site preparation: stripping topsoil, bulk earthworks, cut and fill, footings excavation, and slab preparation. We deliver across Sydney. Book before 12pm for guaranteed next-day delivery on the 0.8T to 14.5T." } },
-    { "@type": "Question", "name": "What is the cost of excavator hire for a building site in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "Excavator hire for building sites in Sydney starts from $340/day for a 3.5T, $370/day for a 5.5T and $490/day for a 14.5T. Delivery & collection is charged separately. Weekly rates are available for ongoing projects. Call 1300 157 882 for trade pricing." } },
+    { "@type": "Question", "name": "What is the cost of excavator hire for a building site in Sydney?", "acceptedAnswer": { "@type": "Answer", "text": "Excavator hire for building sites in Sydney starts from $374/day for a 3.5T, $407/day for a 5.5T and $539/day for a 14.5T. Delivery & collection is charged separately. Weekly rates are available for ongoing projects. Call 1300 157 882 for trade pricing." } },
     { "@type": "Question", "name": "How long does it take to excavate for a house slab?", "acceptedAnswer": { "@type": "Answer", "text": "A 15m by 10m slab dug 300mm deep usually takes 4 to 8 hours with a 3.5T excavator. Rock, hard ground or tight access adds time. Have trucks or skip bins ready so the machine does not wait on soil removal." } }
   ]
 };
@@ -40,7 +40,7 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Excavator Hire for Builders & Concreters Sydney | BuildHire"
-  description="Excavator dry hire for builders and concreters in Sydney. Site prep, footings, slab excavation, and bulk earthworks. 3.5T to 14.5T available. From $340/day."
+  description="Excavator dry hire for builders and concreters in Sydney. Site prep, footings, slab excavation, and bulk earthworks. 3.5T to 14.5T available. From $374/day."
   canonicalPath="/industries/builders"
   ogImage="/og-image.png"
 >
@@ -61,7 +61,7 @@ const breadcrumbSchema = {
         <div class="text-center mb-10">
           <span class="inline-block bg-[var(--color-primary)] text-white text-sm font-semibold px-4 py-1 rounded-full mb-4">Builder Specialists</span>
           <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-4">Excavator Hire for Builders & Concreters in Sydney</h1>
-          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Site preparation, footings excavation, slab prep, and bulk earthworks: the right machine for every stage of your build. Dry hire from <strong class="text-[var(--color-primary)]">$340/day</strong>, next-day delivery across Sydney.</p>
+          <p class="text-xl text-[var(--color-text-muted)] max-w-2xl mx-auto">Site preparation, footings excavation, slab prep, and bulk earthworks: the right machine for every stage of your build. Dry hire from <strong class="text-[var(--color-primary)]">$374/day</strong>, next-day delivery across Sydney.</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg">Get Instant Pricing →</a>
             <a href="tel:1300157882" class="border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Call 1300 157 882</a>
@@ -108,10 +108,10 @@ const breadcrumbSchema = {
             </thead>
             <tbody>
               {[
-                { machine: "3.5T Excavator", rate: "$340/day", delivery: "Quoted", best: "Footings, slab prep, residential earthworks" },
-                { machine: "5.5T Excavator", rate: "$370/day", delivery: "on enquiry", best: "Cut & fill, deeper footings, larger sites" },
+                { machine: "3.5T Excavator", rate: "$374/day", delivery: "Quoted", best: "Footings, slab prep, residential earthworks" },
+                { machine: "5.5T Excavator", rate: "$407/day", delivery: "on enquiry", best: "Cut & fill, deeper footings, larger sites" },
                 { machine: "8T Excavator", rate: "Coming soon", delivery: "Coming soon", best: "Bulk earthworks, basement excavation" },
-                { machine: "14.5T Excavator", rate: "$490/day", delivery: "on enquiry", best: "Large commercial sites, heavy earthworks" },
+                { machine: "14.5T Excavator", rate: "$539/day", delivery: "on enquiry", best: "Large commercial sites, heavy earthworks" },
               ].map((r, i) => (
                 <tr class={`border-b border-gray-100 ${i % 2 === 0 ? 'bg-white' : ''}`}>
                   <td class="py-4 font-medium text-[var(--color-text)]">{r.machine}</td>
@@ -134,7 +134,7 @@ const breadcrumbSchema = {
           {[
             { q: "What excavator do I need for footings and slab prep in Sydney?", a: "For residential footings and slab preparation in Sydney, a 3.5T or 5.5T excavator is the most efficient choice. The 3.5T handles standard residential footings (600mm wide, 600mm deep) and slab prep on suburban blocks. For larger slabs, cut-and-fill sites, or harder ground conditions, the 5.5T is recommended for faster completion." },
             { q: "Can I hire an excavator for site preparation in Sydney?", a: "Yes. BuildHire provides excavators for all stages of site preparation: stripping topsoil, bulk earthworks, cut and fill, footings excavation, and slab preparation. We deliver across Sydney. Book before 12pm for guaranteed next-day delivery on the 0.8T to 14.5T." },
-            { q: "What is the cost of excavator hire for a building site in Sydney?", a: "Excavator hire for building sites in Sydney starts from $340/day for a 3.5T, $370/day for a 5.5T and $490/day for a 14.5T. Delivery & collection is charged separately. Weekly rates are available for ongoing projects. Call 1300 157 882 for trade pricing." },
+            { q: "What is the cost of excavator hire for a building site in Sydney?", a: "Excavator hire for building sites in Sydney starts from $374/day for a 3.5T, $407/day for a 5.5T and $539/day for a 14.5T. Delivery & collection is charged separately. Weekly rates are available for ongoing projects. Call 1300 157 882 for trade pricing." },
             { q: "How long does it take to excavate for a house slab?", a: "A 15m by 10m slab dug 300mm deep usually takes 4 to 8 hours with a 3.5T excavator. Rock, hard ground or tight access adds time. Have trucks or skip bins ready so the machine does not wait on soil removal." }
           ].map(item => (
             <div class="border-b border-gray-200 pb-6">

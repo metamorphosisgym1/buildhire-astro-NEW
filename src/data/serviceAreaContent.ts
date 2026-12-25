@@ -249,7 +249,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     local: {
       heading: "Pick Up From the Arncliffe Yard",
       paragraphs: [
-        "We deliver to every St George suburb. You can also collect the machine from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $50 a day, incl GST. Call 1300 157 882 to set a time.",
+        "We deliver to every St George suburb. You can also collect the machine from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $55 a day, incl GST. Call 1300 157 882 to set a time.",
         "The yard answers the phone 5am to 8pm, 7 days.",
       ]
     },

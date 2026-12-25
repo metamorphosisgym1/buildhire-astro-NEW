@@ -25,13 +25,13 @@ export const industries: Industry[] = [
     slug: "landscapers",
     name: "Landscapers",
     headline: "Equipment Hire for Landscapers",
-    description: "Mini excavators, mini dumpers and attachments for landscaping contractors across Sydney. From $200/day.",
+    description: "Mini excavators, mini dumpers and attachments for landscaping contractors across Sydney. From $220/day.",
     longDescription: "Landscaping contractors across Sydney use BuildHire for earthmoving, retaining wall construction, garden bed preparation, and material transport. Our compact fleet is designed for residential and commercial landscaping: low ground pressure rubber tracks protect lawns, and our mini dumpers move material efficiently without wheelbarrowing.",
     equipmentRecommendations: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator", "mini-dumper-700kg"],
     faqs: [
       { q: "What equipment do landscapers typically hire from BuildHire?", a: "Landscapers most commonly hire mini excavators (0.8T to 1.7T) for earthworks and retaining wall preparation, and mini dumpers for moving soil and aggregate." },
       { q: "Can a mini excavator fit through a residential gate?", a: "Yes. Our 0.8T mini excavator pulls in to about 680mm, so it fits through gates wider than that. The 1T pulls in to about 750mm and the 1.7T to about 950mm." },
-      { q: "How much does it cost to hire a mini excavator for landscaping?", a: "Mini excavator hire starts from $200/day for the 0.8T. Delivery and collection are quoted for your site and hire dates. All prices include GST." }
+      { q: "How much does it cost to hire a mini excavator for landscaping?", a: "Mini excavator hire starts from $220/day for the 0.8T. Delivery and collection are quoted for your site and hire dates. All prices include GST." }
     ]
   },
   {
@@ -51,7 +51,7 @@ export const industries: Industry[] = [
     slug: "plumbers",
     name: "Plumbers",
     headline: "Equipment Hire for Plumbers",
-    description: "Mini excavators for plumbing and utility trenching across Sydney. Tight access, from $200/day, delivery quoted for your site.",
+    description: "Mini excavators for plumbing and utility trenching across Sydney. Tight access, from $220/day, delivery quoted for your site.",
     longDescription: "Plumbers and drainage contractors across Sydney hire BuildHire's mini excavators for service trenching, pipe laying, stormwater drainage, and sewer connections. Our compact machines are ideal for tight residential sites and can dig precise trenches without disturbing surrounding areas.",
     equipmentRecommendations: ["0-8t-mini-excavator", "1t-mini-excavator", "1-7t-mini-excavator"],
     faqs: [

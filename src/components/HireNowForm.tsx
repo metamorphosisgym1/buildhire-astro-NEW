@@ -1,3 +1,4 @@
+import { money } from "../lib/money";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
@@ -219,7 +220,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
           </h2>
           {rate && (
             <p className="text-sm mt-4">
-              Your {answers.machine.split(" ")[0]} hire: ${rate.rate} a day or ${rate.weeklyRate?.toLocaleString("en-AU")} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", including GST"}. We quote delivery when you book.
+              Your {answers.machine.split(" ")[0]} hire: {money(rate.rate)} a day or {money(rate.weeklyRate ?? 0)} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", including GST"}. We quote delivery when you book.
             </p>
           )}
           <p className="text-sm mt-3">
