@@ -1,4 +1,6 @@
 ---
+import { telLink } from '../../lib/telLink';
+import WhyIcon from '../../components/WhyIcon.astro';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -44,8 +46,8 @@ const faqSchema = {
             <div class="space-y-4">
               {[{label:"Operating Weight",value:"1,200 kg"},{label:"Engine",value:"Kubota D722-E4, 10.3 HP (7.7 kW)"},{label:"Max Dig Depth",value:"1,800 mm"},{label:"Max Dig Radius",value:"3,380 mm"},{label:"Max Dump Height",value:"2,210 mm"},{label:"Transport Width (Std)",value:"990 mm"},{label:"Transport Width (Narrow)",value:"750 mm"},{label:"Bucket Breakout Force",value:"1,060 kgf"},{label:"Travel Speed",value:"2.0 / 4.0 km/h"},{label:"Tail Swing",value:"Zero"},{label:"ROPS",value:"Foldable, fits through doorways"}].map(item => (
                 <div class="flex justify-between items-center border-b border-gray-200 pb-3">
-                  <span class="text-[var(--color-text-muted)] text-sm">{item.label}</span>
-                  <span class="font-semibold text-[var(--color-text)] text-sm text-right">{item.value}</span>
+                  <span class="text-[var(--color-text-muted)] text-base">{item.label}</span>
+                  <span class="font-semibold text-[var(--color-text)] text-base text-right">{item.value}</span>
                 </div>
               ))}
             </div>
@@ -60,10 +62,10 @@ const faqSchema = {
               <div class="flex justify-between items-center border-b border-gray-200 pb-4"><span class="text-[var(--color-text-muted)]">Hydraulic Hammer</span><span class="text-xl font-bold text-[var(--color-text)]">$143/day</span></div>
               <div class="flex justify-between items-center"><span class="text-[var(--color-text-muted)]">Bond (refundable)</span><span class="text-xl font-bold text-[var(--color-text)]">$200</span></div>
             </div>
-            <p class="text-xs text-[var(--color-text-muted)] mt-4">All prices include GST. Fuel not included.</p>
-            <p class="text-sm text-[var(--color-text-muted)] mt-4">See <a href="/equipment/mini-excavator-hire-sydney/" class="underline">all our mini excavators side by side</a>. Moving soil to the skip? Look at <a href="/equipment/mini-dumper-hire-sydney/" class="underline">mini dumper hire in Sydney</a>.</p>
-            <p class="text-sm text-[var(--color-text-muted)] mt-4">Every hire includes a mud bucket, GP bucket and ripper.</p>
-            <p class="text-sm text-[var(--color-text-muted)] mt-2">See every attachment and what it fits on our <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">excavator attachment hire</a> page.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4">All prices include GST. Fuel not included.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4">See <a href="/equipment/mini-excavator-hire-sydney/" class="underline">all our mini excavators side by side</a>. Moving soil to the skip? Look at <a href="/equipment/mini-dumper-hire-sydney/" class="underline">mini dumper hire in Sydney</a>.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4">Every hire includes a mud bucket, GP bucket and ripper.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-2">See every attachment and what it fits on our <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">excavator attachment hire</a> page.</p>
           </div>
         </div>
       </div>
@@ -74,9 +76,9 @@ const faqSchema = {
         <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
           {[{icon:"🚪",title:"Works Indoors",desc:"Foldable ROPS lets the U10-5 pass through standard doorways, ideal for warehouse, garage, and basement work."},{icon:"📐",title:"Variable Track Width",desc:"Tracks retract from 990mm to 750mm for ultra-narrow access through gates and tight sites."},{icon:"💪",title:"1,800mm Dig Depth",desc:"Digs deeper than the 0.8T (1,460mm) and handles compacted soil, clay, and light rock."},{icon:"🔄",title:"Zero Tail Swing",desc:"With the tracks out, the rear stays about level with them when it turns. Leave room beside walls and fences when the tracks are pulled in."},{icon:"🌙",title:"LED Boom Work Light",desc:"Standard LED light for early morning, evening, and low-light conditions."},{icon:"🔧",title:"Easy Maintenance",desc:"Full-opening engine cover and protected hydraulic ports for fast servicing."}].map(item => (
             <div class="bg-white rounded-xl p-6 shadow-sm">
-              <div class="text-3xl mb-3">{item.icon}</div>
+              <WhyIcon name={item.icon} />
               <h3 class="font-bold text-[var(--color-text)] mb-2">{item.title}</h3>
-              <p class="text-sm text-[var(--color-text-muted)]">{item.desc}</p>
+              <p class="text-base text-[var(--color-text-muted)]" set:html={telLink(item.desc)} />
             </div>
           ))}
         </div>
@@ -89,7 +91,7 @@ const faqSchema = {
           {[{q:"How much does it cost to hire a 1T mini excavator in Sydney?",a:"BuildHire's 1T Kubota U10-5 starts from $220/day incl GST. Weekly rate is $1,100/week (incl GST). Delivery and collection are quoted for your site. Auger $198/day (one drill), Hydraulic Hammer $143/day."},{q:"Do I need a licence to operate a 1T mini excavator in NSW?",a:"No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency."},{q:"Can the Kubota U10-5 work indoors?",a:"Yes. The foldable ROPS allows the machine to pass through standard doorways and work inside warehouses, garages, and basements."},{q:"What is the difference between the 0.8T and 1T mini excavator?",a:"The 1T Kubota U10-5 digs deeper (1,800mm vs 1,460mm) and has a foldable ROPS for indoor work."},{q:"How quickly can BuildHire deliver in Sydney?",a:"Next-day delivery for bookings before 12pm. Same-day may be available, call 1300 157 882."}].map(item => (
             <div class="bg-[var(--color-bg)] rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{item.q}</h3>
-              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed">{item.a}</p>
+              <p class="mt-4 text-[var(--color-text-muted)] text-base leading-relaxed" set:html={telLink(item.a)} />
             </div>
           ))}
         </div>

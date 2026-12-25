@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { PICK_EVENT, takePick } from "../lib/pickMachine";
-import { isAustralianMobile, newEventId, SEND_FAILED, sendLead } from "../lib/sendLead";
+import { isAustralianMobile, newEventId, outsidePhoneHours, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 // Custom SVG icon components
 const ExcavatorIcon = ({ size = 28, className = "" }: { size?: number; className?: string }) => (
@@ -152,6 +152,7 @@ export default function BookingCalculator() {
   const [phoneError, setPhoneError] = useState(false);
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
+  const [phonesShut, setPhonesShut] = useState(false);
   const [sendFailed, setSendFailed] = useState(false);
   // One event per booking: a second try after a failed send reuses the same ID.
   const leadEventId = useRef("");
@@ -291,7 +292,10 @@ export default function BookingCalculator() {
     }
     const ok = await sendResult;
     setSending(false);
-    if (ok) setSent(true);
+    if (ok) {
+      setPhonesShut(outsidePhoneHours());
+      setSent(true);
+    }
     else setSendFailed(true);
   };
 
@@ -380,7 +384,7 @@ export default function BookingCalculator() {
                       });
                     }}
                     disabled={m.comingSoon}
-                    className={`w-full text-left px-4 py-3 rounded-xl text-sm transition-all flex items-center gap-4 ${
+                    className={`w-full text-left px-3 sm:px-4 py-3 rounded-xl text-sm transition-all flex items-center gap-2 sm:gap-4 ${
                       m.comingSoon
                         ? "border border-secondary text-muted-foreground/50 cursor-not-allowed opacity-60"
                         : machine === m.name
@@ -711,9 +715,12 @@ export default function BookingCalculator() {
               <span className="w-11 h-11 rounded-full bg-primary text-primary-foreground flex items-center justify-center mb-3 mx-auto">
                 <Check size={24} aria-hidden="true" />
               </span>
-              <h3 className="text-xl font-bold text-foreground mb-3">Got it. We'll call you within 10 minutes.</h3>
-              <p className="text-sm text-muted-foreground">
-                We confirm the machine, dates and delivery price on the call. Rather talk now? Call{" "}
+              <h3 className="text-xl font-bold text-foreground mb-3">{phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}</h3>
+              <p className="text-base text-foreground mb-3">
+                You sent: {renderEquipmentName(machine)}, {formatDate(startDate)} to {formatDate(endDate)}, {suburb.trim()}. We'll call {phone.trim()}.
+              </p>
+              <p className="text-base text-muted-foreground">
+                We confirm the machine, dates and delivery price on the call. {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk now? Call"}{" "}
                 <a href="tel:1300157882" className="underline font-semibold text-foreground">1300 157 882</a>.
               </p>
             </div>

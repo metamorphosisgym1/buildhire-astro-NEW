@@ -180,7 +180,7 @@ export default function Header({ overHero = false, bookHref = "/#booking" }: { o
           </nav>
           {/* Mobile toggle */}
           <button
-            className={`md:hidden ${solid ? "text-foreground" : "text-white"}`}
+            className={`md:hidden flex h-11 w-11 items-center justify-center -my-1.5 -mr-2 ${solid ? "text-foreground" : "text-white"}`}
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle mobile menu"
           >
@@ -193,7 +193,7 @@ export default function Header({ overHero = false, bookHref = "/#booking" }: { o
       {mobileOpen && (
         <div className="fixed inset-0 z-[55] bg-background flex flex-col items-center justify-center gap-6 animate-scale-in overflow-y-auto py-16">
           <button
-            className="absolute top-5 right-6 text-foreground"
+            className="absolute top-3 right-4 flex h-11 w-11 items-center justify-center text-foreground"
             onClick={() => setMobileOpen(false)}
             aria-label="Close mobile menu"
           >

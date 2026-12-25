@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Phone } from "lucide-react";
 
+// Phones only: from 768px the header keeps the same two buttons in view.
 // bookHref: the booking form on this page ("#form" on machine pages with their own form).
 export default function StickyBottomBar({ bookHref = "/#booking" }: { bookHref?: string } = {}) {
   const [visible, setVisible] = useState(false);
@@ -19,7 +20,7 @@ export default function StickyBottomBar({ bookHref = "/#booking" }: { bookHref?:
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 bg-card/95 backdrop-blur-sm border-t border-secondary px-4 sm:px-6 py-3">
+    <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-card/95 backdrop-blur-sm border-t border-secondary px-4 sm:px-6 py-3">
       <div className="container mx-auto px-0 sm:px-8 flex flex-row items-center justify-between gap-2 sm:gap-3">
         <a
           href="tel:1300157882"

@@ -1,3 +1,4 @@
+import { telLink } from "../lib/telLink";
 const faqs = [
   {
     q: "What areas of Sydney do you deliver to & collect from?",
@@ -30,7 +31,7 @@ function FaqItem({ faq }: { faq: typeof faqs[0] }) {
   return (
     <div className="bg-background/90 backdrop-blur-sm border border-secondary rounded-2xl px-6 py-5">
       <h3 className="text-foreground font-semibold">{faq.q}</h3>
-      <p className="text-muted-foreground mt-2 leading-relaxed">{faq.a}</p>
+      <p className="text-muted-foreground mt-2 leading-relaxed" dangerouslySetInnerHTML={{ __html: telLink(faq.a) }} />
     </div>
   );
 }

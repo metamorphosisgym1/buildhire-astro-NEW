@@ -1,4 +1,6 @@
 ---
+import { telLink } from '../../lib/telLink';
+import WhyIcon from '../../components/WhyIcon.astro';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -159,19 +161,19 @@ const faqSchema = {
             <div class={`rounded-2xl p-8 border-2 ${m.popular ? 'border-[var(--color-primary)] bg-[var(--color-primary)]/5' : 'border-gray-200 bg-[var(--color-bg)]'} relative`}>
               {m.popular && <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-[var(--color-primary)] text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>}
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-1">{m.name}</h3>
-              <p class="text-sm text-[var(--color-text-muted)] mb-4">{m.model}</p>
+              <p class="text-base text-[var(--color-text-muted)] mb-4">{m.model}</p>
               <div class="text-3xl font-bold text-[var(--color-primary)] mb-4">{m.price}</div>
-              <div class="space-y-2 text-sm mb-6">
+              <div class="space-y-2 text-base mb-6">
                 <div class="flex justify-between"><span class="text-[var(--color-text-muted)]">Delivery & Collection</span><span class="font-semibold">{m.delivery}</span></div>
                 <div class="flex justify-between"><span class="text-[var(--color-text-muted)]">Max Dig Depth</span><span class="font-semibold">{m.depth}</span></div>
               </div>
-              <p class="text-xs text-[var(--color-text-muted)] mb-6"><strong>Best for:</strong> {m.best}</p>
+              <p class="text-base text-[var(--color-text-muted)] mb-6"><strong>Best for:</strong> {m.best}</p>
               <a href={`${m.href}#form`} class="block text-center bg-[var(--color-primary)] text-white font-bold py-3 rounded-lg hover:opacity-90 transition">Check Dates</a>
-              <a href={m.href} class="mt-2 flex min-h-[44px] items-center justify-center text-sm font-semibold underline underline-offset-4 text-[var(--color-text)]">View {m.name} details</a>
+              <a href={m.href} class="mt-2 flex min-h-[44px] items-center justify-center text-base font-semibold underline underline-offset-4 text-[var(--color-text)]">View {m.name} details</a>
             </div>
           ))}
         </div>
-        <p class="text-sm text-[var(--color-text-muted)] mt-8 text-center">On a dry hire, your insurance obligations begin once the machine is delivered to your site and in your care. Read <a href="/answers/excavator-hire-insurance/" class="underline">what insurance you need for mini excavator hire</a> before you book.</p>
+        <p class="text-base text-[var(--color-text-muted)] mt-8 text-center">On a dry hire, your insurance obligations begin once the machine is delivered to your site and in your care. Read <a href="/answers/excavator-hire-insurance/" class="underline">what insurance you need for mini excavator hire</a> before you book.</p>
       </div>
     </section>
 
@@ -182,15 +184,15 @@ const faqSchema = {
         <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
           <figure class="bg-[var(--color-bg)] rounded-xl overflow-hidden shadow-sm">
             <img src="/assets/jobs/buildhire-mini-excavator-backyard-dig-1.webp" alt="BuildHire mini excavator sitting in loose dug soil inside temporary site fencing" class="w-full h-72 object-cover" width="1200" height="900" loading="lazy" decoding="async" />
-            <figcaption class="p-4 text-sm text-[var(--color-text-muted)]">A BuildHire mini excavator in a dug out block inside temporary fencing, with broken concrete and bricks at the edge of the dig.</figcaption>
+            <figcaption class="p-4 text-base text-[var(--color-text-muted)]">A BuildHire mini excavator in a dug out block inside temporary fencing, with broken concrete and bricks at the edge of the dig.</figcaption>
           </figure>
           <figure class="bg-[var(--color-bg)] rounded-xl overflow-hidden shadow-sm">
             <img src="/assets/jobs/buildhire-mini-excavator-backyard-dig-2.webp" alt="BuildHire mini excavator next to a soil pile in a fenced yard" class="w-full h-72 object-cover" width="1200" height="900" loading="lazy" decoding="async" />
-            <figcaption class="p-4 text-sm text-[var(--color-text-muted)]">A BuildHire mini excavator next to a soil pile in a fenced yard.</figcaption>
+            <figcaption class="p-4 text-base text-[var(--color-text-muted)]">A BuildHire mini excavator next to a soil pile in a fenced yard.</figcaption>
           </figure>
           <figure class="bg-[var(--color-bg)] rounded-xl overflow-hidden shadow-sm">
             <img src="/assets/jobs/buildhire-mini-excavator-front-yard.webp" alt="BuildHire mini excavator with two buckets on the ground beside a brick house, steel mesh on the lawn" class="w-full h-72 object-cover" width="900" height="1200" loading="lazy" decoding="async" />
-            <figcaption class="p-4 text-sm text-[var(--color-text-muted)]">A mini excavator beside a brick house, with two buckets on the ground and steel mesh on the lawn. Photo taken September 2026.</figcaption>
+            <figcaption class="p-4 text-base text-[var(--color-text-muted)]">A mini excavator beside a brick house, with two buckets on the ground and steel mesh on the lawn. Photo taken September 2026.</figcaption>
           </figure>
         </div>
       </div>
@@ -201,15 +203,15 @@ const faqSchema = {
         <h2 class="text-3xl font-bold text-[var(--color-text)] mb-10 text-center">Why Sydney Chooses BuildHire</h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { icon: "🚛", title: "Next-Day Delivery", desc: "Book before 12pm for next-day on-site arrival across Sydney." },
-            { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
-            { icon: "📞", title: "Support 7 Days", desc: "Need help on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
+            { icon: "truck", title: "Next-Day Delivery", desc: "Book before 12pm for next-day on-site arrival across Sydney." },
+            { icon: "price", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "fleet", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
+            { icon: "phone", title: "Support 7 Days", desc: "Need help on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
           ].map(item => (
             <div class="text-center p-6 bg-white rounded-xl shadow-sm">
-              <div class="text-4xl mb-3">{item.icon}</div>
+              <WhyIcon name={item.icon} />
               <h3 class="font-bold text-[var(--color-text)] mb-2">{item.title}</h3>
-              <p class="text-sm text-[var(--color-text-muted)]">{item.desc}</p>
+              <p class="text-base text-[var(--color-text-muted)]" set:html={telLink(item.desc)} />
             </div>
           ))}
         </div>
@@ -224,11 +226,11 @@ const faqSchema = {
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
           {[["Sydney CBD", "sydney"], ["Eastern Suburbs", "eastern-suburbs"], ["Inner West", "inner-west"], ["North Shore", ""], ["Northern Beaches", "northern-beaches"], ["Western Sydney", ""], ["Hills District", "hills-district"], ["South West Sydney", ""], ["Parramatta", "parramatta"], ["Blacktown", "blacktown"], ["Penrith", "penrith"], ["Liverpool", "liverpool"], ["Sutherland Shire", "sutherland"], ["Cronulla", "cronulla"], ["Manly", "manly"], ["Chatswood", "chatswood"]].map(([area, slug]) => (
             slug ? (
-              <a href={`/service-areas/${slug}/`} class="block bg-[var(--color-bg)] rounded-lg px-4 py-3 text-sm font-medium text-[var(--color-text)] text-center hover:text-[var(--color-primary)] underline-offset-2 hover:underline">
+              <a href={`/service-areas/${slug}/`} class="block bg-[var(--color-bg)] rounded-lg px-4 py-3 text-base font-medium text-[var(--color-text)] text-center hover:text-[var(--color-primary)] underline-offset-2 hover:underline">
                 {area}
               </a>
             ) : (
-              <div class="bg-[var(--color-bg)] rounded-lg px-4 py-3 text-sm font-medium text-[var(--color-text)] text-center">
+              <div class="bg-[var(--color-bg)] rounded-lg px-4 py-3 text-base font-medium text-[var(--color-text)] text-center">
                 {area}
               </div>
             )
@@ -253,7 +255,7 @@ const faqSchema = {
           ].map(item => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{item.q}</h3>
-              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed">{item.a}</p>
+              <p class="mt-4 text-[var(--color-text-muted)] text-base leading-relaxed" set:html={telLink(item.a)} />
             </div>
           ))}
         </div>
