@@ -93,7 +93,7 @@ export const faqs: FAQ[] = [
   {
     slug: "what-is-dry-hire",
     question: "What is dry hire?",
-    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $200 a day in Sydney. It costs less than hiring with an operator. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
+    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $220 a day in Sydney. It costs less than hiring with an operator. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
     category: "Dry Hire vs Wet Hire"
   },
   {
@@ -105,7 +105,7 @@ export const faqs: FAQ[] = [
   {
     slug: "is-dry-hire-cheaper-than-wet-hire",
     question: "Is dry hire cheaper than wet hire?",
-    answer: "Yes. With dry hire you do not pay for an operator. BuildHire's dry hire rates start from $200/day. If you are an experienced operator or owner-builder, dry hire offers exceptional value. For wet hire, ask a local earthmoving contractor for a quote.",
+    answer: "Yes. With dry hire you do not pay for an operator. BuildHire's dry hire rates start from $220/day. If you are an experienced operator or owner-builder, dry hire offers exceptional value. For wet hire, ask a local earthmoving contractor for a quote.",
     category: "Dry Hire vs Wet Hire"
   },
   // Site Clearing & Demolition
@@ -171,7 +171,7 @@ export const faqs: FAQ[] = [
   // Delivery & Logistics
   { slug: "how-does-buildhire-deliver-equipment", onHub: true, question: "How does BuildHire deliver equipment?", answer: "BuildHire delivers all equipment on a tilt-tray or low-loader truck. The driver unloads the machine at the front of your property, or as close to the work area as is safe, and shows you the controls. You move it to the work area. At the end of the hire, leave it near the road or driveway and we load it. We deliver across Greater Sydney, Wollongong and the Blue Mountains, and quote delivery and collection for your site. For anywhere else in NSW, call 1300 157 882.", category: "Delivery & Logistics" },
   { slug: "can-buildhire-deliver-to-a-construction-site", question: "Can BuildHire deliver to a construction site?", answer: "Yes, BuildHire regularly delivers to active construction sites. Please ensure there is a clear, safe area for the delivery truck to unload. If the site has restricted access or specific delivery requirements, contact us when booking to discuss logistics.", category: "Delivery & Logistics" },
-  { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "Yes, by arrangement. Excavators and the mini dumper can be collected from our Arncliffe yard, and a plant trailer for the 1.7T is $50/day incl GST. Most customers have the machine delivered. Call 1300 157 882 to arrange a pick-up time.", category: "Delivery & Logistics" },
+  { slug: "can-i-pick-up-equipment-myself", question: "Can I pick up equipment from BuildHire myself?", answer: "Yes, by arrangement. Excavators and the mini dumper can be collected from our Arncliffe yard, and a plant trailer for the 1.7T is $55/day incl GST. Most customers have the machine delivered. Call 1300 157 882 to arrange a pick-up time.", category: "Delivery & Logistics" },
   { slug: "what-do-i-need-to-prepare-for-equipment-delivery", onHub: true, question: "What do I need to prepare for equipment delivery?", answer: "Ensure there is a clear, level area for the delivery truck to park and unload. The truck needs an access path at least 2.5m wide with 4m of clear height. Call us before you book if the driveway is narrow or steep, or has trees, power lines or an awning over it. Remove any obstacles from the delivery path. Have a valid ID ready for the driver. Ensure someone is on site at the time of delivery to receive the machine and sign the hire agreement.", category: "Delivery & Logistics" },
 
   // Plumbing & Trenching

@@ -54,7 +54,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "0.8T Mini Excavator (SV08 Yanmar)",
     category: "Excavators",
     image: sv08Img,
-    rate: "$200/day",
+    rate: "$220/day",
     badge: "available",
     brochureUrl: "https://tuttbryant.com.au/wp-content/uploads/2022/08/Yanmar-SV08-Excavator-Brochure.pdf",
     specs: {
@@ -71,7 +71,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "1T Mini Excavator (Kubota U10-5)",
     category: "Excavators",
     image: kubotaU10Img,
-    rate: "$200/day",
+    rate: "$220/day",
     badge: "available",
     specs: {
       "Included": "Mud bucket, GP bucket and ripper",
@@ -87,7 +87,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "1.7T Mini Excavator (ViO17 Yanmar)",
     category: "Excavators",
     image: vio17Img,
-    rate: "$205/day",
+    rate: "$225.50/day",
     badge: "available",
     brochureUrl: "https://tuttbryant.com.au/wp-content/uploads/2022/08/Yanmar-ViO17-Excavator-Brochure.pdf",
     specs: {
@@ -104,7 +104,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "3.5T Excavator (ViO35-7 Yanmar)",
     category: "Excavators",
     image: vio35Img,
-    rate: "$340/day",
+    rate: "$374/day",
     badge: "available",
     brochureUrl: "https://tuttbryant.com.au/wp-content/uploads/2024/06/ViO30-7ViO35-7_240620_Single_LR.pdf",
     specs: {
@@ -121,7 +121,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "5.5T Excavator (ViO55 Yanmar)",
     category: "Excavators",
     image: vio55Img,
-    rate: "$370/day",
+    rate: "$407/day",
     badge: "available",
     brochureUrl: "https://tuttbryant.com.au/wp-content/uploads/2022/08/Yanmar-ViO50-ViO55-Excavator-Brochure.pdf",
     specs: {
@@ -138,7 +138,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "14.5T Excavator (Case CX145C)",
     category: "Excavators",
     image: vio80Img,
-    rate: "$490/day",
+    rate: "$539/day",
     badge: "available",
     brochureUrl: "/brochures/CX145C-Specs.pdf",
     specs: {
@@ -155,7 +155,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "Cormidi C7x 700kg Petrol High Tip",
     category: "Mini Dumpers",
     image: cormidiC7xImg,
-    rate: "$200/day",
+    rate: "$220/day",
     badge: "available",
     useContain: true,
     specs: {
@@ -169,7 +169,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "Cormidi C85",
     category: "Mini Dumpers",
     image: cormidiC85Img,
-    rate: "$200/day",
+    rate: "$220/day",
     badge: "available",
     useContain: true,
     specs: {
@@ -183,7 +183,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "Rock Breaker",
     category: "Attachments",
     image: rockBreakerImg,
-    rate: "$130/day",
+    rate: "$143/day",
     badge: "available",
     useContain: true,
     specs: {
@@ -195,7 +195,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "Auger Drive",
     category: "Attachments",
     image: augerImg,
-    rate: "$180/day",
+    rate: "$198/day",
     badge: "available",
     useContain: true,
     specs: {
@@ -208,7 +208,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "Rock Grab",
     category: "Attachments",
     image: rockGrabImg,
-    rate: "$140/day",
+    rate: "$154/day",
     badge: "available",
     useContain: true,
     specs: {
@@ -220,7 +220,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "Sieve Bucket (Tiger Buckets)",
     category: "Attachments",
     image: sieveBucketImg,
-    rate: "$50/day",
+    rate: "$55/day",
     badge: "available",
     useContain: true,
     specs: {

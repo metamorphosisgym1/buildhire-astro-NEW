@@ -2,6 +2,7 @@
 // Google Ads machine landing pages (Chris Allchin, 27 Nov 2026). Data and facts: src/data/bookPages.ts.
 // noindex so they never compete with the /equipment/ pages in free results. No menu, no links out
 // except the phone number and the privacy policy.
+import { money } from "../../lib/money";
 import Layout from '../../layouts/Layout.astro';
 import HireNowForm from '../../components/HireNowForm';
 import { bookPages, bookRate, type BookPage } from '../../data/bookPages';
@@ -14,7 +15,7 @@ export function getStaticPaths() {
 
 const { page } = Astro.props as { page: BookPage };
 const r = bookRate(page);
-const money = (n: number) => `$${n.toLocaleString('en-AU')}`;
+
 const delivery = page.deliveryFrom ? `Delivery from ${page.deliveryFrom}.` : 'Delivery quoted when you book.';
 ---
 <Layout title={page.title} description={page.description} canonicalPath={`/book/${page.slug}/`} noindex>
