@@ -1,44 +1,34 @@
 import { Star, User } from "lucide-react";
+import { googleTextReviews, machinePageReviews } from "../data/googleReviews";
 
+// Real Google reviews only, word for word from the Google listing (Murphy, 25 Dec 2026).
 const testimonials = [
-  {
-    quote:
-      "We have used Build Hire on several occasions and couldn't be happier with the service. Their machines are unbelievable — always well maintained and ready to go. The team is consistently on time, reliable, and easy to deal with. Build Hire has played a big part in keeping our sites moving efficiently.",
-    name: "FW Building",
-    rating: 5,
-  },
-  {
-    quote:
-      "We've used Build Hire a number of times now and they've been solid every single job. The machines are top quality and perfect for the kind of tight access work we do. What stands out is how reliable they are, always delivered on time and ready to go, which makes a big difference on site. We'll always use Build Hire machines moving forward, love the lilac branding, stands out on site and looks the part.",
-    name: "Almighty Fencing",
-    rating: 5,
-  },
-  {
-    quote:
-      "We've worked with Build Hire across a number of projects and they've been nothing but consistent. Their machines are new or near new and haven't disappointed — always reliable and ready to perform on site. The team is very approachable and easy to deal with, which makes the whole process smooth from start to finish.",
-    name: "Mac Developments",
-    rating: 5,
-  },
+  googleTextReviews[0],
+  machinePageReviews["1.7T"],
+  machinePageReviews.larger,
 ];
 
 function TestimonialCard({ t }: { t: typeof testimonials[0] }) {
   return (
     <div className="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-8 flex flex-col justify-between">
       <div>
-        <div className="flex gap-1 mb-4" aria-label={`${t.rating} out of 5 stars`}>
-          {Array.from({ length: t.rating }).map((_, i) => (
+        <div className="flex gap-1 mb-4" role="img" aria-label="5 out of 5 stars">
+          {Array.from({ length: 5 }).map((_, i) => (
             <Star key={i} size={18} className="fill-primary text-primary" />
           ))}
         </div>
-        <p className="text-white/80 leading-relaxed mb-2 italic">
-          "{t.quote}"
+        <p className="text-white/80 leading-relaxed mb-2 italic whitespace-pre-line">
+          "{t.text}"
         </p>
       </div>
       <div className="flex items-center gap-3 mt-4">
         <div className="w-12 h-12 rounded-full bg-white/10 border border-white/20 flex items-center justify-center flex-shrink-0">
           <User size={20} className="text-white/60" />
         </div>
-        <p className="font-bold text-white">{t.name}</p>
+        <div>
+          <p className="font-bold text-white">{t.name}</p>
+          <p className="text-sm text-white/80">Google review, {t.date}</p>
+        </div>
       </div>
     </div>
   );
