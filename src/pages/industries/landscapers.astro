@@ -7,7 +7,7 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Excavator Hire for Landscapers Sydney",
-  "provider": { "@type": "LocalBusiness", "name": "BuildHire", "url": "https://buildhire.com.au", "telephone": "+611300157882" },
+  "provider": { "@type": "LocalBusiness", "@id": "https://buildhire.com.au/#localbusiness", "name": "BuildHire", "url": "https://buildhire.com.au", "telephone": "+611300157882" },
   "areaServed": { "@type": "State", "name": "New South Wales" },
   "description": "Dry hire excavators for landscaping contractors across Sydney. Mini excavators from $220/day for retaining walls, garden beds, drainage, and earthworks.",
   "offers": { "@type": "AggregateOffer", "priceCurrency": "AUD", "lowPrice": "220", "highPrice": "539", "offerCount": "6" },
@@ -132,6 +132,7 @@ const breadcrumbSchema = {
             { q: "What excavator is best for landscaping in Sydney?", a: "For most residential landscaping jobs in Sydney (retaining walls, garden bed preparation, drainage trenching), a 1.7T mini excavator is the most versatile choice. Its tracks pull in to about 950mm, it has zero tail swing with the tracks out, and can dig to 2,210mm for drainage work. For larger earthworks or heavy retaining walls, the 3.5T provides more power and speed." },
             { q: "Can I use a mini excavator to build a retaining wall in Sydney?", a: "Yes. A 1.7T or 3.5T excavator is ideal for retaining wall construction: excavating the footing trench, placing the base course, and backfilling behind the wall. For walls over 1,000mm high, a 3.5T is recommended for the heavier lifting and backfill compaction work." },
             { q: "How much does excavator hire cost for a landscaping job in Sydney?", a: "Excavator hire for landscaping in Sydney starts from $220/day for a 0.8T and $225.50/day for a 1.7T. Most landscaping jobs require 1 to 3 days depending on the scope. Delivery and collection are quoted for your site. Weekly rates are available for ongoing projects. Call 1300 157 882." },
+            { q: "Do I need a licence to operate an excavator for landscaping in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
           ].map(item => (
             <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">{item.q}</h3>

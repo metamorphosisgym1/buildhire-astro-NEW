@@ -592,7 +592,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     faqs: [
       { q: "Do you deliver excavators to Richmond and the Hawkesbury?", a: "Yes. BuildHire delivers to Richmond and all Hawkesbury suburbs including North Richmond, Clarendon, Kurmond, and Glossodia." },
       { q: "What excavator is best for Richmond residential projects?", a: "The 3.5T Yanmar ViO35 is a good fit for Richmond residential work: pool excavations, retaining walls, and drainage." },
-      { q: "How do I book excavator hire in Richmond?", a: "Book online at buildhire.com.au for an instant price, or call our team. Book by 12pm for next-day delivery to Richmond." }
+      { q: "How do I book excavator hire in Richmond?", a: "Book online at buildhire.com.au to start a quote request, or call our team. Share your equipment, dates and site details to confirm availability and a delivery quote." }
     ],
     nearbyAreas: ["Windsor", "Penrith", "Rouse Hill", "Hawkesbury", "Blue Mountains"],
     nearbyAreaSlugs: ["windsor", "penrith", "rouse-hill", "marsden-park", "blue-mountains"],

@@ -90,7 +90,9 @@ const organizationSchema = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": "https://buildhire.com.au/#localbusiness",
   "name": "BuildHire",
+  "parentOrganization": { "@id": "https://buildhire.com.au/#organization" },
   "image": "https://buildhire.com.au/og-image.png",
   "url": "https://buildhire.com.au",
   "telephone": "+611300157882",
