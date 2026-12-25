@@ -231,7 +231,7 @@ export default function BookingCalculator() {
         )
       : 0;
 
-  // Weekly rate calculation — apply weekly rate for full weeks, daily rate for remaining days
+  // Weekly rate calculation: apply weekly rate for full weeks, daily rate for remaining days
   const weeks = days >= 7 ? Math.floor(days / 7) : 0;
   const remainingDays = days >= 7 ? days % 7 : days;
   const weeklyRate = selectedMachine?.weeklyRate ?? 0;
@@ -521,7 +521,7 @@ export default function BookingCalculator() {
                     <option value="Tight or narrow access">Tight or narrow access</option>
                     <option value="Standard residential access">Standard residential access</option>
                     <option value="Commercial or open site">Commercial or open site</option>
-                    <option value="Unsure — need advice">Unsure, need advice</option>
+                    <option value="Unsure, need advice">Unsure, need advice</option>
                   </select>
                 </div>
               </div>

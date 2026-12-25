@@ -1,4 +1,4 @@
-// Service area content — unique copy, case studies, FAQs and local context per location
+// Service area content: unique copy, case studies, FAQs and local context per location
 // Used by src/pages/service-areas/[locationSlug].astro
 
 export interface ServiceAreaContent {
