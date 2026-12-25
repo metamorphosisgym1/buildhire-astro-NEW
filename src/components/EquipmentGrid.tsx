@@ -342,13 +342,13 @@ function EquipmentCard({
                 <a
                   href="#booking"
                   onClick={() => pickMachine(item.name, item.category)}
-                  className="flex-1 text-center bg-primary text-primary-foreground py-2.5 rounded-md font-medium text-sm hover:scale-105 transition-transform"
+                  className="flex-1 text-center bg-primary text-primary-foreground py-2.5 min-h-[44px] rounded-md font-medium text-base hover:scale-105 transition-transform"
                 >
                   Book Now
                 </a>
                 <button
                   onClick={() => onViewSpecs(item)}
-                  className="flex-1 text-center text-sm font-medium text-foreground py-2.5 hover:text-[var(--color-primary)] transition-colors underline underline-offset-4"
+                  className="flex-1 text-center text-base font-medium text-foreground py-2.5 min-h-[44px] hover:text-[var(--color-primary)] transition-colors underline underline-offset-4"
                 >
                   View Specs
                 </button>
@@ -358,7 +358,7 @@ function EquipmentCard({
                   href={item.brochureUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-center border border-secondary text-muted-foreground py-2.5 rounded-md font-medium text-sm hover:border-primary hover:text-foreground transition-colors"
+                  className="text-center border border-secondary text-muted-foreground py-2.5 min-h-[44px] rounded-md font-medium text-base hover:border-primary hover:text-foreground transition-colors"
                 >
                   Download Specs ↓
                 </a>
@@ -401,7 +401,7 @@ export default function EquipmentGrid() {
             <button
               key={cat}
               onClick={() => setFilter(cat)}
-              className={`px-5 py-2 rounded-md text-sm font-medium transition-all ${
+              className={`px-5 py-2 min-h-[44px] rounded-md text-base font-medium transition-all ${
                 filter === cat
                   ? "bg-primary text-primary-foreground"
                   : "border border-secondary text-muted-foreground hover:border-primary hover:text-foreground"

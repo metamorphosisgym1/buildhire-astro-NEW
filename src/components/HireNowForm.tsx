@@ -3,15 +3,9 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { equipmentData } from "./BookingCalculator";
-import { isAustralianMobile, newEventId, SEND_FAILED, sendLead } from "../lib/sendLead";
+import { isAustralianMobile, newEventId, outsidePhoneHours, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 const NOT_SURE = "Not sure yet";
-
-// Phones run 5am to 8pm Sydney time, 7 days.
-const outsidePhoneHours = () => {
-  const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Australia/Sydney", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
-  return hour < 5 || hour >= 20;
-};
 
 type AnswerKey = "who" | "machine" | "length";
 
@@ -218,13 +212,16 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
           <h2 className="text-xl font-bold mb-4 leading-snug">
             {phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}
           </h2>
+          {formName === "machine_page" && (
+            <p className="text-base">You sent: {answers.machine}, {answers.length === "Longer" ? "longer than a week" : answers.length.toLowerCase()}. We'll call <span className="whitespace-nowrap">{phone.trim()}</span>.</p>
+          )}
           {rate && (
             <p className="text-sm mt-4">
               Your {answers.machine.split(" ")[0]} hire: {money(rate.rate)} a day or {money(rate.weeklyRate ?? 0)} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", including GST"}. We quote delivery when you book.
             </p>
           )}
           <p className="text-sm mt-3">
-            {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk? Call"}{" "}<a href="tel:1300157882" className="underline font-semibold">1300 157 882</a>.
+            {phonesShut ? "Rather call us? From 5am, ring" : "Rather talk? Call"}{" "}<a href="tel:1300157882" className={formName === "machine_page" ? "underline font-semibold whitespace-nowrap" : "underline font-semibold"}>1300 157 882</a>.
           </p>
         </div>
       )}

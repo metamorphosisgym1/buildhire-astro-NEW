@@ -60,8 +60,8 @@ export default function Features() {
               <div className="w-11 h-11 rounded-full bg-primary/20 flex items-center justify-center mb-3 group-hover:bg-primary/30 transition-colors">
                 <f.icon size={20} className="text-primary" />
               </div>
-              <h3 className="text-sm font-semibold text-white mb-1">{f.title}</h3>
-              <p className="text-white/60 text-xs leading-relaxed">{f.desc}</p>
+              <h3 className="text-base font-semibold text-white mb-1">{f.title}</h3>
+              <p className="text-white/80 text-base leading-relaxed">{f.desc}</p>
             </div>
           ))}
         </div>
@@ -78,8 +78,8 @@ export default function Features() {
               <div className="w-11 h-11 rounded-full bg-primary/20 flex items-center justify-center mb-3 group-hover:bg-primary/30 transition-colors">
                 <f.icon size={20} className="text-primary" />
               </div>
-              <h3 className="text-sm font-semibold text-white mb-1">{f.title}</h3>
-              <p className="text-white/60 text-xs leading-relaxed">{f.desc}</p>
+              <h3 className="text-base font-semibold text-white mb-1">{f.title}</h3>
+              <p className="text-white/80 text-base leading-relaxed">{f.desc}</p>
             </div>
           ))}
         </div>

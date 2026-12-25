@@ -42,6 +42,12 @@ export type LeadFields = {
   estimate?: string;
 };
 
+// Phones run 5am to 8pm Sydney time, 7 days.
+export const outsidePhoneHours = () => {
+  const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Australia/Sydney", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+  return hour < 5 || hour >= 20;
+};
+
 export const SEND_FAILED = "That did not send. Please call 1300 157 882.";
 
 // Resolves true only when the function answers 200. An error reply, no network or no answer in

@@ -92,7 +92,7 @@ export default function ProjectPlanner() {
               <legend className="label-text text-xs text-muted-foreground mb-3">What is the job?</legend>
               <div className="grid gap-2">
                 {jobOptions.map((option) => (
-                  <label key={option.value} className={`cursor-pointer rounded-lg border px-4 py-3 text-sm transition-colors ${job === option.value ? "border-primary bg-primary/10 text-foreground" : "border-secondary text-muted-foreground hover:border-primary/50"}`}>
+                  <label key={option.value} className={`cursor-pointer rounded-lg border px-4 py-3 text-base transition-colors ${job === option.value ? "border-primary bg-primary/10 text-foreground" : "border-secondary text-muted-foreground hover:border-primary/50"}`}>
                     <input className="sr-only" type="radio" name="planner-job" value={option.value} checked={job === option.value} onChange={() => setJob(option.value)} />
                     {option.label}
                   </label>
@@ -104,7 +104,7 @@ export default function ProjectPlanner() {
               <legend className="label-text text-xs text-muted-foreground mb-3">What is the site access?</legend>
               <div className="grid gap-2">
                 {accessOptions.map((option) => (
-                  <label key={option.value} className={`cursor-pointer rounded-lg border px-4 py-3 text-sm transition-colors ${access === option.value ? "border-primary bg-primary/10 text-foreground" : "border-secondary text-muted-foreground hover:border-primary/50"}`}>
+                  <label key={option.value} className={`cursor-pointer rounded-lg border px-4 py-3 text-base transition-colors ${access === option.value ? "border-primary bg-primary/10 text-foreground" : "border-secondary text-muted-foreground hover:border-primary/50"}`}>
                     <input className="sr-only" type="radio" name="planner-access" value={option.value} checked={access === option.value} onChange={() => setAccess(option.value)} />
                     {option.label}
                   </label>
@@ -115,10 +115,10 @@ export default function ProjectPlanner() {
             <div className="rounded-xl border border-primary/30 bg-primary/10 p-5">
               <p className="text-xs uppercase tracking-wide text-[var(--color-primary)] font-semibold mb-2">Suggested starting point</p>
               <h3 className="text-xl font-bold text-foreground mb-2">{recommendation.machine}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">{recommendation.reason}</p>
+              <p className="text-base text-muted-foreground leading-relaxed">{recommendation.reason}</p>
             </div>
 
-            <a href="#booking" onClick={handleQuoteStart} className="flex items-center justify-center bg-primary text-primary-foreground h-12 rounded-md font-semibold hover:scale-[1.02] transition-transform">
+            <a href="#booking" onClick={handleQuoteStart} className="flex items-center justify-center bg-primary text-primary-foreground text-center min-h-12 px-3 py-2.5 rounded-md font-semibold hover:scale-[1.02] transition-transform">
               Get availability & delivery quote →
             </a>
             <p className="text-sm text-muted-foreground text-center">

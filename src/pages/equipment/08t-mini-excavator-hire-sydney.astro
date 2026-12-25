@@ -1,4 +1,6 @@
 ---
+import { telLink } from '../../lib/telLink';
+import WhyIcon from '../../components/WhyIcon.astro';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -92,7 +94,7 @@ const faqSchema = {
           <!-- Specs -->
           <div class="bg-[var(--color-bg)] rounded-2xl p-8">
             <h3 class="text-xl font-bold text-[var(--color-text)] mb-6">Yanmar SV08 Specifications</h3>
-            <table class="w-full text-sm">
+            <table class="w-full text-base">
               <tbody class="divide-y divide-gray-200">
                 <tr class="py-2"><td class="py-3 text-[var(--color-text-muted)] font-medium">Operating Weight</td><td class="py-3 font-semibold text-[var(--color-text)]">1,035 kg</td></tr>
                 <tr><td class="py-3 text-[var(--color-text-muted)] font-medium">Size Class</td><td class="py-3 font-semibold text-[var(--color-text)]">0.8 Tonne</td></tr>
@@ -125,10 +127,10 @@ const faqSchema = {
                 <span class="text-xl font-bold text-[var(--color-text)]">$200</span>
               </div>
             </div>
-            <p class="text-xs text-[var(--color-text-muted)] mt-4">All prices include GST. Fuel not included.</p>
-            <p class="text-sm text-[var(--color-text-muted)] mt-4"><a href="/equipment/mini-excavator-hire-sydney/" class="underline">Compare the 0.8T, 1T and 1.7T mini excavators</a> to pick the right size. Need to move the spoil? <a href="/equipment/mini-dumper-hire-sydney/" class="underline">Add a mini dumper</a> to the same hire.</p>
-            <p class="text-sm text-[var(--color-text-muted)] mt-4">Includes a mud bucket, GP bucket and ripper.</p>
-            <p class="text-sm text-[var(--color-text-muted)] mt-2">The 0.8T does not take attachments. For a hammer or auger, step up to the 1T or bigger on our <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">excavator attachment hire</a> page.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4">All prices include GST. Fuel not included.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4"><a href="/equipment/mini-excavator-hire-sydney/" class="underline">Compare the 0.8T, 1T and 1.7T mini excavators</a> to pick the right size. Need to move the spoil? <a href="/equipment/mini-dumper-hire-sydney/" class="underline">Add a mini dumper</a> to the same hire.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4">Includes a mud bucket, GP bucket and ripper.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-2">The 0.8T does not take attachments. For a hammer or auger, step up to the 1T or bigger on our <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">excavator attachment hire</a> page.</p>
           </div>
         </div>
       </div>
@@ -150,7 +152,7 @@ const faqSchema = {
           ].map(item => (
             <div class="bg-white rounded-xl p-6 shadow-sm">
               <h3 class="font-bold text-[var(--color-text)] mb-2">{item.title}</h3>
-              <p class="text-sm text-[var(--color-text-muted)]">{item.desc}</p>
+              <p class="text-base text-[var(--color-text-muted)]">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -163,15 +165,15 @@ const faqSchema = {
         <h2 class="text-3xl font-bold text-[var(--color-text)] mb-10 text-center">Why Hire From BuildHire?</h2>
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { icon: "🚛", title: "Next-Day Delivery", desc: "Book before 12pm for next-day on-site arrival across Sydney." },
-            { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
-            { icon: "📞", title: "Support 7 Days", desc: "Need help on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
+            { icon: "truck", title: "Next-Day Delivery", desc: "Book before 12pm for next-day on-site arrival across Sydney." },
+            { icon: "price", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "fleet", title: "Well-Maintained Fleet", desc: "Low-hour Yanmar machines serviced to the highest standards." },
+            { icon: "phone", title: "Support 7 Days", desc: "Need help on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
           ].map(item => (
             <div class="text-center p-6 bg-[var(--color-bg)] rounded-xl">
-              <div class="text-4xl mb-3">{item.icon}</div>
+              <WhyIcon name={item.icon} />
               <h3 class="font-bold text-[var(--color-text)] mb-2">{item.title}</h3>
-              <p class="text-sm text-[var(--color-text-muted)]">{item.desc}</p>
+              <p class="text-base text-[var(--color-text-muted)]" set:html={telLink(item.desc)} />
             </div>
           ))}
         </div>
@@ -191,7 +193,7 @@ const faqSchema = {
           ].map(item => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{item.q}</h3>
-              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed">{item.a}</p>
+              <p class="mt-4 text-[var(--color-text-muted)] text-base leading-relaxed" set:html={telLink(item.a)} />
             </div>
           ))}
         </div>

@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import StickyBottomBar from '../components/StickyBottomBar';
+import { googleProfileUrl, googleReviewCount } from '../data/googleReviews';
 ---
 <Layout
   crumbs={[{ name: "Contact", path: "/contact/" }]}
@@ -17,6 +18,11 @@ import StickyBottomBar from '../components/StickyBottomBar';
         <div class="max-w-3xl mx-auto px-6">
           <h1 class="text-4xl md:text-5xl font-bold text-[var(--color-text)] mb-6">Contact BuildHire</h1>
           <p class="text-xl text-[var(--color-text-muted)]">Tell us the job, the site address and your hire dates. We will confirm the right machine and quote delivery.</p>
+          <div class="flex flex-col sm:flex-row gap-3 mt-6">
+            <a href="tel:1300157882" class="text-center bg-[var(--color-primary)] text-white font-bold px-6 py-3.5 rounded-lg hover:opacity-90 transition text-lg">Call 1300 157 882</a>
+            <a href="/#booking" class="text-center border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold px-6 py-3 rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition text-lg">Check Dates and Price</a>
+          </div>
+          <p class="mt-3"><a href={googleProfileUrl} target="_blank" rel="noopener" class="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-4 text-[var(--color-text)]">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
         </div>
       </section>
       <section class="bg-white py-12">

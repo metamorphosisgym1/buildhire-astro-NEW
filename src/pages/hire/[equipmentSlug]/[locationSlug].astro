@@ -1,4 +1,6 @@
 ---
+import { telLink } from '../../../lib/telLink';
+import WhyIcon from '../../../components/WhyIcon.astro';
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header';
 import Footer from '../../../components/Footer';
@@ -179,7 +181,7 @@ const faqSchema = {
           {item.useCases.map(uc => (
             <div class="bg-white rounded-xl p-6 shadow-sm">
               <h3 class="font-bold text-[var(--color-text)] mb-2">{uc.title}</h3>
-              <p class="text-sm text-[var(--color-text-muted)]">{uc.desc}</p>
+              <p class="text-base text-[var(--color-text-muted)]">{uc.desc}</p>
             </div>
           ))}
         </div>
@@ -195,16 +197,16 @@ const faqSchema = {
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
             nextDay
-              ? { icon: "🚛", title: "Guaranteed Next-Day Delivery", desc: `Book before 12pm and it is on your ${location.name} site the next day.` }
-              : { icon: "🚛", title: "Delivery Subject to Availability", desc: `Share your site and hire details so BuildHire can confirm transport to ${location.name}.` },
-            { icon: "💰", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
-            { icon: "🔧", title: "Well-Maintained Fleet", desc: `Low-hour ${brand} machines serviced to the highest standards.` },
-            { icon: "📞", title: "Support 7 Days", desc: "Need help on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
+              ? { icon: "truck", title: "Guaranteed Next-Day Delivery", desc: `Book before 12pm and it is on your ${location.name} site the next day.` }
+              : { icon: "truck", title: "Delivery Subject to Availability", desc: `Share your site and hire details so BuildHire can confirm transport to ${location.name}.` },
+            { icon: "price", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "fleet", title: "Well-Maintained Fleet", desc: `Low-hour ${brand} machines serviced to the highest standards.` },
+            { icon: "phone", title: "Support 7 Days", desc: "Need help on site? We answer 5am to 8pm, 7 days, on 1300 157 882." }
           ].map(item => (
             <div class="text-center p-6 bg-[var(--color-bg)] rounded-xl">
-              <div class="text-4xl mb-3">{item.icon}</div>
+              <WhyIcon name={item.icon} />
               <h3 class="font-bold text-[var(--color-text)] mb-2">{item.title}</h3>
-              <p class="text-sm text-[var(--color-text-muted)]">{item.desc}</p>
+              <p class="text-base text-[var(--color-text-muted)]" set:html={telLink(item.desc)} />
             </div>
           ))}
         </div>
@@ -274,7 +276,7 @@ const faqSchema = {
           ].map(faq => (
             <div class="bg-white rounded-xl p-6 shadow-sm group">
               <h3 class="font-semibold text-[var(--color-text)]">{faq.q}</h3>
-              <p class="mt-4 text-[var(--color-text-muted)] text-sm leading-relaxed">{faq.a}</p>
+              <p class="mt-4 text-[var(--color-text-muted)] text-base leading-relaxed" set:html={telLink(faq.a)} />
             </div>
           ))}
         </div>
