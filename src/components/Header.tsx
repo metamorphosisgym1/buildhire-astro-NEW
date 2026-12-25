@@ -79,7 +79,7 @@ export default function Header({ overHero = false, bookHref = "/#booking" }: { o
       {showBanner && (
         <div className="relative bg-primary text-primary-foreground text-center text-xs leading-4 py-1.5 pl-4 pr-10 sm:text-sm sm:leading-5 sm:py-2 sm:px-10">
           <span className="font-medium">
-            <span className="hidden sm:inline" aria-hidden="true">🚛 </span>Book a 0.8T to 14.5T excavator before 12pm: on your Sydney site the next day, guaranteed
+            Book a 0.8T to 14.5T excavator before 12pm: on your Sydney site the next day, guaranteed
           </span>
           <button
             onClick={() => setShowBanner(false)}
@@ -102,7 +102,7 @@ export default function Header({ overHero = false, bookHref = "/#booking" }: { o
             BuildHire
           </a>
           {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-6" aria-label="Main navigation">
+          <nav className="hidden md:flex items-center gap-3 lg:gap-6" aria-label="Main navigation">
             {/* Equipment dropdown */}
             <div className="relative group">
               <button className={`flex items-center gap-1 font-medium text-sm transition-colors ${
@@ -164,17 +164,17 @@ export default function Header({ overHero = false, bookHref = "/#booking" }: { o
             </a>
             <a
               href={bookHref}
-              className="bg-primary text-primary-foreground px-6 py-2.5 rounded-md font-semibold text-sm hover:scale-105 transition-transform"
+              className="bg-primary text-primary-foreground px-4 lg:px-6 py-2.5 rounded-md font-semibold text-sm whitespace-nowrap hover:scale-105 transition-transform"
             >
               Book Now
             </a>
             <a
               href="tel:1300157882"
-              className={`flex items-center gap-2 font-medium text-sm transition-colors ${
+              className={`flex items-center gap-2 whitespace-nowrap font-medium text-sm transition-colors ${
                 solid ? "text-foreground/80 hover:text-foreground" : "text-white/90 hover:text-white"
               }`}
             >
-              <Phone size={14} />
+              <Phone size={14} className="hidden lg:block" />
               1300 157 882
             </a>
           </nav>

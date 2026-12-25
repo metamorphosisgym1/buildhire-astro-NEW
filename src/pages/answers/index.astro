@@ -12,7 +12,6 @@ const description = "Expert answers to the most common questions about excavator
 const categories = [
   {
     name: "Licences & Compliance",
-    icon: "📋",
     slugs: [
       "nsw-whs-excavation-compliance",
       "owner-builder-excavator-hire-nsw",
@@ -21,14 +20,12 @@ const categories = [
   },
   {
     name: "Costs & Pricing",
-    icon: "💰",
     slugs: [
       "excavator-hire-vs-buying",
     ]
   },
   {
     name: "Choosing the Right Machine",
-    icon: "🔧",
     slugs: [
       "what-size-excavator-do-i-need-for-a-pool",
       "excavator-hire-for-landscaping",
@@ -37,7 +34,6 @@ const categories = [
   },
   {
     name: "Project-Specific Guides",
-    icon: "🏗️",
     slugs: [
       "excavator-hire-for-footing-excavation",
       "excavator-hire-for-drainage",
@@ -55,7 +51,6 @@ const categories = [
   },
   {
     name: "Booking & Delivery",
-    icon: "📦",
     slugs: [
       "excavator-hire-same-day-sydney",
       "excavator-hire-weekend",
@@ -65,14 +60,12 @@ const categories = [
   },
   {
     name: "Location Guides",
-    icon: "📍",
     slugs: [
       "excavator-hire-western-sydney",
     ]
   },
   {
     name: "Operating Tips",
-    icon: "ℹ️",
     slugs: [
       "how-to-operate-a-mini-excavator",
     ]
@@ -82,7 +75,7 @@ const categories = [
 // Any answer missing from the lists above still gets a link here, so no answer page is an orphan.
 const listed = new Set(categories.flatMap((c) => c.slugs));
 const unlisted = aeoAnswers.map((a) => a.slug).filter((slug) => !listed.has(slug));
-if (unlisted.length) categories.push({ name: "More Hire Guides", icon: "📌", slugs: unlisted });
+if (unlisted.length) categories.push({ name: "More Hire Guides", slugs: unlisted });
 
 // Build a lookup map
 const answerMap = Object.fromEntries(aeoAnswers.map(a => [a.slug, a]));
@@ -107,7 +100,6 @@ const answerMap = Object.fromEntries(aeoAnswers.map(a => [a.slug, a]));
           <span class="text-[var(--color-text)]">Answers</span>
         </nav>
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-6">
-          <span>📚</span>
           <span>{aeoAnswers.length} Expert Answers</span>
         </div>
         <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-text)] mb-4 leading-tight">
@@ -129,7 +121,6 @@ const answerMap = Object.fromEntries(aeoAnswers.map(a => [a.slug, a]));
           return (
             <div>
               <h2 class="text-xl font-bold text-[var(--color-text)] mb-5 flex items-center gap-3">
-                <span class="text-2xl">{cat.icon}</span>
                 {cat.name}
               </h2>
               <div class="grid gap-3">

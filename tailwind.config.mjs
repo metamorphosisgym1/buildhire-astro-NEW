@@ -13,7 +13,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['"Host Grotesk"', 'sans-serif'],
+        sans: ['"Host Grotesk"', '"Host Fallback Roboto"', '"Host Fallback Arial"', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

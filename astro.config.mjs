@@ -84,6 +84,9 @@ function deliveryCopyGuard() {
             // (0.8T to 14.5T, Murphy 20 Dec 2026). The /hire/ template itself leaves it off for regional towns.
             || /\/(industries|about-us)\/([^/]+\/)?index\.html$/.test(unixPath)
             || /\/hire\/[^/]+\/[^/]+\/index\.html$/.test(unixPath)
+            // Excavator use case pages and the two excavator category pages (0.8T to 5.5T) keep it from 26 Dec 2026, same cover. The mini dumper is not in the guarantee.
+            || /\/hire\/[^/]*excavator\/use-case\/[^/]+\/index\.html$/.test(unixPath)
+            || /\/category\/(mini-)?excavators\/index\.html$/.test(unixPath)
             || unixPath === join(fileURLToPath(dir), 'index.html').replace(/\\/g, '/');
           // 'Book by 12pm for next-day delivery to <suburb>' stays on the area pages, bar the four outer towns Will has not confirmed.
           const keepDeadline = /\/service-areas\/(?!appin|picton|richmond|windsor)[^/]+\/index\.html$/.test(unixPath);

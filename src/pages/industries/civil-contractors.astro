@@ -1,8 +1,11 @@
 ---
+import { machineLinks } from '../../lib/machineLinks';
+import { telLink } from '../../lib/telLink';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import StickyBottomBar from '../../components/StickyBottomBar';
+const link = machineLinks();
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -91,7 +94,7 @@ const faqSchema = {
                 { machine: "14.5T Excavator", rate: "$539/day", weight: "14,900 kg", best: "Large civil sites, heavy earthworks" },
               ].map((r, i) => (
                 <tr class={`border-b border-gray-100 ${i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}`}>
-                  <td class="py-4 font-medium text-[var(--color-text)]">{r.machine}</td>
+                  <td class="py-4 font-medium text-[var(--color-text)]" set:html={link(r.machine)} />
                   <td class="py-4 text-center font-bold text-[var(--color-primary)]">{r.rate}</td>
                   <td class="py-4 text-center text-[var(--color-text-muted)]">{r.weight}</td>
                   <td class="py-4 text-[var(--color-text-muted)]">{r.best}</td>
@@ -114,7 +117,7 @@ const faqSchema = {
           ].map(item => (
             <div class="border-b border-gray-200 pb-6">
               <h3 class="text-lg font-bold text-[var(--color-text)] mb-2">{item.q}</h3>
-              <p class="text-[var(--color-text-muted)] leading-relaxed">{item.a}</p>
+              <p class="text-[var(--color-text-muted)] leading-relaxed" set:html={telLink(item.a)} />
             </div>
           ))}
         </div>

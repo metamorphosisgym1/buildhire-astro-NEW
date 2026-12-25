@@ -3,11 +3,11 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { equipmentData } from "./BookingCalculator";
-import { isAustralianMobile, newEventId, outsidePhoneHours, SEND_FAILED, sendLead } from "../lib/sendLead";
+import { CALL_BACK, isAustralianMobile, newEventId, outsidePhoneHours, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 const NOT_SURE = "Not sure yet";
 
-type AnswerKey = "who" | "machine" | "length";
+type AnswerKey = "who" | "machine" | "length" | "attachment";
 
 const QUESTIONS: { key: AnswerKey; title: string; options: { label: string; value: string }[] }[] = [
   {
@@ -32,17 +32,46 @@ const QUESTIONS: { key: AnswerKey; title: string; options: { label: string; valu
   },
 ];
 
+const ATTACHMENTS = ["Hydraulic Hammer", "Auger Drive", "Rock Grab", "Sieve Bucket"];
+const OWN_MACHINE = "My own machine";
+
+// Attachment page: which attachment, then only the machine sizes that attachment comes in.
+const attachmentQuestions = (attachment: string): typeof QUESTIONS => [
+  { key: "attachment", title: "Which attachment do you need?", options: [...ATTACHMENTS, NOT_SURE].map((v) => ({ label: v, value: v })) },
+  {
+    key: "machine",
+    title: "Which excavator is it for?",
+    options: [
+      ...[...new Set(equipmentData.Attachments.filter((a) => attachment === NOT_SURE || a.name.startsWith(attachment)).flatMap((a) => a.name.match(/[\d.]+T\b/) ?? []))]
+        .sort((a, b) => parseFloat(a) - parseFloat(b))
+        .map((size) => ({ label: `Build Hire ${size}`, value: size })),
+      { label: OWN_MACHINE, value: OWN_MACHINE },
+      { label: "Not sure", value: NOT_SURE },
+    ],
+  },
+];
+
 const inputClass =
   "w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[hsl(var(--emerald))] focus:outline-none transition-colors";
 
 // machine: set on a machine landing page, so the machine question is skipped.
 // formName: tells leads and GA4 which form was used ("machine_page" on the /equipment/ pages).
-export default function HireNowForm({ machine, cta = "Send to Build Hire", formName = "hire_now" }: { machine?: string; cta?: string; formName?: "hire_now" | "machine_page" } = {}) {
-  const questions = machine ? QUESTIONS.filter((q) => q.key !== "machine") : QUESTIONS;
+// attachments: the attachment page, which asks for the attachment and the machine it goes on.
+// rateName: equipmentData name the rate comes from, when it is not the machine name sent with the lead.
+export default function HireNowForm({ machine, cta = "Send to Build Hire", formName = "hire_now", attachments = false, rateName }: { machine?: string; cta?: string; formName?: "hire_now" | "machine_page"; attachments?: boolean; rateName?: string } = {}) {
+  const [step, setStep] = useState(0);
+  const [answers, setAnswers] = useState<Record<AnswerKey, string>>({ who: "", machine: machine ?? "", length: "", attachment: "" });
+  const questions = attachments
+    ? [...attachmentQuestions(answers.attachment), ...QUESTIONS.filter((q) => q.key !== "machine")]
+    : machine ? QUESTIONS.filter((q) => q.key !== "machine") : QUESTIONS;
   const CONTACT_STEP = questions.length;
   const THANKS_STEP = CONTACT_STEP + 1;
-  const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState<Record<AnswerKey, string>>({ who: "", machine: machine ?? "", length: "" });
+  // What the lead and the thank you message say was booked.
+  const attachment = answers.attachment === NOT_SURE ? "Attachment (not sure which yet)" : answers.attachment;
+  const booked = !attachments ? answers.machine
+    : answers.machine === OWN_MACHINE ? `${attachment} for the hirer's own machine`
+    : answers.machine === NOT_SURE ? `${attachment}, machine size not sure yet`
+    : `${attachment} with the ${answers.machine} excavator`;
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
@@ -78,7 +107,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
     const eventId = leadEventId.current;
     // Send first, so a tracking tag that throws can never stop a lead.
     const sendResult = sendLead(
-      { form: formName, ...answers, name: name.trim(), phone: phone.trim(), email: email.trim() },
+      { form: formName, who: answers.who, length: answers.length, machine: booked, name: name.trim(), phone: phone.trim(), email: email.trim() },
       eventId
     );
     try {
@@ -86,8 +115,8 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
         "generate_lead",
         {
           lead_channel: "form",
-          equipment_category: "Excavators",
-          equipment_name: answers.machine,
+          equipment_category: attachments ? "Attachments" : rateName ? "Mini Dumpers" : "Excavators",
+          equipment_name: booked,
           customer_type: answers.who,
           hire_length: answers.length,
           booking_form: formName,
@@ -106,7 +135,8 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
   };
 
   const question = questions[step];
-  const rate = equipmentData.Excavators.find((m) => m.name === answers.machine);
+  const rate = rateName ? equipmentData["Mini Dumpers"].find((m) => m.name === rateName) : equipmentData.Excavators.find((m) => m.name === answers.machine);
+  const attachmentRate = attachments ? equipmentData.Attachments.find((a) => a.name.startsWith(`${answers.attachment} ${answers.machine}`))?.rate : undefined;
 
   return (
     <div className="bg-background text-foreground rounded-2xl p-5 md:p-7 shadow-xl">
@@ -115,7 +145,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
           <p className="text-sm font-medium mb-3">
             {formName === "machine_page" && step === CONTACT_STEP
               ? "Last step: tell us where to send your dates and price."
-              : `Answer ${questions.length} quick questions to check dates on your machine.`}
+              : `Answer ${questions.length} quick questions to check dates on your ${attachments ? "attachment" : "machine"}.`}
           </p>
           <div className="flex gap-1.5 mb-4" aria-hidden="true">
             {[...questions, null].map((_, i) => (
@@ -177,6 +207,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
                   Please enter an Australian mobile, for example 0412 345 678.
                 </p>
               )}
+              {formName === "machine_page" && <p className="text-sm text-muted-foreground mt-1">So we can call you with your dates and price.</p>}
             </div>
             <div>
               <label htmlFor="hn-email" className="text-sm font-medium mb-1 block">Email (optional)</label>
@@ -186,6 +217,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
           <button type="submit" disabled={sending} className="mt-4 w-full h-14 rounded-xl bg-[hsl(var(--emerald))] text-white font-bold text-lg disabled:opacity-60">
             {sending ? "Sending..." : cta}
           </button>
+          {formName === "machine_page" && <p className="text-sm font-medium mt-2 text-center">{CALL_BACK}</p>}
           {sendFailed && (
             <p role="alert" className="text-sm text-destructive mt-2 text-center">
               <a href="tel:1300157882" className="underline font-semibold">{SEND_FAILED}</a>
@@ -213,11 +245,16 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
             {phonesShut ? "Got it. Our phones open at 5am, and we'll call you after that." : "Got it. We'll call you within 10 minutes."}
           </h2>
           {formName === "machine_page" && (
-            <p className="text-base">You sent: {answers.machine}, {answers.length === "Longer" ? "longer than a week" : answers.length.toLowerCase()}. We'll call <span className="whitespace-nowrap">{phone.trim()}</span>.</p>
+            <p className="text-base">You sent: {booked.replace("the hirer's", "your")}, {answers.length === "Longer" ? "longer than a week" : answers.length.toLowerCase()}. We'll call <span className="whitespace-nowrap">{phone.trim()}</span>.</p>
           )}
           {rate && (
             <p className="text-sm mt-4">
-              Your {answers.machine.split(" ")[0]} hire: {money(rate.rate)} a day or {money(rate.weeklyRate ?? 0)} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", including GST"}. We quote delivery when you book.
+              Your {rateName ? "mini dumper" : answers.machine.split(" ")[0]} hire: {money(rate.rate)} a day or {money(rate.weeklyRate ?? 0)} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", including GST"}. We quote delivery when you book.
+            </p>
+          )}
+          {attachmentRate && (
+            <p className="text-sm mt-4">
+              {answers.attachment}: {money(attachmentRate)} a day including GST, on top of the machine rate. We quote delivery when you book.
             </p>
           )}
           <p className="text-sm mt-3">

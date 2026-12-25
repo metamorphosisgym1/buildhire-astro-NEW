@@ -1,4 +1,5 @@
 ---
+import { telLink } from '../../../../lib/telLink';
 import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
 import Footer from '../../../../components/Footer';
@@ -97,7 +98,7 @@ const faqSchema = {
         </nav>
 
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-8">
-          ❓ Frequently Asked Question
+          Frequently Asked Question
         </div>
 
         <h1 class="text-3xl md:text-4xl font-bold text-[var(--color-text)] mb-8 leading-tight">
@@ -105,12 +106,7 @@ const faqSchema = {
         </h1>
 
         <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 mb-10">
-          <div class="flex gap-4">
-            <div class="text-3xl">💡</div>
-            <div class="text-xl text-[var(--color-text)] leading-relaxed">
-              {faq.a}
-            </div>
-          </div>
+          <div class="text-xl text-[var(--color-text)] leading-relaxed" set:html={telLink(faq.a)} />
         </div>
 
         <!-- Context about the machine -->

@@ -48,6 +48,9 @@ export const outsidePhoneHours = () => {
   return hour < 5 || hour >= 20;
 };
 
+// The line under the send button. Same promise as the thank you message.
+export const CALL_BACK = "We call you back within 10 minutes, 5am to 8pm, 7 days.";
+
 export const SEND_FAILED = "That did not send. Please call 1300 157 882.";
 
 // Resolves true only when the function answers 200. An error reply, no network or no answer in

@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, Wrench, Cog } from "lucide-react";
 import { trackBuildHireEvent } from "../lib/analytics";
 import { PICK_EVENT, takePick } from "../lib/pickMachine";
-import { isAustralianMobile, newEventId, outsidePhoneHours, SEND_FAILED, sendLead } from "../lib/sendLead";
+import { isAustralianMobile, newEventId, outsidePhoneHours, CALL_BACK, SEND_FAILED, sendLead } from "../lib/sendLead";
 
 // Custom SVG icon components
 const ExcavatorIcon = ({ size = 28, className = "" }: { size?: number; className?: string }) => (
@@ -647,6 +647,7 @@ export default function BookingCalculator() {
                       Please enter an Australian mobile, for example 0412 345 678.
                     </p>
                   )}
+                  <p className="text-sm text-muted-foreground mt-1">So we can call you to confirm your dates and price.</p>
                 </div>
                 <div>
                   <label htmlFor="found-us" className="label-text text-xs text-muted-foreground mb-2 block">How did you find us? (optional)</label>
@@ -696,6 +697,7 @@ export default function BookingCalculator() {
                   {sending ? "Sending..." : "Check Dates and Book"}
                 </button>
               </div>
+              <p className="text-sm font-medium text-foreground mt-3 text-center">{CALL_BACK}</p>
               {sendFailed && (
                 <p role="alert" className="text-sm text-destructive mt-3 text-center">
                   <a href="tel:1300157882" className="underline font-semibold">{SEND_FAILED}</a>
