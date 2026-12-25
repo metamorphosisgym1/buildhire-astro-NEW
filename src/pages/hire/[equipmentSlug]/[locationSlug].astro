@@ -235,6 +235,9 @@ const faqSchema = {
               </li>
             ))}
           </ul>
+          {['wollongong', 'kiama'].includes(location.slug) && (
+            <p class="mt-6 text-[var(--color-text-muted)]">See our <a href="/service-areas/wollongong/" class="underline text-[var(--color-primary)]">excavator hire Wollongong</a> page for delivery across the Illawarra.</p>
+          )}
         </div>
       </div>
     </section>
