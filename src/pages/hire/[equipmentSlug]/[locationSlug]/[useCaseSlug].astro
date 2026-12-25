@@ -1,4 +1,5 @@
 ---
+import { hasNextDay } from '../../../../lib/nextDay';
 import { telLink } from '../../../../lib/telLink';
 import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header';
@@ -182,7 +183,7 @@ const faqSchema = {
           Ready to Book Your {item.shortName} in {location.name}?
         </h2>
         <p class="text-white/80 mb-8 text-lg">
-          Book online in 60 seconds or call us for an instant quote. Delivery across {location.region}, subject to availability.
+          Book online in 60 seconds or call us for an instant quote. {hasNextDay(item.slug, location) ? `Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed.` : `Delivery is subject to availability across ${location.region}.`}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#booking" class="bg-white text-[var(--color-primary)] font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg">

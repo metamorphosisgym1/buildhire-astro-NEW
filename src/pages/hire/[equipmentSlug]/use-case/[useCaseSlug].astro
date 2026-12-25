@@ -25,7 +25,8 @@ const { item, useCase } = Astro.props;
 const nextDay = item.slug.endsWith('excavator');
 const delivery = nextDay ? "Book before 12pm for guaranteed next-day delivery across Sydney." : "Delivery across Sydney, quoted for your site.";
 const title = `${item.shortName} Hire for ${useCase.name} | From ${item.price} | BuildHire`;
-const description = `Hire a ${item.shortName.toLowerCase()} for ${useCase.name.toLowerCase()} in Sydney. BuildHire offers late-model ${item.shortName.toLowerCase()} from ${item.price}. ${delivery}`;
+const machineName = item.shortName.replace(/ (Mini )?Excavator$/, (m) => m.toLowerCase());
+const description = `Hire a ${machineName} for ${useCase.name.toLowerCase()} in Sydney from ${item.price}. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : delivery}`;
 const canonicalPath = `/hire/${item.slug}/use-case/${useCase.slug}/`;
 
 // Top 6 locations for internal linking
@@ -105,7 +106,7 @@ const faqSchema = {
           {item.shortName} Hire for {useCase.name}
         </h1>
         <p class="text-white/70 text-xl mb-8 max-w-2xl">
-          {useCase.description} BuildHire supplies late-model {item.shortName.toLowerCase()} from {item.price}. {delivery}
+          {useCase.description} BuildHire supplies a late-model {machineName} from {item.price}. {delivery}
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
