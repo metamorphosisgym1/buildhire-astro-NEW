@@ -3,6 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import StickyBottomBar from '../components/StickyBottomBar';
+import GoogleTextReviewCard from '../components/GoogleTextReviewCard.astro';
+import { googleReviewCount, googleProfileUrl, machinePageReviews } from '../data/googleReviews';
 
 const aboutSchema = {
   "@context": "https://schema.org",
@@ -14,16 +16,7 @@ const aboutSchema = {
     "@type": "Organization",
     "@id": "https://buildhire.com.au/#organization",
     "name": "BuildHire",
-    "url": "https://buildhire.com.au",
-    "founder": {
-      "@type": "Person",
-      "@id": "https://buildhire.com.au/about-us/#founder",
-      "name": "BuildHire Team",
-      "jobTitle": "Founder",
-      "url": "https://buildhire.com.au/about-us/",
-      "worksFor": { "@type": "Organization", "@id": "https://buildhire.com.au/#organization" },
-      "knowsAbout": ["Excavator Hire", "Mini Excavator Operation", "Construction Equipment Hire", "Dry Hire", "Plant Hire NSW", "Earthmoving Sydney", "Excavator Delivery"]
-    }
+    "url": "https://buildhire.com.au"
   }
 };
 ---
@@ -53,12 +46,31 @@ const aboutSchema = {
         </div>
       </section>
       <section class="bg-[var(--color-bg)] py-12">
+        <div class="max-w-3xl mx-auto px-6 space-y-6 text-[var(--color-text-muted)] text-lg">
+          <h2 class="text-2xl font-bold text-[var(--color-text)]">What you can hire</h2>
+          <p>We hire out 30+ items. The excavators are <a href="/equipment/08t-mini-excavator-hire-sydney/" class="underline">0.8T</a>, <a href="/equipment/1t-mini-excavator-hire-sydney/" class="underline">1T</a>, <a href="/equipment/17t-mini-excavator-hire-sydney/" class="underline">1.7T</a>, <a href="/equipment/35t-excavator-hire-sydney/" class="underline">3.5T</a>, <a href="/equipment/55t-excavator-hire-sydney/" class="underline">5.5T</a> and <a href="/equipment/145t-excavator-hire-sydney/" class="underline">14.5T</a>. We also hire <a href="/equipment/mini-dumper-hire-sydney/" class="underline">mini dumpers</a> and <a href="/equipment/excavator-attachment-hire-sydney/" class="underline">attachments</a> such as hammers and augers.</p>
+          <h2 class="text-2xl font-bold text-[var(--color-text)]">How pricing works</h2>
+          <p>You pay a daily or weekly rate for the machine and supply your own operator, which is called dry hire. The 0.8T is $220 a day or $1,100 a week. The 1.7T is $225.50 a day or $1,210 a week. The 5.5T is $407 a day or $1,815 a week. These prices include GST. Our <a href="/blog/excavator-hire-cost-sydney/" class="underline">excavator hire cost guide</a> lists every size.</p>
+          <h2 class="text-2xl font-bold text-[var(--color-text)]">Delivery and support</h2>
+          <p>Book before 12pm for guaranteed next-day delivery across Sydney, on excavators from 0.8T to 14.5T. For Wollongong and the Blue Mountains it covers 0.8T to 5.5T.</p>
+          <p>Every machine goes out with a full tank. If it does not come back full, we charge the cost to refuel it. If a machine breaks down, call us. We have diesel mechanics on call.</p>
+        </div>
+      </section>
+      <section class="bg-white py-12">
+        <div class="max-w-3xl mx-auto px-6">
+          <h2 class="text-2xl font-bold text-[var(--color-text)] mb-4">What customers say</h2>
+          <p class="text-[var(--color-text-muted)] text-lg mb-6">Build Hire is rated 5.0 from <a href={googleProfileUrl} target="_blank" rel="noopener" class="underline">{googleReviewCount} Google reviews</a>.</p>
+          <GoogleTextReviewCard {...machinePageReviews['3.5T']} />
+        </div>
+      </section>
+      <section class="bg-[var(--color-bg)] py-12">
         <div class="max-w-3xl mx-auto px-6">
           <h2 class="text-2xl font-bold text-[var(--color-text)] mb-4">Business details</h2>
           <ul class="space-y-2 text-[var(--color-text-muted)] text-lg">
             <li>Build Hire Pty Ltd, trading as BuildHire</li>
             <li>ABN 88 690 624 429, active since September 2025</li>
             <li>Machine yard: 178 Princes Hwy, Arncliffe NSW 2205</li>
+            <li>Open 5am to 8pm, 7 days</li>
             <li>Phone: <a href="tel:1300157882" class="underline">1300 157 882</a></li>
             <li>Email: <a href="mailto:info@buildhire.com.au" class="underline">info@buildhire.com.au</a></li>
           </ul>

@@ -249,5 +249,15 @@ export const equipment: Equipment[] = equipmentCatalog.map((item) => ({
 // folded into it on 24 Dec 2026 (301s in public/_redirects), so /hire/ no longer builds them.
 const MINI_DUMPER = "mini-dumper-700kg";
 export const hirePageEquipment: Equipment[] = equipment.filter((item) => item.slug !== MINI_DUMPER);
+// The main Sydney page for each machine. Links to "<machine> in Sydney" go here, not to the /hire/<machine>/sydney/ copy.
+export const MACHINE_PAGES: Record<string, string> = {
+  "0-8t-mini-excavator": "/equipment/08t-mini-excavator-hire-sydney/",
+  "1t-mini-excavator": "/equipment/1t-mini-excavator-hire-sydney/",
+  "1-7t-mini-excavator": "/equipment/17t-mini-excavator-hire-sydney/",
+  "3-5t-excavator": "/equipment/35t-excavator-hire-sydney/",
+  "5-5t-excavator": "/equipment/55t-excavator-hire-sydney/",
+  "14-5t-excavator": "/equipment/145t-excavator-hire-sydney/",
+  [MINI_DUMPER]: "/equipment/mini-dumper-hire-sydney/",
+};
 export const sydneyHirePath = (slug: string) =>
-  slug === MINI_DUMPER ? "/equipment/mini-dumper-hire-sydney/" : hirePath(slug, "sydney");
+  MACHINE_PAGES[slug] ?? hirePath(slug, "sydney");
