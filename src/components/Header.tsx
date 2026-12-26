@@ -2,15 +2,15 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone, ChevronDown } from "lucide-react";
 
 const equipmentLinks = [
-  { label: "0.8T Mini Excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", price: "$220/day" },
-  { label: "1T Mini Excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", price: "$220/day" },
-  { label: "1.7T Mini Excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", price: "$225.50/day" },
-  { label: "3.5T Excavator", href: "/equipment/35t-excavator-hire-sydney/", price: "$374/day" },
-  { label: "5.5T Excavator", href: "/equipment/55t-excavator-hire-sydney/", price: "$407/day" },
-  { label: "8T Excavator", href: "/equipment/8t-excavator-hire-sydney/", price: "Coming soon" },
-  { label: "14.5T Excavator", href: "/equipment/145t-excavator-hire-sydney/", price: "$539/day" },
-  { label: "Mini Dumper", href: "/equipment/mini-dumper-hire-sydney/", price: "$220/day" },
-  { label: "Excavator Attachments", href: "/equipment/excavator-attachment-hire-sydney/", price: "From $55/day" },
+  { label: "0.8T Mini Excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", price: "$200/day plus GST" },
+  { label: "1T Mini Excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", price: "$200/day plus GST" },
+  { label: "1.7T Mini Excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", price: "$205/day plus GST" },
+  { label: "3.5T Excavator", href: "/equipment/35t-excavator-hire-sydney/", price: "$340/day plus GST" },
+  { label: "5.5T Excavator", href: "/equipment/55t-excavator-hire-sydney/", price: "$370/day plus GST" },
+  { label: "8T Excavator", href: "/equipment/8t-excavator-hire-sydney/", price: "Coming soon, $420/day plus GST" },
+  { label: "14.5T Excavator", href: "/equipment/145t-excavator-hire-sydney/", price: "$450/day plus GST" },
+  { label: "Mini Dumper", href: "/equipment/mini-dumper-hire-sydney/", price: "$200/day plus GST" },
+  { label: "Excavator Attachments", href: "/equipment/excavator-attachment-hire-sydney/", price: "From $50/day plus GST" },
 ];
 
 const industriesLinks = [
@@ -110,12 +110,12 @@ export default function Header({ overHero = false, bookHref = "/#booking" }: { o
               }`}>
                 Equipment <ChevronDown size={13} className="group-hover:rotate-180 transition-transform duration-200" />
               </button>
-              <div className="absolute top-full left-0 mt-3 w-64 bg-white rounded-xl shadow-2xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <div className="absolute top-full left-0 mt-3 w-80 bg-white rounded-xl shadow-2xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                 <div className="p-2">
                   {equipmentLinks.map((item) => (
                     <a key={item.href} href={item.href} className="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-gray-50 text-sm text-gray-700 hover:text-primary transition-colors">
                       <span>{item.label}</span>
-                      <span className="text-xs text-gray-400 font-medium">{item.price}</span>
+                      <span className="text-xs text-gray-500 font-medium whitespace-nowrap">{item.price}</span>
                     </a>
                   ))}
                 </div>

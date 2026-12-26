@@ -25,9 +25,9 @@ const { item, useCase } = Astro.props;
 // Every excavator, 0.8T to 14.5T, carries the next-day guarantee across Sydney (Murphy, 20 Dec 2026). The mini dumper does not.
 const nextDay = isCoveredMachine(item.slug);
 const delivery = nextDay ? "Book before 12pm for guaranteed next-day delivery across Sydney." : "Delivery across Sydney, quoted for your site.";
-const title = `${item.shortName} Hire for ${useCase.name} | From ${item.price} | BuildHire`;
+const title = `${item.shortName} Hire for ${useCase.name} | From ${item.price} plus GST`;
 const machineName = item.shortName.replace(/ (Mini )?Excavator$/, (m) => m.toLowerCase());
-const description = `Hire a ${machineName} for ${useCase.name.toLowerCase()} in Sydney from ${item.price}. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : delivery}`;
+const description = `Hire a ${machineName} for ${useCase.name.toLowerCase()} in Sydney from ${item.price} plus GST. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : delivery}`;
 const canonicalPath = `/hire/${item.slug}/use-case/${useCase.slug}/`;
 
 // Top 6 locations for internal linking
@@ -59,7 +59,7 @@ const serviceSchema = {
       "@type": "UnitPriceSpecification",
       "price": item.priceNum,
       "priceCurrency": "AUD",
-      "unitText": "DAY"
+      "unitText": "DAY", "valueAddedTaxIncluded": false
     }
   }
 };
@@ -107,7 +107,7 @@ const faqSchema = {
           {item.shortName} Hire for {useCase.name}
         </h1>
         <p class="text-white/70 text-xl mb-8 max-w-2xl">
-          {useCase.description} BuildHire supplies a late-model {machineName} from {item.price}. {delivery}
+          {useCase.description} BuildHire supplies a late-model {machineName} from {item.price} plus GST. {delivery}
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/#booking" class="bg-[var(--color-primary)] text-white font-bold px-8 py-4 rounded-lg hover:opacity-90 transition text-lg text-center">
@@ -125,7 +125,7 @@ const faqSchema = {
       <div class="max-w-5xl mx-auto px-6">
         <div class="bg-[var(--color-bg)] rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <div class="text-sm text-[var(--color-text-muted)] mb-1">Hire Rate (incl GST)</div>
+            <div class="text-sm text-[var(--color-text-muted)] mb-1">Hire Rate (plus GST)</div>
             <div class="text-4xl font-bold text-[var(--color-primary)]">{item.price}</div>
             <div class="text-sm text-[var(--color-text-muted)] mt-1">+ {item.delivery}</div>
           </div>
@@ -154,7 +154,7 @@ const faqSchema = {
           {[
             { icon: "power", title: "Purpose-Built Performance", desc: `The ${item.shortName} delivers the power and precision needed for ${useCase.name.toLowerCase()} work.` },
             { icon: "truck", title: "Sydney Delivery", desc: delivery },
-            { icon: "price", title: `From ${item.price}`, desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "price", title: `From ${item.price} plus GST`, desc: "Daily rates shown online, plus GST. Delivery and collection quoted for your site." },
             { icon: "fleet", title: "Late-Model Fleet", desc: "All machines are regularly serviced and maintained to the highest standards." }
           ].map(card => (
             <div class="bg-white rounded-xl p-6 shadow-sm">

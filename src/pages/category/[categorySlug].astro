@@ -41,7 +41,7 @@ const categoryEquipment = cat.sizeFilter
   ? equipment.filter(e => cat.sizeFilter!.includes(e.slug))
   : equipment.filter(e => e.category === cat.equipmentFilter);
 
-const title = `${cat.headline} | From $220/day | BuildHire`;
+const title = `${cat.headline} | From $200/day plus GST | BuildHire`;
 const description = cat.description;
 const canonicalPath = `/category/${cat.slug}/`;
 
@@ -126,7 +126,7 @@ const itemListSchema = {
             <a href={sydneyHirePath(item.slug)} class="bg-[var(--color-bg)] rounded-xl p-6 hover:shadow-md transition group">
               <div class="text-sm text-[var(--color-text-muted)] mb-1">{item.category}</div>
               <h3 class="font-bold text-[var(--color-text)] mb-2 group-hover:text-[var(--color-primary)] transition">{item.shortName}</h3>
-              <div class="text-[var(--color-primary)] font-semibold mb-3">{item.price}</div>
+              <div class="text-[var(--color-primary)] font-semibold mb-3">{item.price} plus GST</div>
               <p class="text-sm text-[var(--color-text-muted)] mb-4 line-clamp-2">{item.description}</p>
               <span class="text-xs text-[var(--color-primary)] font-semibold">View Hire Details →</span>
             </a>
@@ -180,7 +180,7 @@ const itemListSchema = {
         <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
             { icon: "truck", title: "Sydney Delivery", desc: "Book before 12pm for guaranteed next-day delivery across Sydney." },
-            { icon: "price", title: "Transparent Pricing", desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "price", title: "Transparent Pricing", desc: "Daily rates shown online, plus GST. Delivery and collection quoted for your site." },
             { icon: "fleet", title: "Late-Model Fleet", desc: "Low-hour Yanmar and Kubota machines serviced to the highest standards." },
             { icon: "phone", title: "7-Day Support", desc: "Our team is available 7 days a week to help with bookings and on-site support." }
           ].map(card => (

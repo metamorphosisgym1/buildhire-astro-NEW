@@ -35,7 +35,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     intro: "Dry hire excavators for the Sydney CBD and city suburbs, from Surry Hills and Redfern to Alexandria, Zetland and Pyrmont. Machines come from our Arncliffe yard, and you or your operator run them.",
     bodyParagraph1: "City jobs are short on room: a terrace yard behind a side passage, a lane, or a basement with a ramp. Measure the narrowest point before you book, because that decides the machine. Book a 0.8T to 14.5T excavator before 12pm and we guarantee next-day delivery to the CBD and city suburbs.",
     bodyParagraph2: "For a terrace in Surry Hills, Newtown or Redfern, start with the 0.8T. Its tracks pull in to about 680mm. The 1T pulls in to about 750mm and the 1.7T to about 950mm. On open sites in Alexandria, Zetland and Waterloo, the 3.5T and 5.5T move more soil in a day, and the 14.5T Case is there for bulk earthworks.",
-    bodyParagraph3: "Daily rates are shown online, incl GST, and delivery and collection are quoted for your site. Our online booking tool shows the hire price straight away, and our team takes same-day enquiries on 1300 157 882.",
+    bodyParagraph3: "Daily rates are shown online, plus GST, and delivery and collection are quoted for your site. Our online booking tool shows the hire price straight away, and our team takes same-day enquiries on 1300 157 882.",
     faqs: [
       { q: "Do you deliver excavators to the Sydney CBD?", a: "Yes. BuildHire delivers to the CBD, Surry Hills, Newtown, Redfern, Alexandria, Zetland, Waterloo and Pyrmont. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery." },
       { q: "What is the minimum hire period in the city?", a: "Our minimum hire period is one day. A week costs less than seven daily rates." },
@@ -123,7 +123,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     faqs: [
       { q: "Do you deliver excavators to Liverpool and South Western Sydney?", a: "Yes. BuildHire delivers to Liverpool and all surrounding suburbs including Moorebank, Casula, Prestons, Fairfield, Cabramatta, and Warwick Farm." },
       { q: "What excavator sizes are best for Liverpool residential projects?", a: "The 3.5T Yanmar is a good fit for Liverpool residential work: pool excavations, retaining walls, drainage. For tight access, the 1T or 1.7T mini excavator is ideal." },
-      { q: "How do I get a quote for excavator hire in Liverpool?", a: "Use our online booking tool for an instant price in under 60 seconds, or call our team for a personalised quote. Prices include GST, and delivery and collection are quoted for your site." }
+      { q: "How do I get a quote for excavator hire in Liverpool?", a: "Use our online booking tool for an instant price in under 60 seconds, or call our team for a personalised quote. Prices are plus GST, and delivery and collection are quoted for your site." }
     ],
     nearbyAreas: ["Campbelltown", "Fairfield", "Bankstown", "Cabramatta", "Edmondson Park"],
     nearbyAreaSlugs: ["campbelltown", "fairfield", "bankstown", "cabramatta", "edmondson-park"],
@@ -271,7 +271,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     local: {
       heading: "Pick Up From the Arncliffe Yard",
       paragraphs: [
-        "We deliver to every St George suburb. You can also collect the machine from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $55 a day, incl GST. Call 1300 157 882 to set a time.",
+        "We deliver to every St George suburb. You can also collect the machine from 178 Princes Hwy, Arncliffe, by arrangement. A plant trailer for the 1.7T is $50 a day, plus GST. Call 1300 157 882 to set a time.",
         "The yard answers the phone 5am to 8pm, 7 days.",
       ]
     },

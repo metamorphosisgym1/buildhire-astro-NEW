@@ -31,7 +31,7 @@ export async function getStaticPaths() {
 const { item, location, industry } = Astro.props;
 
 const title = `${item.shortName} Hire for ${industry.name} in ${location.name} | BuildHire`;
-const description = `Hire a ${item.shortName.toLowerCase()} for ${industry.name.toLowerCase()} in ${location.name}, NSW. Delivery is quoted for your site. From ${item.price} inc GST.`;
+const description = `Hire a ${item.shortName.toLowerCase()} for ${industry.name.toLowerCase()} in ${location.name}, NSW. Delivery is quoted for your site. From ${item.price} plus GST.`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/${industry.slug}/`;
 const parentPath = hirePath(item.slug, location.slug);
 
@@ -61,7 +61,7 @@ const serviceSchema = {
       "@type": "UnitPriceSpecification",
       "price": item.priceNum,
       "priceCurrency": "AUD",
-      "unitText": "DAY"
+      "unitText": "DAY", "valueAddedTaxIncluded": false
     }
   }
 };
@@ -127,7 +127,7 @@ const faqSchema = {
       <div class="max-w-5xl mx-auto px-6">
         <div class="bg-[var(--color-bg)] rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <div class="text-sm text-[var(--color-text-muted)] mb-1">Hire Rate (incl GST)</div>
+            <div class="text-sm text-[var(--color-text-muted)] mb-1">Hire Rate (plus GST)</div>
             <div class="text-4xl font-bold text-[var(--color-primary)]">{item.price}</div>
             <div class="text-sm text-[var(--color-text-muted)] mt-1">+ {item.delivery} to {location.name}</div>
           </div>
@@ -155,7 +155,7 @@ const faqSchema = {
         <div class="grid sm:grid-cols-2 gap-6">
           {[
             { icon: "truck", title: `Delivery to ${location.name}`, desc: `Delivery to ${location.name} is quoted for your site.` },
-            { icon: "price", title: `From ${item.price}`, desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "price", title: `From ${item.price} plus GST`, desc: "Daily rates shown online, plus GST. Delivery and collection quoted for your site." },
             { icon: "fleet", title: "Late-Model Fleet", desc: `Late-model ${item.shortName} machines, regularly serviced and maintained to the highest standards.` },
             { icon: "phone", title: "7-Day Support", desc: "Our team is available 7 days a week to help with bookings, site questions, and on-site support." }
           ].map(card => (
