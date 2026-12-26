@@ -50,12 +50,12 @@ const delivery = page.deliveryFrom ? `Delivery from ${page.deliveryFrom}.` : 'De
               {page.intro}{page.nextDay && ' Book before 12pm for guaranteed next-day delivery across Sydney.'}
             </p>
             <div class="mt-3 md:mt-5 rounded-lg bg-white/10 border border-white/25 px-3 py-3">
-              <p class="font-bold text-lg md:text-2xl">{page.short} excavator hire: {money(r.day)} a day, {money(r.week)} a week</p>
+              <p class="font-bold text-lg md:text-2xl">{page.short} excavator hire: {money(r.day)} a day, {money(r.week)} a week, plus GST</p>
               <ul class="mt-2 space-y-1 text-sm md:text-base">
                 {page.included.map((item) => <li>{item}</li>)}
               </ul>
             </div>
-            <p class="text-xs md:text-sm mt-2 text-white/80">GST included. {delivery}</p>
+            <p class="text-xs md:text-sm mt-2 text-white/80">All rates are plus GST. {delivery}</p>
             <p class="text-sm md:text-base mt-2 font-semibold"><a href="#reviews" class="underline underline-offset-4">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
           </div>
           <div id="form" class="mt-4 lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-2 scroll-mt-16">

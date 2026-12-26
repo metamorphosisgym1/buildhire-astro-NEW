@@ -192,7 +192,7 @@ const equipmentCatalog: Equipment[] = [
       { title: "Bulk Earthworks", desc: "High-volume site preparation and bulk earthmoving for major construction." }
     ],
     faqs: [
-      { q: "How much does it cost to hire a 14.5T excavator?", a: "BuildHire's 14.5T Case CX145C starts from $450/day. Weekly rate is $2,000/week (plus GST). Delivery and collection are quoted for your site. Call 1300 157 882 for a quote." },
+      { q: "How much does it cost to hire a 14.5T excavator?", a: "BuildHire's 14.5T Case CX145C starts from $450/day plus GST. Weekly rate is $2,000/week (plus GST). Delivery and collection are quoted for your site. Call 1300 157 882 for a quote." },
       { q: "What is the maximum digging depth of the 14.5T excavator?", a: "The Case CX145C has a maximum digging depth of 5,510mm, making it suitable for deep civil trenches and major earthworks." },
       { q: "Do I need a licence to operate a 14.5T excavator in NSW?", a: "No. There is no NSW licence for operating an excavator, including the 14.5T. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may ask for an excavator ticket or verification of competency. If you are unsure, call us on 1300 157 882 before you book." }
     ]

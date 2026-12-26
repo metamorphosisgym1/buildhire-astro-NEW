@@ -249,7 +249,7 @@ export default function HireNowForm({ machine, cta = "Send to Build Hire", formN
           )}
           {rate && (
             <p className="text-sm mt-4">
-              Your {rateName ? "mini dumper" : answers.machine.split(" ")[0]} hire: {money(rate.rate)} a day or {money(rate.weeklyRate ?? 0)} for a 7 day week{answers.machine.startsWith("14.5T") ? "" : ", plus GST"}. We quote delivery when you book.
+              Your {rateName ? "mini dumper" : answers.machine.split(" ")[0]} hire: {money(rate.rate)} a day or {money(rate.weeklyRate ?? 0)} for a 7 day week, plus GST. We quote delivery when you book.
             </p>
           )}
           {attachmentRate && (

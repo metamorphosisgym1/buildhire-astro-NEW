@@ -19,7 +19,7 @@ const serviceSchema = {
     "@type": "Offer",
     "priceCurrency": "AUD",
     "price": "200",
-    "priceSpecification": { "@type": "UnitPriceSpecification", "price": "200", "priceCurrency": "AUD", "unitText": "DAY" }
+    "priceSpecification": { "@type": "UnitPriceSpecification", "price": "200", "priceCurrency": "AUD", "unitText": "DAY", "valueAddedTaxIncluded": false }
   }
 };
 
@@ -49,7 +49,7 @@ const faqs = [
 ---
 <Layout
   crumbs={[{ name: "Equipment", path: "/equipment/" }, { name: "Mini Dumper Hire", path: "/equipment/mini-dumper-hire-sydney/" }]}
-  title="Mini Dumper Hire Sydney | Tracked High Tip, From $200/day | BuildHire"
+  title="Mini Dumper Hire Sydney | Tracked High Tip, From $200/day plus GST"
   description="Hire a tracked mini dumper in Sydney. Cormidi C7X, 700 kg payload, tips straight into a skip. From $200/day plus GST, delivery quoted from our Arncliffe yard."
   canonicalPath="/equipment/mini-dumper-hire-sydney"
   ogImage="/og-image.png"
@@ -84,7 +84,7 @@ const faqs = [
             <div class="space-y-4">
               <div class="flex justify-between items-center border-b border-gray-200 pb-4">
                 <span class="text-[var(--color-text-muted)]">Daily rate</span>
-                <span class="text-2xl font-bold text-[var(--color-primary)]">From $200/day</span>
+                <span class="text-2xl font-bold text-[var(--color-primary)]">From $200/day plus GST</span>
               </div>
               <div class="flex justify-between items-center border-b border-gray-200 pb-4">
                 <span class="text-[var(--color-text-muted)]">Delivery and collection</span>
@@ -92,10 +92,10 @@ const faqs = [
               </div>
               <div class="flex justify-between items-center border-b border-gray-200 pb-4">
                 <span class="text-[var(--color-text-muted)]">Weekly rate</span>
-                <span class="text-lg font-bold text-[var(--color-text)]">$1,000/week</span>
+                <span class="text-lg font-bold text-[var(--color-text)]">$1,000/week plus GST</span>
               </div>
             </div>
-            <p class="text-base text-[var(--color-text-muted)] mt-4">Prices include GST. Fuel is not included. The price changes with the hire length, delivery distance and whether you hire an excavator with it. See <a href="/blog/excavator-hire-cost-sydney/" class="underline">what hire costs in Sydney</a>.</p>
+            <p class="text-base text-[var(--color-text-muted)] mt-4">Prices are plus GST. Fuel is not included. The price changes with the hire length, delivery distance and whether you hire an excavator with it. See <a href="/blog/excavator-hire-cost-sydney/" class="underline">what hire costs in Sydney</a>.</p>
           </div>
         </div>
       </div>

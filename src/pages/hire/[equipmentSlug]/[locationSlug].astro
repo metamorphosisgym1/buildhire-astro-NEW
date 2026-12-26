@@ -21,13 +21,13 @@ export async function getStaticPaths() {
 
 const { item, location } = Astro.props;
 
-const title = `${item.name} Hire in ${location.name} | From ${item.price} | BuildHire`;
+const title = `${item.name} Hire in ${location.name} | From ${item.price} plus GST`;
 const nextDay = hasNextDay(item.slug, location); // the rule is in src/lib/nextDay.ts
 const brand = item.slug === '1t-mini-excavator' ? 'Kubota' : item.slug === '14-5t-excavator' ? 'Case' : 'Yanmar';
 const deliveryAnswer = nextDay
   ? `Yes. Book before 12pm and your ${item.shortName} is on your ${location.name} site the next day, guaranteed. Delivery and collection are quoted for your site.`
   : `Delivery to ${location.name} and the wider ${location.region} region is subject to availability. Share your site and hire details so BuildHire can confirm the right machine and transport arrangement.`;
-const description = `${item.shortName} hire in ${location.name} from ${item.price}, late-model and dry hire. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : 'Availability and delivery confirmed for your site and hire dates.'}`;
+const description = `${item.shortName} hire in ${location.name} from ${item.price} plus GST, late-model and dry hire. ${nextDay ? 'Book before 12pm for guaranteed next-day delivery.' : 'Availability and delivery confirmed for your site and hire dates.'}`;
 const canonicalPath = `/hire/${item.slug}/${location.slug}/`;
 const relatedEquipment = equipment
   .filter((candidate) => candidate.category === item.category && candidate.slug !== item.slug)
@@ -54,7 +54,7 @@ const serviceSchema = {
       "@type": "UnitPriceSpecification",
       "price": item.priceNum,
       "priceCurrency": "AUD",
-      "unitText": "DAY"
+      "unitText": "DAY", "valueAddedTaxIncluded": false
     }
   }
 };

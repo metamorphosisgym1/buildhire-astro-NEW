@@ -62,7 +62,7 @@ const attachments = [
 ];
 
 const faqs = [
-  { q: "Can I hire an excavator with a rock breaker?", a: "Yes. We have a hydraulic hammer to suit every machine from the 1T up to the 14.5T. It costs $130 a day on the 1T, $150 on the 1.7T, $140 on the 3.5T, $190 on the 5.5T and $230 on the 14.5T, on top of the machine rate. The 0.8T does not take attachments. Ask for the hammer when you book." },
+  { q: "Can I hire an excavator with a rock breaker?", a: "Yes. We have a hydraulic hammer to suit every machine from the 1T up to the 14.5T. It costs $130 a day on the 1T, $150 on the 1.7T, $140 on the 3.5T, $190 on the 5.5T and $230 on the 14.5T, plus GST, on top of the machine rate. The 0.8T does not take attachments. Ask for the hammer when you book." },
   { q: "Can I hire an attachment for my own excavator?", a: "Yes. Tell us the make and size of your machine and we will confirm which attachment fits it and the daily rate." },
   { q: "What attachments can I hire with an excavator?", a: "Hydraulic hammers, auger drives, hydraulic rock grabs and Tiger sieve buckets. Every excavator also comes with a mud bucket, a GP bucket and a ripper. Which attachments fit depends on the machine size, so check the table above." },
   { q: "Which size rock breaker do I need?", a: "The hammer is matched to the machine, so pick the excavator that suits the job and we send the hammer that fits it. Tell us what you are breaking and the access to the site and we will help you choose." },
@@ -146,7 +146,7 @@ const serviceSchema = {
                   {a.rates.map(r => (
                     <tr>
                       <td class="py-2"><a href={r.href} class="underline text-[var(--color-text-muted)]">{r.machine}</a></td>
-                      <td class="py-2 text-right font-semibold text-[var(--color-text)]">${r.rate}/day</td>
+                      <td class="py-2 text-right font-semibold text-[var(--color-text)]">${r.rate}/day plus GST</td>
                     </tr>
                   ))}
                 </tbody>
@@ -154,7 +154,7 @@ const serviceSchema = {
             </div>
           ))}
         </div>
-        <p class="text-base text-[var(--color-text-muted)] mt-6 text-center">Prices include GST. Fuel is not included. The 0.8T does not take attachments. The 8T is coming soon.</p>
+        <p class="text-base text-[var(--color-text-muted)] mt-6 text-center">Prices are plus GST. Fuel is not included. The 0.8T does not take attachments. The 8T is coming soon.</p>
       </div>
     </section>
 

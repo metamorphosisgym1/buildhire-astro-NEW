@@ -123,7 +123,7 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     faqs: [
       { q: "Do you deliver excavators to Liverpool and South Western Sydney?", a: "Yes. BuildHire delivers to Liverpool and all surrounding suburbs including Moorebank, Casula, Prestons, Fairfield, Cabramatta, and Warwick Farm." },
       { q: "What excavator sizes are best for Liverpool residential projects?", a: "The 3.5T Yanmar is a good fit for Liverpool residential work: pool excavations, retaining walls, drainage. For tight access, the 1T or 1.7T mini excavator is ideal." },
-      { q: "How do I get a quote for excavator hire in Liverpool?", a: "Use our online booking tool for an instant price in under 60 seconds, or call our team for a personalised quote. Prices include GST, and delivery and collection are quoted for your site." }
+      { q: "How do I get a quote for excavator hire in Liverpool?", a: "Use our online booking tool for an instant price in under 60 seconds, or call our team for a personalised quote. Prices are plus GST, and delivery and collection are quoted for your site." }
     ],
     nearbyAreas: ["Campbelltown", "Fairfield", "Bankstown", "Cabramatta", "Edmondson Park"],
     nearbyAreaSlugs: ["campbelltown", "fairfield", "bankstown", "cabramatta", "edmondson-park"],

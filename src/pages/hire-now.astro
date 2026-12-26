@@ -15,11 +15,11 @@ const reasons = [
   'Mud bucket, GP bucket and ripper included',
   'Clean, well kept machines: 9 of our 15 Google reviews praise their condition',
   'Bookings go straight to Build Hire',
-  'Add a hammer, auger drive, rock grab or sieve bucket, from $50 a day on top of the machine rate',
+  'Add a hammer, auger drive, rock grab or sieve bucket, from $50 a day plus GST on top of the machine rate',
 ];
 
 // Day and week rates come from the same data as the main booking calculator,
-// so this page always matches the equipment pages. GST included.
+// so this page always matches the equipment pages. Rates are plus GST.
 const priceRows = ['1.7T', '3.5T', '5.5T'].map((size) => {
   const m = equipmentData.Excavators.find((e) => e.name.startsWith(size + ' '));
   if (!m || !m.weeklyRate) throw new Error(`No rate for ${size}`);
@@ -50,8 +50,8 @@ const faqs = [
   { q: 'How do I book?', a: 'Answer the 3 questions at the top of this page, add your name and mobile, and press send. We call you to book in your dates and delivery.' },
   { q: 'Do you charge for damage?', a: 'We have only ever had to charge one builder for damage. We take a bond or damage waiver.' },
   { q: 'Do most people who enquire end up booking?', a: 'Yes. 8 or 9 of every 10 people who enquire with us end up booking a machine.' },
-  { q: 'Is GST included?', a: 'Yes, our hire rates include GST.' },
-  { q: 'Can I add attachments?', a: 'Yes, on top of the machine rate. A hydraulic hammer, auger drive or sieve bucket fits the 1.7T, 3.5T and 5.5T. A rock grab fits the 3.5T and 5.5T. The sieve bucket is $50 a day, the hammer from $140, the rock grab from $140 and the auger drive from $190. The auger comes with one drill, 200, 300, 450 or 600 mm, so tell us the hole size when you book.' },
+  { q: 'Is GST included?', a: 'No. Our hire rates are plus GST.' },
+  { q: 'Can I add attachments?', a: 'Yes, on top of the machine rate. A hydraulic hammer, auger drive or sieve bucket fits the 1.7T, 3.5T and 5.5T. A rock grab fits the 3.5T and 5.5T. The sieve bucket is $50 a day, the hammer from $140, the rock grab from $140 and the auger drive from $190, all plus GST. The auger comes with one drill, 200, 300, 450 or 600 mm, so tell us the hole size when you book.' },
   { q: 'What hours are you open?', a: '5am to 8pm, 7 days.' },
 ];
 ---
@@ -87,16 +87,17 @@ const faqs = [
           <div class="mt-3 lg:mt-0 lg:col-start-1 lg:row-start-1">
             <h1 class="text-[1.65rem] leading-[1.15] md:text-5xl font-bold">Get the excavator on site tomorrow and keep the job moving.</h1>
             <p class="text-[15px] leading-snug md:text-lg mt-2 md:mt-4 text-white/90">Mini digger hire: 1.7T, 3.5T and 5.5T Yanmar mini excavators from our Arncliffe yard, with buckets and ripper included and a full 7 day hire week. Book before 12pm for guaranteed next-day delivery across Sydney.</p>
-            <ul class="mt-3 md:mt-5 grid grid-cols-3 gap-2" aria-label="Hire rates, GST included">
+            <ul class="mt-3 md:mt-5 grid grid-cols-3 gap-2" aria-label="Hire rates, plus GST">
               {priceRows.map((p) => (
                 <li class="rounded-lg bg-white/10 border border-white/25 px-2 py-2 md:px-3 md:py-3">
                   <span class="block font-bold text-base md:text-xl">{p.size}</span>
                   <span class="block text-sm md:text-base">{money(p.day)} a day</span>
                   <span class="block text-sm md:text-base">{money(p.week)} a week</span>
+                  <span class="block text-xs md:text-sm">plus GST</span>
                 </li>
               ))}
             </ul>
-            <p class="text-xs md:text-sm mt-2 text-white/80">GST included. A hire week is 7 days. Delivery quoted when you book.</p>
+            <p class="text-xs md:text-sm mt-2 text-white/80">All rates are plus GST. A hire week is 7 days. Delivery quoted when you book.</p>
             <p class="text-sm md:text-base mt-2 font-semibold"><a href="#reviews" class="underline underline-offset-4">Rated 5.0 on Google from {googleReviewCount} reviews</a></p>
           </div>
           <div id="form" class="mt-4 lg:mt-0 lg:col-start-2 lg:row-start-1 lg:row-span-2 scroll-mt-16">

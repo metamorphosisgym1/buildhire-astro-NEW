@@ -37,8 +37,8 @@ const rates = [
 
 
 const faqs = [
-  { q: "How much does it cost to hire a mini excavator in Sydney per day?", a: "Mini excavator hire starts at $200 a day for the 0.8T and 1T, and $205 a day for the 1.7T. A 3.5T is $340 a day. All prices include GST. Delivery and collection are quoted for your site." },
-  { q: "How much does weekly excavator hire cost?", a: "A BuildHire week is 7 days. It is $1,000 for the 0.8T or 1T, $1,100 for the 1.7T, $1,550 for the 3.5T, $1,650 for the 5.5T and $2,000 for the 14.5T, plus GST, and it costs less than seven daily rates. Against 5 daily rates, on the 3.5T, 5.5T and 14.5T a week costs less. On the 0.8T and 1T it costs the same as 5 days, and on the 1.7T it costs $75 more. Call us to talk about longer hires." },
+  { q: "How much does it cost to hire a mini excavator in Sydney per day?", a: "Mini excavator hire starts at $200 a day for the 0.8T and 1T, and $205 a day for the 1.7T. A 3.5T is $340 a day. All prices are plus GST. Delivery and collection are quoted for your site." },
+  { q: "How much does weekly excavator hire cost?", a: "A BuildHire week is 7 days. It is $1,000 for the 0.8T or 1T, $1,100 for the 1.7T, $1,550 for the 3.5T, $1,650 for the 5.5T and $2,000 for the 14.5T, plus GST, and it costs less than seven daily rates. Against 5 daily rates, on the 3.5T, 5.5T and 14.5T a week costs less. On the 0.8T and 1T it costs the same as 5 days, and on the 1.7T it costs $75 more, plus GST. Call us to talk about longer hires." },
   { q: "How much does delivery cost?", a: "Delivery and collection are quoted for your site and hire dates, so you know the full price before you book. The 5.5T and bigger machines go by third party transport, priced on enquiry." },
   { q: "What is included in excavator hire rates?", a: "The machine for your hire period, a mud bucket, a GP bucket and a ripper. Delivery and collection, fuel, attachments and an operator are not included. We only dry hire, so you or your crew run the machine. Return the machine with the same fuel level, or a refuelling charge applies (minimum $50 + GST). Cleaning charges may apply for mud, concrete or other build-up (minimum $150 + GST)." },
   { q: "How can I keep the cost of excavator hire down?", a: "Pick the smallest machine that can do the job, check the weekly rate against the days you need, and plan the work so the machine is busy every day you have it. Booking early helps you get the machine on the day you want it." },
@@ -76,7 +76,7 @@ const faqSchema = {
           How Much Does Excavator Hire Cost in Sydney? Price Guide
         </h1>
         <p class="text-xl text-[var(--color-text-muted)] mb-6">
-          Excavator hire in Sydney costs $200 to $450 a day plus GST, depending on the machine. A week's hire runs from $1,000 for a 0.8T to $2,000 for a 14.5T. Delivery and collection are quoted for your site, and fuel and attachments are extra.
+          Excavator hire in Sydney costs $200 to $450 a day plus GST, depending on the machine. A week's hire runs from $1,000 for a 0.8T to $2,000 for a 14.5T, plus GST. Delivery and collection are quoted for your site, and fuel and attachments are extra.
         </p>
         <div class="flex items-center gap-4 text-sm text-[var(--color-text-muted)]">
           <span>By <strong class="text-[var(--color-text)]">BuildHire</strong></span>
@@ -102,9 +102,9 @@ const faqSchema = {
             <thead>
               <tr class="bg-[var(--color-primary)] text-white">
                 <th class="text-left px-4 sm:px-6 py-4 font-semibold">Machine</th>
-                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per day</th>
-                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per week (7 days)</th>
-                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Weekly hire, per day</th>
+                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per day, plus GST</th>
+                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Per week (7 days), plus GST</th>
+                <th class="text-left px-4 sm:px-6 py-4 font-semibold">Weekly hire, per day, plus GST</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-gray-200">
@@ -119,7 +119,7 @@ const faqSchema = {
             </tbody>
           </table>
         </div>
-        <p class="text-xs text-[var(--color-text-muted)] mb-8">All prices include GST. Fuel not included. Delivery and collection are quoted for your site. Source: BuildHire's own hire rates, checked 26 December 2026. Weekly hire per day is the week price divided by 7, rounded to the dollar.</p>
+        <p class="text-xs text-[var(--color-text-muted)] mb-8">All prices are plus GST. Fuel not included. Delivery and collection are quoted for your site. Source: BuildHire's own hire rates, checked 27 December 2026. Weekly hire per day is the week price divided by 7, rounded to the dollar.</p>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">What's Included in the Hire Rate?</h2>
         <p class="text-[var(--color-text-muted)] mb-4">BuildHire's dry hire rates include:</p>
@@ -143,7 +143,7 @@ const faqSchema = {
         <p class="text-[var(--color-text-muted)] mb-8">Send us the site address and dates <a href="/#booking" class="text-[var(--color-primary)] font-semibold">online</a> or on <a href="tel:1300157882" class="text-[var(--color-primary)] font-semibold">1300 157 882</a> for a delivery quote.</p>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">Weekly Rates</h2>
-        <p class="text-[var(--color-text-muted)] mb-6">A BuildHire week is 7 days. On the 3.5T, 5.5T and 14.5T, a week costs less than 5 daily rates ($1,550 vs $1,700, $1,650 vs $1,850 and $2,000 vs $2,250). On the 0.8T and 1T a week costs the same as 5 days ($1,000), and on the 1.7T it costs $75 more ($1,100 vs $1,025). If you need a machine for longer than a week, call <a href="tel:1300157882" class="text-[var(--color-primary)] font-semibold">1300 157 882</a>.</p>
+        <p class="text-[var(--color-text-muted)] mb-6">A BuildHire week is 7 days. On the 3.5T, 5.5T and 14.5T, a week costs less than 5 daily rates ($1,550 vs $1,700, $1,650 vs $1,850 and $2,000 vs $2,250). On the 0.8T and 1T a week costs the same as 5 days ($1,000), and on the 1.7T it costs $75 more ($1,100 vs $1,025). All of these are plus GST. If you need a machine for longer than a week, call <a href="tel:1300157882" class="text-[var(--color-primary)] font-semibold">1300 157 882</a>.</p>
 
         <h2 class="text-2xl font-bold text-[var(--color-text)] mt-10 mb-4">What Affects the Cost of Excavator Hire?</h2>
         <p class="text-[var(--color-text-muted)] mb-4">Several factors influence the total cost of your excavator hire:</p>
@@ -186,7 +186,7 @@ const faqSchema = {
                   <td class="px-6 py-4 font-medium text-[var(--color-text)]">{row.project}</td>
                   <td class="px-6 py-4 text-[var(--color-text-muted)]">{row.machine}</td>
                   <td class="px-6 py-4 text-[var(--color-text-muted)]">{row.duration}</td>
-                  <td class="px-6 py-4 font-bold text-[var(--color-primary)]">{row.cost}</td>
+                  <td class="px-6 py-4 font-bold text-[var(--color-primary)]">{row.cost} plus GST</td>
                 </tr>
               ))}
             </tbody>

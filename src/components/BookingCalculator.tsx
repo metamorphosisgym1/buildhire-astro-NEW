@@ -90,7 +90,7 @@ export const equipmentData: Record<string,{ name: string; rate: number; weeklyRa
     { name: "1.7T Mini Excavator (ViO17 Yanmar)", rate: 205, weeklyRate: 1100 },
     { name: "3.5T Excavator (ViO35-7 Yanmar)", rate: 340, weeklyRate: 1550 },
     { name: "5.5T Excavator (ViO55 Yanmar)", rate: 370, weeklyRate: 1650 },
-    { name: "8T Excavator (ViO80 Yanmar)", rate: 0, comingSoon: true },
+    { name: "8T Excavator (ViO80 Yanmar)", rate: 420, comingSoon: true },
     { name: "14.5T Excavator (Case CX145C)", rate: 450, weeklyRate: 2000 },
   ],
   "Mini Dumpers": [
@@ -403,11 +403,11 @@ export default function BookingCalculator() {
                     <span className="flex-1 font-medium">{renderEquipmentName(m.name)}</span>
                     {m.comingSoon ? (
                       <span className="text-xs font-semibold bg-amber-500/90 text-white px-2 py-0.5 rounded-full">
-                        Coming Soon
+                        Coming soon, {money(m.rate)}/day plus GST
                       </span>
                     ) : (
                       <span className="text-[var(--color-primary)] font-semibold whitespace-nowrap">
-                        {money(m.rate)}/day
+                        {money(m.rate)}/day <span className="text-xs font-normal">plus GST</span>
                       </span>
                     )}
                   </button>
@@ -445,8 +445,7 @@ export default function BookingCalculator() {
                 <div>
                   <p className="text-sm font-semibold text-foreground">{renderEquipmentName(machine)}</p>
                   <p className="text-xs text-[var(--color-primary)] font-medium">
-                    {money(selectedMachine?.rate ?? 0)}/day plus GST
-                    {selectedMachine?.weeklyRate ? ` · ${money(selectedMachine.weeklyRate)}/week` : ""}
+                    {money(selectedMachine?.rate ?? 0)}/day{selectedMachine?.weeklyRate ? ` · ${money(selectedMachine.weeklyRate)}/week` : ""} plus GST
                   </p>
                 </div>
               </div>
@@ -548,7 +547,7 @@ export default function BookingCalculator() {
                     <span className="text-muted-foreground">Delivery & Collection</span>
                     <span className="font-medium text-foreground">Price on request</span>
                   </div>
-                  {weekIsCheaper && <p className="mt-2 text-foreground">A full 7 day week is {money(weeklyRate)}.</p>}
+                  {weekIsCheaper && <p className="mt-2 text-foreground">A full 7 day week is {money(weeklyRate)} plus GST.</p>}
                 </div>
               )}
 
@@ -608,7 +607,7 @@ export default function BookingCalculator() {
                   <span className="text-muted-foreground">Est. Hire Cost</span>
                   <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} plus GST</span>
                 </div>
-                {weekIsCheaper && <p className="text-foreground">A full 7 day week is {money(weeklyRate)}.</p>}
+                {weekIsCheaper && <p className="text-foreground">A full 7 day week is {money(weeklyRate)} plus GST.</p>}
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Delivery Suburb</span>
                   <span className="font-medium text-foreground">{suburb}</span>

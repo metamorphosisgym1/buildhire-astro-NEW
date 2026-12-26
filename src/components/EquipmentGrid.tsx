@@ -323,7 +323,7 @@ function EquipmentCard({
           <h3 className="text-lg font-bold text-foreground">{renderEquipmentName(item.name)}</h3>
         </div>
         {item.badge === "coming-soon" ? (
-          <p className="text-muted-foreground text-sm mb-1">Coming soon</p>
+          <p className="text-muted-foreground text-sm mb-1">Coming soon, $420/day <span className="text-xs">(plus GST)</span></p>
         ) : (
           <p className="text-muted-foreground text-sm mb-1">From {item.rate} <span className="text-xs">(plus GST)</span></p>
         )}
