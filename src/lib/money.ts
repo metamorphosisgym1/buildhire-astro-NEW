@@ -1,4 +1,4 @@
-// Dollar amount as shown to customers: whole dollars plain ($1,210), cents always two digits ($225.50).
+// Dollar amount as shown to customers: whole dollars plain ($1,100), cents always two digits ($205).
 export const money = (n: number): string =>
   "$" +
   n.toLocaleString(

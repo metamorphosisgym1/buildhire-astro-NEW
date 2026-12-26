@@ -85,37 +85,37 @@ const machineImages: Record<string, string> = {
 
 export const equipmentData: Record<string,{ name: string; rate: number; weeklyRate?: number; comingSoon?: boolean }[]> = {
   Excavators: [
-    { name: "0.8T Mini Excavator (SV08 Yanmar)", rate: 220, weeklyRate: 1100 },
-    { name: "1T Mini Excavator (Kubota U10-5)", rate: 220, weeklyRate: 1100 },
-    { name: "1.7T Mini Excavator (ViO17 Yanmar)", rate: 225.5, weeklyRate: 1210 },
-    { name: "3.5T Excavator (ViO35-7 Yanmar)", rate: 374, weeklyRate: 1705 },
-    { name: "5.5T Excavator (ViO55 Yanmar)", rate: 407, weeklyRate: 1815 },
+    { name: "0.8T Mini Excavator (SV08 Yanmar)", rate: 200, weeklyRate: 1000 },
+    { name: "1T Mini Excavator (Kubota U10-5)", rate: 200, weeklyRate: 1000 },
+    { name: "1.7T Mini Excavator (ViO17 Yanmar)", rate: 205, weeklyRate: 1100 },
+    { name: "3.5T Excavator (ViO35-7 Yanmar)", rate: 340, weeklyRate: 1550 },
+    { name: "5.5T Excavator (ViO55 Yanmar)", rate: 370, weeklyRate: 1650 },
     { name: "8T Excavator (ViO80 Yanmar)", rate: 0, comingSoon: true },
-    { name: "14.5T Excavator (Case CX145C)", rate: 539, weeklyRate: 2200 },
+    { name: "14.5T Excavator (Case CX145C)", rate: 450, weeklyRate: 2000 },
   ],
   "Mini Dumpers": [
-    { name: "Cormidi C7x 700kg Petrol High Tip", rate: 220, weeklyRate: 1100 },
-    { name: "Cormidi C85", rate: 220, weeklyRate: 1100 },
+    { name: "Cormidi C7x 700kg Petrol High Tip", rate: 200, weeklyRate: 1000 },
+    { name: "Cormidi C85", rate: 200, weeklyRate: 1000 },
   ],
   Attachments: [
-    { name: "Hydraulic Hammer 1T", rate: 143 },
-    { name: "Hydraulic Hammer 1.7T", rate: 165 },
-    { name: "Hydraulic Hammer 3.5T", rate: 154 },
-    { name: "Hydraulic Hammer 5.5T", rate: 209 },
-    { name: "Hydraulic Hammer 14.5T", rate: 253 },
-    { name: "Auger Drive 1T", rate: 198 },
-    { name: "Auger Drive 1.7T", rate: 209 },
-    { name: "Auger Drive 3.5T", rate: 220 },
-    { name: "Auger Drive 5.5T", rate: 220 },
-    { name: "Auger Drive 14.5T", rate: 275 },
-    { name: "Rock Grab 3.5T", rate: 154 },
-    { name: "Rock Grab 5.5T", rate: 165 },
-    { name: "Rock Grab 14.5T", rate: 165 },
-    { name: "Sieve Bucket 1.7T (Tiger Buckets)", rate: 55 },
-    { name: "Sieve Bucket 3.5T (Tiger Buckets)", rate: 55 },
-    { name: "Sieve Bucket 5.5T (Tiger Buckets)", rate: 55 },
-    { name: "Sieve Bucket 14.5T (Tiger Buckets)", rate: 55 },
-    { name: "Plant trailer (1.7T collection)", rate: 55 },
+    { name: "Hydraulic Hammer 1T", rate: 130 },
+    { name: "Hydraulic Hammer 1.7T", rate: 150 },
+    { name: "Hydraulic Hammer 3.5T", rate: 140 },
+    { name: "Hydraulic Hammer 5.5T", rate: 190 },
+    { name: "Hydraulic Hammer 14.5T", rate: 230 },
+    { name: "Auger Drive 1T", rate: 180 },
+    { name: "Auger Drive 1.7T", rate: 190 },
+    { name: "Auger Drive 3.5T", rate: 200 },
+    { name: "Auger Drive 5.5T", rate: 200 },
+    { name: "Auger Drive 14.5T", rate: 250 },
+    { name: "Rock Grab 3.5T", rate: 140 },
+    { name: "Rock Grab 5.5T", rate: 150 },
+    { name: "Rock Grab 14.5T", rate: 150 },
+    { name: "Sieve Bucket 1.7T (Tiger Buckets)", rate: 50 },
+    { name: "Sieve Bucket 3.5T (Tiger Buckets)", rate: 50 },
+    { name: "Sieve Bucket 5.5T (Tiger Buckets)", rate: 50 },
+    { name: "Sieve Bucket 14.5T (Tiger Buckets)", rate: 50 },
+    { name: "Plant trailer (1.7T collection)", rate: 50 },
   ],
 };
 
@@ -270,7 +270,7 @@ export default function BookingCalculator() {
         job_type: jobType,
         site_access: siteAccess,
         found_us: aiAsked ? `${foundUs} (asked: ${aiAsked})` : foundUs,
-        estimate: `${money(effectiveEquipmentCost)} incl GST, delivery extra`,
+        estimate: `${money(effectiveEquipmentCost)} plus GST, delivery extra`,
       },
       eventId
     );
@@ -445,7 +445,7 @@ export default function BookingCalculator() {
                 <div>
                   <p className="text-sm font-semibold text-foreground">{renderEquipmentName(machine)}</p>
                   <p className="text-xs text-[var(--color-primary)] font-medium">
-                    {money(selectedMachine?.rate ?? 0)}/day incl GST
+                    {money(selectedMachine?.rate ?? 0)}/day plus GST
                     {selectedMachine?.weeklyRate ? ` · ${money(selectedMachine.weeklyRate)}/week` : ""}
                   </p>
                 </div>
@@ -542,7 +542,7 @@ export default function BookingCalculator() {
                   </div>
                   <div className="flex justify-between mb-1">
                     <span className="text-muted-foreground">Estimated Hire Cost</span>
-                    <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} incl GST</span>
+                    <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} plus GST</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Delivery & Collection</span>
@@ -606,7 +606,7 @@ export default function BookingCalculator() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-muted-foreground">Est. Hire Cost</span>
-                  <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} incl GST</span>
+                  <span className="font-semibold text-[var(--color-primary)]">{money(effectiveEquipmentCost)} plus GST</span>
                 </div>
                 {weekIsCheaper && <p className="text-foreground">A full 7 day week is {money(weeklyRate)}.</p>}
                 <div className="flex justify-between">

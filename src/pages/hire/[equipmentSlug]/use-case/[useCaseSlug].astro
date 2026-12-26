@@ -125,7 +125,7 @@ const faqSchema = {
       <div class="max-w-5xl mx-auto px-6">
         <div class="bg-[var(--color-bg)] rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <div class="text-sm text-[var(--color-text-muted)] mb-1">Hire Rate (incl GST)</div>
+            <div class="text-sm text-[var(--color-text-muted)] mb-1">Hire Rate (plus GST)</div>
             <div class="text-4xl font-bold text-[var(--color-primary)]">{item.price}</div>
             <div class="text-sm text-[var(--color-text-muted)] mt-1">+ {item.delivery}</div>
           </div>
@@ -154,7 +154,7 @@ const faqSchema = {
           {[
             { icon: "power", title: "Purpose-Built Performance", desc: `The ${item.shortName} delivers the power and precision needed for ${useCase.name.toLowerCase()} work.` },
             { icon: "truck", title: "Sydney Delivery", desc: delivery },
-            { icon: "price", title: `From ${item.price}`, desc: "Daily rates shown online, incl GST. Delivery and collection quoted for your site." },
+            { icon: "price", title: `From ${item.price}`, desc: "Daily rates shown online, plus GST. Delivery and collection quoted for your site." },
             { icon: "fleet", title: "Late-Model Fleet", desc: "All machines are regularly serviced and maintained to the highest standards." }
           ].map(card => (
             <div class="bg-white rounded-xl p-6 shadow-sm">

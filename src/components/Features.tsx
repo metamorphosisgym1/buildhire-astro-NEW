@@ -10,7 +10,7 @@ const features = [
   {
     icon: DollarSign,
     title: "Transparent Pricing",
-    desc: "Daily rates shown online, incl GST.",
+    desc: "Daily rates shown online, plus GST.",
   },
   {
     icon: Shield,
