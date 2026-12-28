@@ -184,7 +184,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Blacktown", "Baulkham Hills", "Kellyville", "Rouse Hill", "Hornsby"],
     nearbyAreaSlugs: ["blacktown", "baulkham-hills", "kellyville", "rouse-hill", "hornsby"],
-    coordinates: { lat: -33.7300, lng: 151.0040 }
+    coordinates: { lat: -33.7300, lng: 151.0040 },
+    local: {
+      heading: "Early Starts and Late Finishes in the Hills",
+      paragraphs: [
+        "Your development consent sets the hours you can dig. The Hills Shire Council says it only lets a job run outside those hours in exceptional or unforeseen cases, and you have to apply first. It will not approve early morning starts, and even an approved job must stop by 8pm.",
+        "If you do get approval, the council's conditions include telling the neighbours and giving them the site manager's contact details. Book the machine for enough days to finish inside your normal hours. A 7 day week costs less than seven single days.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Side access and small yards. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Yards where the gap is wider than about 950mm. Digs to about 2.21m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Retaining walls, drainage and bigger digs with driveway access. About 1,740mm wide." },
+      { name: "Mini dumper", href: "/equipment/mini-dumper-hire-sydney/", why: "Moves soil out to the street when a truck cannot get in." },
+    ]
   },
   {
     slug: "hornsby",
@@ -614,7 +627,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Schofields", "Marsden Park", "Box Hill", "Rouse Hill", "Blacktown"],
     nearbyAreaSlugs: ["schofields", "marsden-park", "box-hill", "rouse-hill", "blacktown"],
-    coordinates: { lat: -33.6900, lng: 150.8600 }
+    coordinates: { lat: -33.6900, lng: 150.8600 },
+    local: {
+      heading: "Check the Flood Map Before You Dig in Riverstone",
+      paragraphs: [
+        "Blacktown City Council adopted a flood study for Eastern Creek in 2023 and one for overland flow in 2024. It is now working on a flood risk plan for Riverstone itself, around the town centre in particular. So on a low block, look up your address before you book a machine.",
+        "The council's online map shows the flooding it has mapped. Pick the Flooding Precincts layer. If you need flood levels for your own property, ask the council for a flood advice letter. It charges a fee for that. If your address shows on the map, plan where the dug soil will sit before the machine arrives.",
+      ]
+    },
+    machines: [
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Drains, footings and back yards behind a house. Digs to about 2.21m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "House sites with a driveway. Digs to about 3.25m." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Bigger house sites and site cuts. Digs to about 3.9m." },
+      { name: "14.5T excavator", href: "/equipment/145t-excavator-hire-sydney/", why: "Bulk digging on estate and commercial sites. Call 1300 157 882 about truck access." },
+    ]
   },
   {
     slug: "windsor",
@@ -887,7 +913,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Liverpool", "Bankstown", "Cabramatta", "Parramatta", "Campbelltown"],
     nearbyAreaSlugs: ["liverpool", "bankstown", "cabramatta", "parramatta", "campbelltown"],
-    coordinates: { lat: -33.8700, lng: 150.9500 }
+    coordinates: { lat: -33.8700, lng: 150.9500 },
+    local: {
+      heading: "Flood Land and Creeks Around Fairfield",
+      paragraphs: [
+        "Fairfield City Council says the city sits on a number of flood plains, and that many of its suburbs are prone to flooding. Eight major creek lines run through the area, about 80km in all, and they drain to the Georges River and the Hawkesbury-Nepean.",
+        "The council has planning controls for flood prone land, set out in its development control plan. Its website has the flood studies and maps. Check your address there, or ask the council, before you change ground levels or book a machine for a low block.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Side access and small yards. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Drains, footings and back yards. Digs to about 2.21m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "House sites with a driveway. Digs to about 3.25m." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Bigger sites and deeper digs, to about 3.9m." },
+    ]
   },
   {
     slug: "cabramatta",

@@ -6,6 +6,7 @@ import Footer from '../../components/Footer';
 import HeroActions from '../../components/HeroActions.astro';
 import StickyBottomBar from '../../components/StickyBottomBar';
 import { aeoAnswers } from '../../data/aeo-answers';
+import { answerLinks } from '../../data/answerLinks';
 import { createMarkdownProcessor } from '@astrojs/markdown-remark';
 import pageDates from '../../data/page-dates.json';
 import { equipment, sydneyHirePath } from '../../data/equipment';
@@ -35,6 +36,13 @@ const relatedQuestions = (answer.relatedQuestions ?? []).map((question) => ({
   ...question,
   a: normaliseDeliveryCopy(question.a),
 }));
+
+// A slug with no match stops the build, so a renamed or removed answer never leaves a dead link.
+const nextAnswers = (answerLinks[answer.slug] ?? []).map((slug) => {
+  const next = aeoAnswers.find((item) => item.slug === slug);
+  if (!next) throw new Error(`answerLinks.ts: no answer page called ${slug}`);
+  return next;
+});
 
 const title = `${answer.question} | BuildHire Answer`;
 const description = shortAnswer;
@@ -193,6 +201,22 @@ const breadcrumbSchema = {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+    )}
+
+    <!-- Read next: links to other answer pages -->
+    {nextAnswers.length > 0 && (
+      <section class="bg-[var(--color-bg)] pt-16">
+        <div class="max-w-3xl mx-auto px-6">
+          <h2 class="text-xl font-bold text-[var(--color-text)] mb-6">More Excavator Hire Answers</h2>
+          <ul class="space-y-3">
+            {nextAnswers.map((next) => (
+              <li>
+                <a href={`/answers/${next.slug}/`} class="block p-4 rounded-xl bg-white border border-[var(--color-border)] font-semibold text-[var(--color-text)] underline underline-offset-4 hover:border-[var(--color-primary)] transition-colors">{next.question}</a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     )}
