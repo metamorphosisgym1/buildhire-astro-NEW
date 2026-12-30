@@ -30,10 +30,11 @@ const relatedItems = faq.relatedEquipment
   ? equipment.filter(e => faq.relatedEquipment!.includes(e.slug))
   : [];
 
-// Related FAQs in same category
-const relatedFaqs = faqs
-  .filter(f => !f.onHub && f.category === faq.category && f.slug !== faq.slug)
-  .slice(0, 4);
+// Related FAQs in same category: the next four after this one, wrapping round, so every question gets links and not only
+// the first four.
+const categoryFaqs = faqs.filter(f => !f.onHub && f.category === faq.category);
+const faqPosition = categoryFaqs.findIndex(f => f.slug === faq.slug);
+const relatedFaqs = [...categoryFaqs.slice(faqPosition + 1), ...categoryFaqs.slice(0, faqPosition)].slice(0, 4);
 
 const faqSchema = {
   "@context": "https://schema.org",
