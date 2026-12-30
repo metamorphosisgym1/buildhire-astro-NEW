@@ -1,5 +1,5 @@
 ---
-import { hasNextDay } from '../../../lib/nextDay';
+import { hasNextDay, isOuterRegion } from '../../../lib/nextDay';
 import { telLink } from '../../../lib/telLink';
 import WhyIcon from '../../../components/WhyIcon.astro';
 import Layout from '../../../layouts/Layout.astro';
@@ -32,9 +32,14 @@ const canonicalPath = `/hire/${item.slug}/${location.slug}/`;
 const relatedEquipment = equipment
   .filter((candidate) => candidate.category === item.category && candidate.slug !== item.slug)
   .slice(0, 3);
-const nearbyLocations = locations
-  .filter((candidate) => candidate.region === location.region && candidate.slug !== location.slug && !isFolded(item.slug, candidate.slug))
-  .slice(0, 5);
+// Five links to the same machine in other areas. All areas (Sydney, or the rest of NSW) sit in one list with neighbours
+// from the same region side by side; each page links to the next five and the list wraps round, so every page gets five.
+const outer = isOuterRegion(location.region);
+const linkedAreas = locations
+  .filter((candidate) => isOuterRegion(candidate.region) === outer && !isFolded(item.slug, candidate.slug))
+  .sort((a, b) => a.region.localeCompare(b.region));
+const position = linkedAreas.findIndex((candidate) => candidate.slug === location.slug);
+const nearbyLocations = [...linkedAreas.slice(position + 1), ...linkedAreas.slice(0, position)].slice(0, 5);
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -244,8 +249,8 @@ const faqSchema = {
     {nearbyLocations.length > 0 && (
       <section class="bg-white py-16">
         <div class="max-w-5xl mx-auto px-6">
-          <h2 class="text-3xl font-bold text-[var(--color-text)] mb-4">{item.shortName} Hire Across {location.region}</h2>
-          <p class="text-[var(--color-text-muted)] mb-8">Explore nearby service-area pages for the same equipment. Delivery and collection are quoted for each site and hire period.</p>
+          <h2 class="text-3xl font-bold text-[var(--color-text)] mb-4">{item.shortName} Hire Across {outer ? 'NSW' : 'Sydney'}</h2>
+          <p class="text-[var(--color-text-muted)] mb-8">See the same machine in other areas we deliver to. Delivery and collection are quoted for each site and hire period.</p>
           <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
             {nearbyLocations.map((nearby) => (
               <a href={`/hire/${item.slug}/${nearby.slug}/`} class="rounded-xl border border-gray-100 bg-[var(--color-bg)] px-5 py-4 font-medium text-[var(--color-text)] hover:border-[var(--color-primary)] hover:text-[var(--color-primary)] transition">

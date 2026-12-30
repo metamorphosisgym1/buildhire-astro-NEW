@@ -10,6 +10,9 @@ const UNCONFIRMED_TOWNS = ['appin', 'picton', 'richmond', 'windsor'];
 const UP_TO_5T5_TOWNS = ['wollongong', 'blue-mountains'];
 const OUTER_REGIONS = ['Hawkesbury', 'Macarthur', 'Illawarra', 'Blue Mountains', 'Central West', 'Mid North Coast', 'New England', 'Riverina', 'South Coast'];
 
+/** @param {string} region */
+export const isOuterRegion = (region) => OUTER_REGIONS.includes(region);
+
 /** @param {string} machineSlug */
 export const isCoveredMachine = (machineSlug) => machineSlug.endsWith('excavator');
 
