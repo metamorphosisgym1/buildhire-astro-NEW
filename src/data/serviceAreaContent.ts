@@ -235,7 +235,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Cronulla", "Miranda", "Caringbah", "St George", "Hurstville"],
     nearbyAreaSlugs: ["cronulla", "miranda", "caringbah", "st-george", "hurstville"],
-    coordinates: { lat: -34.0300, lng: 151.0560 }
+    coordinates: { lat: -34.0300, lng: 151.0560 },
+    local: {
+      heading: "Digging Past Your Front Boundary in Sutherland Shire",
+      paragraphs: [
+        "The strip between your boundary and the road is council land. You need a Road Opening Permit from Sutherland Shire Council before you excavate there, because pipes and cables run under it. You also apply for a road opening to connect your drains to the council's stormwater drain in the street.",
+        "A skip bin on the road or nature strip needs council approval too. It can stay up to 14 days on the nature strip or footpath, or 7 days on the road. A skip on your own land does not need a permit. If the skip sits out the front, a mini dumper can bring the soil to it from the back yard.",
+      ]
+    },
+    machines: [
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Garden and drainage work down a side path. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Trenches and footings where the gap is wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Pools, retaining walls and drainage. About 1,740mm wide." },
+      { name: "Mini dumper", href: "/equipment/mini-dumper-hire-sydney/", why: "Fits narrow side access and tips straight into a skip or trailer." },
+    ]
   },
   {
     slug: "chatswood",
@@ -415,7 +428,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Sydney CBD", "Strathfield", "Burwood", "Bankstown", "Eastern Suburbs"],
     nearbyAreaSlugs: ["sydney", "strathfield", "burwood", "bankstown", "eastern-suburbs"],
-    coordinates: { lat: -33.9000, lng: 151.1500 }
+    coordinates: { lat: -33.9000, lng: 151.1500 },
+    local: {
+      heading: "Brick Footpaths and Rock Breaking Hours in the Inner West",
+      paragraphs: [
+        "Many Inner West streets have brick footpaths from the early 20th century. Inner West Council counts them as heritage, so you need its approval to open one. The bricks have to be lifted carefully, stored safely and laid again on 20mm of river sand. If your pipe or drain runs under an Inner West Council footpath or road, get a Road Opening Permit before you dig.",
+        "Under that permit, work normally runs 7am to 6pm Monday to Friday and 8am to 1pm Saturday, with none on Sundays or public holidays. Rock breaking hours are shorter: 8am to 12pm Monday to Saturday, and 2pm to 5pm Monday to Friday, for no more than 3 hours at a stretch. Plan your hammer hire for street work around those hours. A skip bin on the road needs its own permit.",
+      ]
+    },
+    machines: [
+      { name: "0.8T mini excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", why: "Terraces and side passages. Tracks pull in to about 680mm. It does not take attachments." },
+      { name: "1T mini excavator", href: "/equipment/1t-mini-excavator-hire-sydney/", why: "Small yards and service trenches. Tracks pull in to about 750mm." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Drains and footings where the gap is wider than about 950mm." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Sites with lane or driveway access. About 1,740mm wide." },
+    ]
   },
   // Generic template for remaining locations
   {
@@ -964,7 +990,20 @@ export const serviceAreaContent: ServiceAreaContent[] = [
     ],
     nearbyAreas: ["Sutherland", "St George", "Bankstown"],
     nearbyAreaSlugs: ["sutherland", "st-george", "bankstown"],
-    coordinates: { lat: -34.0560, lng: 151.1520 }
+    coordinates: { lat: -34.0560, lng: 151.1520 },
+    local: {
+      heading: "Check for Acid Sulfate Soil Before You Dig in Cronulla",
+      paragraphs: [
+        "Parts of the Sutherland Shire have acid sulfate soil. The council says it is typically found in low-lying areas near the coast. Left alone, it is harmless. Dig it up or drain it and it can form sulfuric acid, which can kill plants and corrode concrete.",
+        "The council's acid sulfate soils map puts land into five classes, by how likely the soil is and how deep. Look up your block on the map before you dig a pool or footings. Ask the council if you need a soil assessment first.",
+      ]
+    },
+    machines: [
+      { name: "0.8T mini excavator", href: "/equipment/08t-mini-excavator-hire-sydney/", why: "The tightest side gates. Digs to about 1.46m. It does not take attachments." },
+      { name: "1.7T mini excavator", href: "/equipment/17t-mini-excavator-hire-sydney/", why: "Footings and garden levels. Digs to about 2.2m." },
+      { name: "3.5T excavator", href: "/equipment/35t-excavator-hire-sydney/", why: "Pools and retaining walls with driveway access. Digs to about 3.25m." },
+      { name: "5.5T excavator", href: "/equipment/55t-excavator-hire-sydney/", why: "Bigger earthworks on open blocks. Digs to about 3.9m." },
+    ]
   },
   {
     slug: "ryde",
