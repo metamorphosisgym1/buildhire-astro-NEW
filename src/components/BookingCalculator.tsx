@@ -150,6 +150,8 @@ export default function BookingCalculator() {
   const [foundUs, setFoundUs] = useState("");
   const [aiAsked, setAiAsked] = useState("");
   const [phoneError, setPhoneError] = useState(false);
+  // The step whose button was pressed with something still blank, so each blank field can say so.
+  const [checkedStep, setCheckedStep] = useState(0);
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [phonesShut, setPhonesShut] = useState(false);
@@ -216,6 +218,12 @@ export default function BookingCalculator() {
   const startInPast = Boolean(startDate && today && startDate < today);
   const endBeforeStart = Boolean(startDate && endDate && endDate < startDate);
   const datesOk = Boolean(startDate && endDate) && !startInPast && !endBeforeStart;
+  const blank = (forStep: number, value: string) => checkedStep === forStep && !value.trim();
+  // Shows the messages for this step and puts the cursor in the first field to fix.
+  const showBlanks = (forStep: number, firstField: string) => {
+    setCheckedStep(forStep);
+    document.getElementById(firstField)?.focus();
+  };
 
   const selectedMachine = Object.values(equipmentData)
     .flat()
@@ -246,8 +254,13 @@ export default function BookingCalculator() {
 
   // Sends the booking to GHL through the same route as the /hire-now/ form (WhatsApp retired 28 Nov 2026).
   const handleSendBooking = async () => {
+    if (!name.trim() || !phone.trim()) {
+      showBlanks(3, !name.trim() ? "booking-name" : "booking-phone");
+      return;
+    }
     if (!isAustralianMobile(phone)) {
       setPhoneError(true);
+      document.getElementById("booking-phone")?.focus();
       return;
     }
     if (sent || sending) return;
@@ -414,8 +427,15 @@ export default function BookingCalculator() {
                 ))}
               </div>
 
+              {checkedStep === 1 && !machine && (
+                <p role="alert" className="text-sm text-destructive mb-3">Pick a machine from the list first.</p>
+              )}
               <button
                 onClick={() => {
+                  if (!machine) {
+                    setCheckedStep(1);
+                    return;
+                  }
                   trackBuildHireEvent("booking_step_completed", {
                     completed_step: 1,
                     equipment_category: category,
@@ -423,8 +443,7 @@ export default function BookingCalculator() {
                   });
                   setStep(2);
                 }}
-                disabled={!machine}
-                className="w-full bg-primary text-primary-foreground h-12 md:h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
+                className="w-full bg-primary text-primary-foreground h-12 md:h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform"
               >
                 Next: Pick Dates & Delivery →
               </button>
@@ -458,11 +477,12 @@ export default function BookingCalculator() {
                     type="date"
                     value={startDate}
                     min={today || undefined}
-                    aria-invalid={startInPast}
-                    aria-describedby={startInPast ? "booking-date-error" : undefined}
+                    aria-invalid={startInPast || blank(2, startDate)}
+                    aria-describedby={startInPast ? "booking-date-error" : blank(2, startDate) ? "booking-start-blank" : undefined}
                     onChange={(e) => setStartDate(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
+                    className="scroll-mt-32 w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
+                  {blank(2, startDate) && <p id="booking-start-blank" role="alert" className="text-sm text-destructive mt-1">Add your start date.</p>}
                 </div>
                 <div>
                   <label htmlFor="booking-end" className="label-text text-xs text-muted-foreground mb-2 block">End Date</label>
@@ -471,11 +491,12 @@ export default function BookingCalculator() {
                     type="date"
                     value={endDate}
                     min={startDate || today || undefined}
-                    aria-invalid={endBeforeStart}
-                    aria-describedby={endBeforeStart ? "booking-date-error" : undefined}
+                    aria-invalid={endBeforeStart || blank(2, endDate)}
+                    aria-describedby={endBeforeStart ? "booking-date-error" : blank(2, endDate) ? "booking-end-blank" : undefined}
                     onChange={(e) => setEndDate(e.target.value)}
-                    className="w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
+                    className="scroll-mt-32 w-full bg-card border border-secondary rounded-lg px-3 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors appearance-none"
                   />
+                  {blank(2, endDate) && <p id="booking-end-blank" role="alert" className="text-sm text-destructive mt-1">Add your end date.</p>}
                 </div>
               </div>
 
@@ -492,9 +513,12 @@ export default function BookingCalculator() {
                   type="text"
                   value={suburb}
                   onChange={(e) => setSuburb(e.target.value)}
+                  aria-invalid={blank(2, suburb)}
+                  aria-describedby={blank(2, suburb) ? "booking-suburb-blank" : undefined}
                   placeholder="e.g. Parramatta 2150"
-                  className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                  className="scroll-mt-32 w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                 />
+                {blank(2, suburb) && <p id="booking-suburb-blank" role="alert" className="text-sm text-destructive mt-1">Add the delivery suburb.</p>}
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
@@ -564,6 +588,10 @@ export default function BookingCalculator() {
                 </button>
                 <button
                   onClick={() => {
+                    if (!datesOk || !suburb.trim()) {
+                      showBlanks(2, !startDate || startInPast ? "booking-start" : !endDate || endBeforeStart ? "booking-end" : "booking-suburb");
+                      return;
+                    }
                     trackBuildHireEvent("booking_step_completed", {
                       completed_step: 2,
                       equipment_category: category,
@@ -575,8 +603,7 @@ export default function BookingCalculator() {
                     });
                     setStep(3);
                   }}
-                  disabled={!datesOk || !suburb}
-                  className="flex-1 min-w-0 px-2 py-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
+                  className="flex-1 min-w-0 px-2 py-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform"
                 >
                   Next: Your Details →
                 </button>
@@ -627,9 +654,12 @@ export default function BookingCalculator() {
                     type="text"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
+                    aria-invalid={blank(3, name)}
+                    aria-describedby={blank(3, name) ? "booking-name-blank" : undefined}
                     placeholder="Your full name"
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                    className="scroll-mt-32 w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                   />
+                  {blank(3, name) && <p id="booking-name-blank" role="alert" className="text-sm text-destructive mt-1">Add your full name.</p>}
                 </div>
                 <div>
                   <label htmlFor="booking-phone" className="label-text text-xs text-muted-foreground mb-2 block">Phone Number</label>
@@ -642,12 +672,14 @@ export default function BookingCalculator() {
                       setPhone(e.target.value);
                       setPhoneError(false);
                     }}
-                    aria-invalid={phoneError}
+                    aria-invalid={phoneError || blank(3, phone)}
+                    aria-describedby={phoneError ? "booking-phone-error" : blank(3, phone) ? "booking-phone-blank" : undefined}
                     placeholder="e.g. 0412 345 678"
-                    className="w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
+                    className="scroll-mt-32 w-full bg-card border border-secondary rounded-lg px-4 py-3 text-base text-foreground focus:border-[var(--color-primary)] focus:outline-none transition-colors placeholder:text-muted-foreground/50"
                   />
+                  {blank(3, phone) && <p id="booking-phone-blank" role="alert" className="text-sm text-destructive mt-1">Add your phone number.</p>}
                   {phoneError && (
-                    <p role="alert" className="text-sm text-destructive mt-1">
+                    <p id="booking-phone-error" role="alert" className="text-sm text-destructive mt-1">
                       Please enter an Australian mobile, for example 0412 345 678.
                     </p>
                   )}
@@ -695,7 +727,7 @@ export default function BookingCalculator() {
                 </button>
                 <button
                   onClick={handleSendBooking}
-                  disabled={!name || !phone || sending}
+                  disabled={sending}
                   className="flex-1 min-w-0 px-2 py-2 leading-tight bg-primary text-primary-foreground min-h-12 md:min-h-14 rounded-md font-semibold text-base md:text-lg hover:scale-[1.02] transition-transform disabled:opacity-40 disabled:hover:scale-100"
                 >
                   {sending ? "Sending..." : "Check Dates and Book"}
