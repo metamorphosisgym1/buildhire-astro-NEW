@@ -204,7 +204,7 @@ const equipmentCatalog: Equipment[] = [
     category: "Dumpers",
     description: "Tracked mini dumper with high-tip capability. Perfect for moving soil and materials across difficult terrain.",
     longDescription: "The Cormidi C7X tracked mini dumper is the perfect companion for moving materials in tight spaces and across difficult terrain. Its high-tip capability allows it to tip directly into skips and trailers.",
-    price: "$190/day",
+    price: "$200/day",
     priceNum: "200",
     weeklyPrice: "$1,000/week",
     delivery: "Quoted for your site",
