@@ -23,8 +23,8 @@ const equipmentCatalog: Equipment[] = [
     category: "Excavators",
     description: "Ultra-compact mini excavator perfect for tight access residential jobs, backyard renovations, and narrow side passages.",
     longDescription: "The Yanmar SV08 is our smallest and most nimble machine, ideal for jobs where space is at a premium. With retractable tracks that narrow to under 700mm, it can access virtually any residential property.",
-    price: "$200/day",
-    priceNum: "200",
+    price: "$190/day",
+    priceNum: "190",
     weeklyPrice: "$1,000/week",
     delivery: "Quoted for your site",
     specs: [
@@ -43,7 +43,7 @@ const equipmentCatalog: Equipment[] = [
     faqs: [
       { q: "What is the minimum access width for the 0.8T mini excavator?", a: "The Yanmar SV08 tracks can retract to approximately 680mm, allowing it to pass through most standard residential gates and narrow side passages." },
       { q: "Do I need a licence to operate a 0.8T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
-      { q: "How much does it cost to hire a 0.8T mini excavator?", a: "BuildHire's 0.8T Yanmar SV08 starts from $200/day (plus GST). Weekly rate is $1,000/week (plus GST). Delivery and collection are quoted for your site and hire dates." }
+      { q: "How much does it cost to hire a 0.8T mini excavator?", a: "BuildHire's 0.8T Yanmar SV08 starts from $190/day (plus GST). Weekly rate is $1,000/week (plus GST). Delivery and collection are quoted for your site and hire dates." }
     ]
   },
   {
@@ -53,8 +53,8 @@ const equipmentCatalog: Equipment[] = [
     category: "Excavators",
     description: "Versatile 1-tonne mini excavator offering excellent digging power in confined spaces. Zero tail swing design.",
     longDescription: "The Kubota U10-5 combines compact dimensions with impressive digging capability. Its zero tail swing design means the rear of the machine stays within the track width with the tracks out, making it perfect for working in tight spaces.",
-    price: "$200/day",
-    priceNum: "200",
+    price: "$190/day",
+    priceNum: "190",
     weeklyPrice: "$1,000/week",
     delivery: "Quoted for your site",
     specs: [
@@ -71,7 +71,7 @@ const equipmentCatalog: Equipment[] = [
       { title: "Driveway Preparation", desc: "Excavating and levelling ground for new driveways." }
     ],
     faqs: [
-      { q: "How much does it cost to hire a 1T mini excavator?", a: "BuildHire's 1T Kubota U10-5 starts from $200/day (plus GST). Weekly rate is $1,000/week (plus GST). Delivery and collection are quoted for your site and hire dates." },
+      { q: "How much does it cost to hire a 1T mini excavator?", a: "BuildHire's 1T Kubota U10-5 starts from $190/day (plus GST). Weekly rate is $1,000/week (plus GST). Delivery and collection are quoted for your site and hire dates." },
       { q: "What is zero tail swing?", a: "Zero tail swing means the rear counterweight of the excavator does not extend beyond the track width when rotating. That holds with the tracks out. With the tracks pulled in, the rear can swing past them, so leave room beside walls and fences." },
       { q: "Do I need a licence to operate a 1T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." }
     ]
@@ -83,8 +83,8 @@ const equipmentCatalog: Equipment[] = [
     category: "Excavators",
     description: "Our most popular mini excavator. Ideal for plumbing trenches, landscaping, and general earthmoving with true zero tail swing.",
     longDescription: "The Yanmar ViO17 is a 1.7T mini excavator for landscaping, trenching and residential earthworks across Sydney.",
-    price: "$205/day",
-    priceNum: "205",
+    price: "$200/day",
+    priceNum: "200",
     weeklyPrice: "$1,100/week",
     delivery: "Quoted for your site",
     specs: [
@@ -101,7 +101,7 @@ const equipmentCatalog: Equipment[] = [
       { title: "Demolition", desc: "Break up concrete slabs, driveways, and small structures." }
     ],
     faqs: [
-      { q: "How much does it cost to hire a 1.7T mini excavator?", a: "BuildHire's 1.7T Yanmar ViO17 starts from $205/day (plus GST). Weekly rate is $1,100/week (plus GST). Delivery and collection are quoted for your site and hire dates." },
+      { q: "How much does it cost to hire a 1.7T mini excavator?", a: "BuildHire's 1.7T Yanmar ViO17 starts from $200/day (plus GST). Weekly rate is $1,100/week (plus GST). Delivery and collection are quoted for your site and hire dates." },
       { q: "What is the difference between a 0.8T and 1.7T mini excavator?", a: "The 1.7T excavator is larger and more powerful, offering greater digging depth (up to 2,210mm) and bucket capacity. It handles heavier earthworks and deeper trenches, and its tracks pull in to approximately 950mm for side access." },
       { q: "Do I need a licence to operate a 1.7T mini excavator in NSW?", a: "No. No licence is needed to operate a mini excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card. The head contractor may also ask for an excavator ticket or verification of competency." },
       { q: "Can the 1.7T excavator fit through a standard gate?", a: "It needs a clear opening wider than its tracks, which pull in to approximately 950mm. Measure the narrowest point on the way in before you book. If yours is tighter than that, call 1300 157 882 and we will help you pick a smaller machine." }
@@ -204,7 +204,7 @@ const equipmentCatalog: Equipment[] = [
     category: "Dumpers",
     description: "Tracked mini dumper with high-tip capability. Perfect for moving soil and materials across difficult terrain.",
     longDescription: "The Cormidi C7X tracked mini dumper is the perfect companion for moving materials in tight spaces and across difficult terrain. Its high-tip capability allows it to tip directly into skips and trailers.",
-    price: "$200/day",
+    price: "$190/day",
     priceNum: "200",
     weeklyPrice: "$1,000/week",
     delivery: "Quoted for your site",

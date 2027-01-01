@@ -93,7 +93,7 @@ export const faqs: FAQ[] = [
   {
     slug: "what-is-dry-hire",
     question: "What is dry hire?",
-    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $200 a day plus GST in Sydney. It costs less than hiring with an operator. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
+    answer: "Dry hire means you hire a machine without an operator and run it yourself. BuildHire dry hire starts at $190 a day plus GST in Sydney. It costs less than hiring with an operator. Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. No licence is needed to run an excavator in NSW. You must run it safely, and you need a White Card on a construction site. If you want a driver as well, that is wet hire, which an earthmoving contractor can supply.",
     category: "Dry Hire vs Wet Hire"
   },
   {
@@ -105,7 +105,7 @@ export const faqs: FAQ[] = [
   {
     slug: "is-dry-hire-cheaper-than-wet-hire",
     question: "Is dry hire cheaper than wet hire?",
-    answer: "Yes. With dry hire you do not pay for an operator. BuildHire's dry hire rates start from $200/day plus GST. If you are an experienced operator or owner-builder, dry hire offers exceptional value. For wet hire, ask a local earthmoving contractor for a quote.",
+    answer: "Yes. With dry hire you do not pay for an operator. BuildHire's dry hire rates start from $190/day plus GST. If you are an experienced operator or owner-builder, dry hire offers exceptional value. For wet hire, ask a local earthmoving contractor for a quote.",
     category: "Dry Hire vs Wet Hire"
   },
   // Site Clearing & Demolition

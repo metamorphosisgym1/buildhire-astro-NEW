@@ -54,7 +54,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "0.8T Mini Excavator (SV08 Yanmar)",
     category: "Excavators",
     image: sv08Img,
-    rate: "$200/day",
+    rate: "$190/day",
     badge: "available",
     brochureUrl: "https://tuttbryant.com.au/wp-content/uploads/2022/08/Yanmar-SV08-Excavator-Brochure.pdf",
     specs: {
@@ -71,7 +71,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "1T Mini Excavator (Kubota U10-5)",
     category: "Excavators",
     image: kubotaU10Img,
-    rate: "$200/day",
+    rate: "$190/day",
     badge: "available",
     specs: {
       "Included": "Mud bucket, GP bucket and ripper",
@@ -87,7 +87,7 @@ const availableEquipment: EquipmentItem[] = [
     name: "1.7T Mini Excavator (ViO17 Yanmar)",
     category: "Excavators",
     image: vio17Img,
-    rate: "$205/day",
+    rate: "$200/day",
     badge: "available",
     brochureUrl: "https://tuttbryant.com.au/wp-content/uploads/2022/08/Yanmar-ViO17-Excavator-Brochure.pdf",
     specs: {
