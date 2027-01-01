@@ -28,7 +28,7 @@ export default function Hero() {
           className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto"
           style={{ animationDelay: "0.2s" }}
         >
-          Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Dry hire from $200 a day, plus GST. BuildHire is a dry hire excavator yard in Arncliffe for <a href="/industries/builders/" className="underline underline-offset-4 hover:text-white transition-colors">builders, concretors</a> and <a href="/industries/plumbers/" className="underline underline-offset-4 hover:text-white transition-colors">plumbers</a> across Sydney.
+          Book a 0.8T to 14.5T excavator before 12pm for guaranteed next-day delivery across Sydney. Dry hire from $190 a day, plus GST. BuildHire is a dry hire excavator yard in Arncliffe for <a href="/industries/builders/" className="underline underline-offset-4 hover:text-white transition-colors">builders, concretors</a> and <a href="/industries/plumbers/" className="underline underline-offset-4 hover:text-white transition-colors">plumbers</a> across Sydney.
         </p>
         {/* Dual CTAs */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">

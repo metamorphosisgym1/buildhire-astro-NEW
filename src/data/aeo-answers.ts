@@ -259,7 +259,7 @@ BuildHire hires both excavators and mini dumpers. For pool excavation, hiring bo
   {
     slug: "excavator-hire-vs-buying",
     question: "Is it cheaper to hire or buy an excavator in NSW?",
-    shortAnswer: "Add up what owning a machine would cost you in a year, then divide by the day rate, $205 plus GST for a 1.7T. If you would dig fewer days than that, hiring costs less.",
+    shortAnswer: "Add up what owning a machine would cost you in a year, then divide by the day rate, $200 plus GST for a 1.7T. If you would dig fewer days than that, hiring costs less.",
     fullAnswer: `## Hire vs Buy: Which Is Cheaper for an Excavator in NSW?
 
 The hire vs buy decision for an excavator comes down to one question: how many days per year will you use the machine? For a one off job or a few weeks of digging a year, hiring costs less.
@@ -277,13 +277,13 @@ The purchase price is only the first cost. Price up each of these before you dec
 
 ### The Break-Even Point
 
-At BuildHire's daily rate of $205/day plus GST for a 1.7T mini excavator:
+At BuildHire's daily rate of $200/day plus GST for a 1.7T mini excavator:
 
 - 30 days of hire = $6,150 plus GST
 - 50 days of hire = $10,250 plus GST
 - 100 days of hire = $20,500 plus GST
 
-Add up your yearly insurance, servicing, transport, storage and depreciation, then divide by the $205 plus GST day rate. If you dig fewer days than that, hire.
+Add up your yearly insurance, servicing, transport, storage and depreciation, then divide by the $200 plus GST day rate. If you dig fewer days than that, hire.
 
 ### When Buying Makes Sense
 
@@ -303,7 +303,7 @@ If you would dig fewer days than your break-even, hire. If you would use the sam
 
 Call BuildHire on 1300 157 882 to discuss your usage pattern and find the most cost-effective solution.`,
     relatedQuestions: [
-      { q: "How many days per year do I need to use an excavator before buying is cheaper than hiring?", a: "Add up what owning a machine would cost you in a year, then divide by the day rate, $205 plus GST for a 1.7T. If you would dig fewer days than that, hiring costs less." },
+      { q: "How many days per year do I need to use an excavator before buying is cheaper than hiring?", a: "Add up what owning a machine would cost you in a year, then divide by the day rate, $200 plus GST for a 1.7T. If you would dig fewer days than that, hiring costs less." },
       { q: "What costs should I count when buying an excavator?", a: "Count the purchase price, insurance, servicing and repairs, a trailer or truck to move it, storage and the value the machine loses each year." },
       { q: "Does BuildHire offer a weekly rate for frequent users?", a: "Yes. A BuildHire week is 7 days and costs less than seven daily rates. Call BuildHire on 1300 157 882 for a quote." }
     ],
@@ -1297,7 +1297,7 @@ No licence does not mean no risk. A new operator can hit a pipe, tip the machine
     question: "What excavator should a landscaper hire for residential jobs?",
     category: "Persona",
     shortAnswer: "Landscapers typically hire a 1.7T mini excavator for residential jobs. It fits side gates wider than about 950mm, handles most digging tasks, and is easy to operate without a licence.",
-    fullAnswer: `## Excavator Hire for Landscapers\n\nLandscapers are one of BuildHire's most frequent customer types. Here's what works best for residential landscaping jobs.\n\n### Best Machine for Landscaping\n\nThe **1.7T Mini Excavator** is the landscaper's workhorse:\n- Tracks pull in to about 950mm, so measure the side gate first\n- Handles digging, grading, and backfilling\n- No licence required in NSW\n- From $205/day plus GST, with delivery and collection quoted for your site\n\n### Common Landscaping Tasks\n\n- Retaining wall footings\n- Garden bed excavation\n- Drainage trenching\n- Pool surrounds and water features\n- Soil removal and levelling\n\n### Tips for Landscapers\n\n- Book the machine for the full job duration. Day rates are cheaper than half-day rates\n- Confirm gate width before booking (the 1.7T tracks pull in to about 950mm)\n- Add a mini dumper if you need to move material around a tight backyard\n\nBook online at buildhire.com.au or call 1300 157 882.`,
+    fullAnswer: `## Excavator Hire for Landscapers\n\nLandscapers are one of BuildHire's most frequent customer types. Here's what works best for residential landscaping jobs.\n\n### Best Machine for Landscaping\n\nThe **1.7T Mini Excavator** is the landscaper's workhorse:\n- Tracks pull in to about 950mm, so measure the side gate first\n- Handles digging, grading, and backfilling\n- No licence required in NSW\n- From $200/day plus GST, with delivery and collection quoted for your site\n\n### Common Landscaping Tasks\n\n- Retaining wall footings\n- Garden bed excavation\n- Drainage trenching\n- Pool surrounds and water features\n- Soil removal and levelling\n\n### Tips for Landscapers\n\n- Book the machine for the full job duration. Day rates are cheaper than half-day rates\n- Confirm gate width before booking (the 1.7T tracks pull in to about 950mm)\n- Add a mini dumper if you need to move material around a tight backyard\n\nBook online at buildhire.com.au or call 1300 157 882.`,
     relatedQuestions: [
       { q: "Will a 1.7T mini excavator fit through a side gate?", a: "Measure the gate first. The tracks on the 1.7T pull in to about 950mm, so it will not fit a 900mm gate." },
       { q: "Do landscapers need a licence to operate a mini excavator?", a: "No. No licence is needed to operate an excavator in NSW. You must be able to run it safely, and on a construction site you need a White Card." }

@@ -85,9 +85,9 @@ const machineImages: Record<string, string> = {
 
 export const equipmentData: Record<string,{ name: string; rate: number; weeklyRate?: number; comingSoon?: boolean }[]> = {
   Excavators: [
-    { name: "0.8T Mini Excavator (SV08 Yanmar)", rate: 200, weeklyRate: 1000 },
-    { name: "1T Mini Excavator (Kubota U10-5)", rate: 200, weeklyRate: 1000 },
-    { name: "1.7T Mini Excavator (ViO17 Yanmar)", rate: 205, weeklyRate: 1100 },
+    { name: "0.8T Mini Excavator (SV08 Yanmar)", rate: 190, weeklyRate: 1000 },
+    { name: "1T Mini Excavator (Kubota U10-5)", rate: 190, weeklyRate: 1000 },
+    { name: "1.7T Mini Excavator (ViO17 Yanmar)", rate: 200, weeklyRate: 1100 },
     { name: "3.5T Excavator (ViO35-7 Yanmar)", rate: 340, weeklyRate: 1550 },
     { name: "5.5T Excavator (ViO55 Yanmar)", rate: 370, weeklyRate: 1650 },
     { name: "8T Excavator (ViO80 Yanmar)", rate: 420, comingSoon: true },
