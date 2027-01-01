@@ -410,7 +410,7 @@ If the trench crosses a concrete path or driveway, cut the concrete with a saw f
 
 ### Trench Safety in NSW
 
-For trenches 1.5 metres deep or more, SafeWork NSW asks for both:
+For trenches 1.5 metres deep or more, [SafeWork NSW](https://www.safework.nsw.gov.au/hazards-a-z/excavations-and-earthmoving-plant-in-construction) asks for both:
 - Protection from collapse, such as shoring, benching or battering the sides, or a geotechnical engineer's written advice that they are safe
 - A Safe Work Method Statement (SWMS) for the work
 
@@ -1142,7 +1142,7 @@ A SWMS is required for all high risk construction work, including work:
 The SWMS must identify the hazards, assess the risks, and specify the control measures to be implemented.
 
 **3. Trench Shoring**
-For trenches 1.5 metres deep or more, SafeWork NSW asks for both:
+For trenches 1.5 metres deep or more, [SafeWork NSW](https://www.safework.nsw.gov.au/hazards-a-z/excavations-and-earthmoving-plant-in-construction) asks for both:
 - Protection from collapse, such as shoring, benching or battering the sides, or a geotechnical engineer's written advice that they are safe
 - A SWMS for the work
 
