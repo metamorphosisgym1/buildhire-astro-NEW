@@ -54,7 +54,7 @@ export const bookPages: BookPage[] = [
     image: { src: '/assets/hire-now/yanmar-17t-clean.webp', alt: 'A clean 1.7T Yanmar mini excavator from Build Hire parked outside a brick house', w: 1080, h: 750 },
     included: [BUCKETS, 'All 7 days on a weekly hire, weekend included', 'Plant trailer for yard pick up, $50 a day plus GST'],
     nextDay: true,
-    deliveryNote: 'Or collect the mini digger from our yard on our plant trailer.',
+    deliveryNote: 'Or collect the mini digger from our yard (address at the bottom of this page) on our plant trailer.',
     deliveryFrom: null,
     ctaName: '1.7T mini digger',
   },
